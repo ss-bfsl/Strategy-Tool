@@ -173,13 +173,16 @@ def deduplicate_seen_posts(seen_posts):
     return unique_posts
 
 
-def remove_excluded_posts(seen_posts, excluded_keywords):
+def remove_excluded_posts(seen_posts, excluded_keywords, sources=None):
+    source_by_name = {source["name"]: source for source in sources or []}
     return {
         post_id: item
         for post_id, item in seen_posts.items()
-        if not any(
-            phrase.lower() in normalize_title(item.get("title", ""))
-            for phrase in excluded_keywords
+        if not is_excluded(
+            item,
+            excluded_keywords,
+            source_by_name.get(item.get("source"), {}).get("price_chatter_keywords", []),
+            source_by_name.get(item.get("source"), {}).get("business_keywords", []),
         )
     }
 
@@ -203,19 +206,20 @@ def remove_invalid_seen_posts(seen_posts, sources):
         for post_id, item in seen_posts.items()
         if not required_by_source.get(item.get("source"))
         or any(
-            keyword.lower() in normalize_title(item.get("title", ""))
+            keyword.lower() in normalize_title(f"{item.get('title', '')} {item.get('summary', '')}")
             for keyword in required_by_source[item["source"]]
         )
     }
 
 
-def mark_seen(seen_posts, post_id, source, title, link, published_at, category=None, company=None):
+def mark_seen(seen_posts, post_id, source, title, link, published_at, category=None, company=None, summary=""):
     seen_posts.setdefault(
         post_id,
         {
             "source": source,
             "title": title,
             "link": link,
+            "summary": summary[:400],
             "published_at": published_at,
             "seen_at": datetime.now(timezone.utc).isoformat(),
             "eligible": True,
@@ -237,6 +241,18 @@ def google_news_url(query):
     return f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
 
 
+def unique_keywords(*groups):
+    keywords = []
+    seen = set()
+    for group in groups:
+        for keyword in group or []:
+            normalized = keyword.strip().lower()
+            if normalized and normalized not in seen:
+                keywords.append(keyword.strip())
+                seen.add(normalized)
+    return keywords
+
+
 def build_source_list(config):
     """
     Turns the simple 'companies' / 'people' name lists in config.yaml into
@@ -245,34 +261,38 @@ def build_source_list(config):
     """
     sources = []
     global_keywords = config.get("global_keywords", [])
+    search_keywords = config.get("news_search_keywords", [])
+    price_chatter_keywords = config.get("price_chatter_keywords", [])
     excluded_keywords = config.get("excluded_keywords", [])
 
     for company in config.get("companies", []):
         name = company["name"]
 
         if company.get("blog_rss"):
+            blog_keywords = unique_keywords(company.get("blog_keywords", []), global_keywords)
             sources.append({
                 "name": f"{name} Blog",
                 "url": company["blog_rss"],
-                "keywords": company.get("blog_keywords", []),
+                "keywords": blog_keywords,
+                "business_keywords": unique_keywords(blog_keywords, search_keywords),
+                "price_chatter_keywords": price_chatter_keywords,
                 "excluded_keywords": excluded_keywords,
                 "category": company.get("news_category", "competition"),
                 "company": name,
             })
 
+        context_keywords = company.get("news_context_keywords", [])
+        news_keywords = unique_keywords(company.get("news_keywords", []), global_keywords)
+        query_keywords = unique_keywords(context_keywords, search_keywords)
+        query_terms = " OR ".join(f'"{keyword}"' for keyword in query_keywords)
+        query = f'"{name}" ({query_terms})' if query_terms else f'"{name}"'
         sources.append({
             "name": f"News: {name}",
-            "url": google_news_url(
-                f'"{name}"' + (
-                    " (" + " OR ".join(
-                        f'"{keyword}"'
-                        for keyword in company.get("news_context_keywords", [])
-                    ) + ")"
-                    if company.get("news_context_keywords") else ""
-                )
-            ),
-            "keywords": company.get("news_keywords", []),
-            "required_keywords": company.get("news_context_keywords", []),
+            "url": google_news_url(query),
+            "keywords": news_keywords,
+            "business_keywords": unique_keywords(news_keywords, search_keywords),
+            "price_chatter_keywords": price_chatter_keywords,
+            "required_keywords": unique_keywords([name], context_keywords),
             "excluded_keywords": excluded_keywords,
             "category": company.get("news_category", "competition"),
             "company": name,
@@ -281,14 +301,17 @@ def build_source_list(config):
     for person in config.get("people", []):
         name = person["name"]
         company = person.get("company", "")
-        kw_clause = " OR ".join(f'"{keyword}"' for keyword in global_keywords)
+        keywords = unique_keywords(global_keywords, search_keywords)
+        kw_clause = " OR ".join(f'"{keyword}"' for keyword in keywords)
         query = f'"{name}"' + (f" ({kw_clause})" if kw_clause else "")
 
         sources.append({
             "name": f"News: {name}" + (f" ({company})" if company else ""),
             "url": google_news_url(query),
-            "keywords": global_keywords,  # backup local filter, in case Google's
+            "keywords": keywords,  # backup local filter, in case Google's
                                            # own query matching is loose
+            "business_keywords": keywords,
+            "price_chatter_keywords": price_chatter_keywords,
             "excluded_keywords": excluded_keywords,
             "category": "competition",
             "company": company or name,
@@ -301,6 +324,8 @@ def build_source_list(config):
             "name": f"Industry: {topic['name']}",
             "url": google_news_url(topic["query"]),
             "required_keyword_groups": topic.get("required_keyword_groups", []),
+            "business_keywords": unique_keywords(global_keywords, search_keywords),
+            "price_chatter_keywords": price_chatter_keywords,
             "excluded_keywords": excluded_keywords,
             "category": topic.get("category", "markets"),
             "company": None,
@@ -315,9 +340,11 @@ def matches_keywords(
     required_keywords=None,
     excluded_keywords=None,
     required_keyword_groups=None,
+    price_chatter_keywords=None,
+    business_keywords=None,
 ):
     text = f"{entry.get('title', '')} {entry.get('summary', '')}".lower()
-    if is_excluded(entry, excluded_keywords):
+    if is_excluded(entry, excluded_keywords, price_chatter_keywords, business_keywords):
         return False
     if required_keywords and not any(
         phrase.lower() in text for phrase in required_keywords
@@ -333,9 +360,13 @@ def matches_keywords(
     return any(phrase.lower() in text for phrase in keywords)
 
 
-def is_excluded(entry, excluded_keywords):
+def is_excluded(entry, excluded_keywords, price_chatter_keywords=None, business_keywords=None):
     text = f"{entry.get('title', '')} {entry.get('summary', '')}".lower()
-    return any(phrase.lower() in text for phrase in (excluded_keywords or []))
+    if any(phrase.lower() in text for phrase in (excluded_keywords or [])):
+        return True
+    has_price_chatter = any(phrase.lower() in text for phrase in (price_chatter_keywords or []))
+    has_business_signal = any(phrase.lower() in text for phrase in (business_keywords or []))
+    return has_price_chatter and not has_business_signal
 
 
 def is_recent(entry, recent_days):
@@ -371,6 +402,8 @@ def fetch_new_items(seen_posts, sources, recent_days=1):
         required_keywords = source.get("required_keywords", [])
         required_keyword_groups = source.get("required_keyword_groups", [])
         excluded_keywords = source.get("excluded_keywords", [])
+        price_chatter_keywords = source.get("price_chatter_keywords", [])
+        business_keywords = source.get("business_keywords", [])
         try:
             feed = feedparser.parse(url)
             if feed.bozo and not feed.entries:
@@ -395,7 +428,7 @@ def fetch_new_items(seen_posts, sources, recent_days=1):
             if is_duplicate(seen_posts, post_id, title, link, published_at):
                 continue
 
-            if is_excluded(entry, excluded_keywords):
+            if is_excluded(entry, excluded_keywords, price_chatter_keywords, business_keywords):
                 continue
 
             if matches_keywords(
@@ -404,16 +437,19 @@ def fetch_new_items(seen_posts, sources, recent_days=1):
                 required_keywords,
                 excluded_keywords,
                 required_keyword_groups,
+                price_chatter_keywords,
+                business_keywords,
             ):
                 category = source.get("category", "competition")
                 company = source.get("company")
-                mark_seen(seen_posts, post_id, name, title, link, published_at, category, company)
+                summary = entry.get("summary", "") or ""
+                mark_seen(seen_posts, post_id, name, title, link, published_at, category, company, summary)
                 new_items.append(
                     {
                         "source": name,
                         "title": title,
                         "link": link,
-                        "summary": (entry.get("summary", "") or "")[:400],
+                        "summary": summary[:400],
                         "category": category,
                         "company": company,
                         "cluster_key": story_cluster_key(title),
@@ -545,7 +581,7 @@ async def handle_websocket(websocket):
         )
         await websocket.send(json.dumps({
             "type": "initial",
-            "items": items[:100]  # Send the latest three days of coverage
+            "items": items  # Send all coverage within the configured recent window
         }))
         
         # Keep connection open
@@ -575,7 +611,7 @@ async def fetch_periodically(config):
             
             print(f"[INFO] Fetching feeds at {datetime.now(timezone.utc).isoformat()}...")
             
-            seen_posts = remove_excluded_posts(load_seen_posts(), excluded_keywords)
+            seen_posts = remove_excluded_posts(load_seen_posts(), excluded_keywords, sources)
             seen_posts = remove_inactive_sources(seen_posts, sources)
             seen_posts = remove_invalid_seen_posts(seen_posts, sources)
             
@@ -630,7 +666,7 @@ async def start_websocket_server():
                 ),
                 key=lambda item: item.get("seen_at", ""),
                 reverse=True,
-            )[:100]
+            )
             payload = json.dumps({"items": items}).encode("utf-8")
 
             self.send_response(200)

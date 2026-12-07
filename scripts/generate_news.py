@@ -11,7 +11,7 @@ def main_generate():
     config = main.load_config()
     recent_days = config.get("recent_days", 1)
     sources = main.build_source_list(config)
-    seen_posts = main.remove_excluded_posts(main.load_seen_posts(), config.get("excluded_keywords", []))
+    seen_posts = main.remove_excluded_posts(main.load_seen_posts(), config.get("excluded_keywords", []), sources)
     seen_posts = main.remove_inactive_sources(seen_posts, sources)
     seen_posts = main.remove_invalid_seen_posts(seen_posts, sources)
     main.fetch_new_items(seen_posts, sources, recent_days)
@@ -24,7 +24,7 @@ def main_generate():
         ),
         key=lambda item: item.get("seen_at", ""),
         reverse=True,
-    )[:50]
+    )
 
     output_path = os.path.join(os.path.dirname(__file__), "..", "public", "news.json")
     with open(output_path, "w", encoding="utf-8") as output_file:
