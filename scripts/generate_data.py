@@ -313,17 +313,6 @@ COMPANY_COLUMNS = [
 ]
 
 
-def competition_period(sheet_name, df):
-    pattern = re.compile(r"FY\s*'?\s*(\d{2})(?:\s*H\s*([12]))?", re.I)
-    for value in [sheet_name, *df.iloc[:4, :4].to_numpy().ravel().tolist()]:
-        if not isinstance(value, str):
-            continue
-        match = pattern.search(value.strip())
-        if match:
-            return f"FY{match.group(1)}H{match.group(2)}" if match.group(2) else f"FY{match.group(1)}"
-    return None
-
-
 def competition_number(value):
     if isinstance(value, str) and value.strip().upper() == "NA":
         return "NA"
@@ -333,110 +322,100 @@ def competition_number(value):
 
 
 def build_competition_data(xl):
-    """Read competition comparison tabs, including the workbook's historical 'Competiton' spelling."""
-    output = []
-    known_labels = {"total revenue", "pat", "roe", "mtf book", "networth", "avg networth"}
-    financial_labels = {"total revenue", "pat", "avg networth", "roe", "mtf book"}
-
+    """Read FY26, Q1/Q2 FY27 and H1 FY27 blocks from the Competition workbook sheet."""
+    period_map = {
+        "FY26": ("FY26", "FY26"),
+        "Q1FY27": ("FY27Q1", "Q1 FY27"),
+        "Q2FY27": ("FY27Q2", "Q2 FY27"),
+        "H1FY27": ("FY27H1", "H1 FY27"),
+    }
+    financial_labels = {"total revenue", "pat", "avg networth", "roe", "roe (quarterly)", "mtf book"}
+    periods = []
     for sheet_name in xl.sheet_names:
         normalized_name = re.sub(r"[^a-z]", "", sheet_name.lower())
-        candidate_name = normalized_name.startswith("competition") or normalized_name.startswith("competiton")
-        period_match = re.search(r"fy\s*'?\s*\d{2}(?:\s*h\s*[12])?", sheet_name, re.I)
-        if not candidate_name and not period_match:
+        if not (normalized_name.startswith("competition") or normalized_name.startswith("competiton")):
             continue
-
         df = pd.read_excel(xl, sheet_name=sheet_name, header=None, dtype=object)
-        labels = {
-            re.sub(r"\s+", " ", str(value)).strip().lower()
-            for value in df.to_numpy().ravel()
-            if isinstance(value, str) and value.strip()
-        }
-        if not candidate_name and len(labels & known_labels) < 3:
-            continue
+        titles = []
+        for row in range(df.shape[0]):
+            for col in range(df.shape[1]):
+                if not isinstance(df.iat[row, col], str):
+                    continue
+                normalized = re.sub(r"\s+", "", df.iat[row, col]).strip().upper()
+                if normalized in period_map:
+                    titles.append((row, col, *period_map[normalized]))
 
-        period = competition_period(sheet_name, df)
-        if period != "FY26":
-            continue
-
-        companies = [{
-            "name": name,
-            "group": "Tech Driven Brokers" if group == "tech" else "Traditional Brokers",
-        } for name, _, group in COMPANY_COLUMNS]
-        header_rows = []
-        for row_index in range(min(24, df.shape[0])):
-            matches = sum(
-                1 for name, column, _ in COMPANY_COLUMNS
-                if column < df.shape[1]
-                and isinstance(df.iat[row_index, column], str)
-                and df.iat[row_index, column].strip().lower() == name.lower()
-            )
-            if matches >= 4:
-                header_rows.append(row_index)
-        if not header_rows:
-            continue
-        financial_header = header_rows[0]
-        revenue_header = header_rows[1] if len(header_rows) > 1 else None
-        metrics = []
-        financial_end = revenue_header if revenue_header is not None else df.shape[0]
-        for data_index in range(financial_header + 1, financial_end):
-            left_label = df.iat[data_index, 1] if df.shape[1] > 1 else None
-            label = str(left_label).strip() if isinstance(left_label, str) and left_label.strip() else str(df.iat[data_index, 0]).strip() if isinstance(df.iat[data_index, 0], str) else ""
-            if not label or label.lower() not in financial_labels:
+        for title_index, (title_row, base_col, period_id, period_label) in enumerate(titles):
+            next_title = next((item[0] for item in titles if item[0] > title_row), df.shape[0])
+            company_cols = [(name, base_col + col, group) for name, col, group in COMPANY_COLUMNS]
+            headers = []
+            for row in range(title_row + 1, min(next_title, title_row + 18)):
+                matches = sum(
+                    1 for name, col, _ in company_cols
+                    if col < df.shape[1] and str(df.iat[row, col]).strip().lower() == name.lower()
+                )
+                if matches >= 4:
+                    headers.append(row)
+            if not headers:
                 continue
-            values = {name: competition_number(df.iat[data_index, col]) if col < df.shape[1] else None for name, col, _ in COMPANY_COLUMNS}
-            if any(value is not None for value in values.values()):
-                metrics.append({
-                    "label": re.sub(r"\s+", " ", label),
-                    "format": "percent" if "roe" in label.lower() else "currency" if label.lower() in {"total revenue", "pat", "opening networth", "closing net worth", "avg networth", "mtf book", "networth"} else "number",
-                    "decimalPlaces": 2 if label.lower() == "roe" else 1,
-                    "values": values,
-                })
 
-        if not metrics:
-            continue
-
-        revenue_mix = []
-        # The left and right halves of the worksheet may use different labels for the same row.
-        # Preserve each side's label, while borrowing the row's left label when the right label is blank.
-        header_row = revenue_header
-        if header_row is not None:
-            for row_index in range(header_row + 1, df.shape[0]):
-                if all(not is_valid(value) for value in df.iloc[row_index, :12].tolist()):
+            financial_header = headers[0]
+            revenue_header = headers[1] if len(headers) > 1 else None
+            financial_end = revenue_header if revenue_header is not None else next_title
+            financials = []
+            for row in range(financial_header + 1, financial_end):
+                if all(not is_valid(value) for value in df.iloc[row, base_col:base_col + 12].tolist()):
                     break
-                left_raw = df.iat[row_index, 1] if df.shape[1] > 1 else None
-                right_raw = df.iat[row_index, 7] if df.shape[1] > 7 else None
-                left_label = str(left_raw).strip() if isinstance(left_raw, str) and left_raw.strip().lower() not in {"na", "-"} else ""
-                right_label = str(right_raw).strip() if isinstance(right_raw, str) and right_raw.strip().lower() not in {"na", "-"} else ""
-                left_values = {name: competition_number(df.iat[row_index, col]) if col < df.shape[1] else None for name, col, group in COMPANY_COLUMNS if group == "tech"}
-                right_values = {name: competition_number(df.iat[row_index, col]) if col < df.shape[1] else None for name, col, group in COMPANY_COLUMNS if group == "traditional"}
-                if not any(value is not None for value in [*left_values.values(), *right_values.values()]):
+                label = next((
+                    str(df.iat[row, base_col + offset]).strip()
+                    for offset in (1, 0)
+                    if base_col + offset < df.shape[1] and isinstance(df.iat[row, base_col + offset], str)
+                    and df.iat[row, base_col + offset].strip()
+                ), "")
+                if label.lower() not in financial_labels:
                     continue
-                if not left_label and not right_label:
-                    continue
-                if left_label and (not right_label or left_label.lower() == right_label.lower()):
-                    revenue_mix.append({"label": left_label, "format": "percent", "decimalPlaces": 1, "values": {**left_values, **right_values}})
-                elif right_label and not left_label:
-                    revenue_mix.append({"label": right_label, "format": "percent", "decimalPlaces": 1, "values": {**left_values, **right_values}})
-                else:
-                    if left_label:
-                        revenue_mix.append({"label": left_label, "format": "percent", "decimalPlaces": 1, "values": left_values})
-                    if right_label:
-                        revenue_mix.append({"label": right_label, "format": "percent", "decimalPlaces": 1, "values": right_values})
+                values = {name: competition_number(df.iat[row, col]) if col < df.shape[1] else None for name, col, _ in company_cols}
+                if any(value is not None for value in values.values()):
+                    is_percent = "roe" in label.lower()
+                    financials.append({"label": label, "format": "percent" if is_percent else "currency", "decimalPlaces": 2 if is_percent else 1, "values": values})
 
-        output.append({
-            "id": period,
-            "label": period,
-            "groups": [
-                {"label": "Tech Driven Brokers", "companies": [name for name, _, group in COMPANY_COLUMNS if group == "tech"]},
-                {"label": "Traditional Brokers", "companies": [name for name, _, group in COMPANY_COLUMNS if group == "traditional"]},
-            ],
-            "financials": metrics,
-            "revenueMix": revenue_mix,
-        })
+            revenue_mix = []
+            if revenue_header is not None:
+                for row in range(revenue_header + 1, next_title):
+                    if all(not is_valid(value) for value in df.iloc[row, base_col:base_col + 12].tolist()):
+                        break
+                    left_label = str(df.iat[row, base_col + 1]).strip() if isinstance(df.iat[row, base_col + 1], str) else ""
+                    right_label = str(df.iat[row, base_col + 7]).strip() if isinstance(df.iat[row, base_col + 7], str) else ""
+                    left_label = left_label if left_label.lower() not in {"na", "-"} else ""
+                    right_label = right_label if right_label.lower() not in {"na", "-"} else ""
+                    left_values = {name: competition_number(df.iat[row, col]) if col < df.shape[1] else None for name, col, group in company_cols if group == "tech"}
+                    right_values = {name: competition_number(df.iat[row, col]) if col < df.shape[1] else None for name, col, group in company_cols if group == "traditional"}
+                    if not any(value is not None for value in [*left_values.values(), *right_values.values()]):
+                        continue
+                    if left_label and (not right_label or left_label.lower() == right_label.lower()):
+                        revenue_mix.append({"label": left_label, "format": "percent", "decimalPlaces": 1, "values": {**left_values, **right_values}})
+                    elif right_label and not left_label:
+                        revenue_mix.append({"label": right_label, "format": "percent", "decimalPlaces": 1, "values": {**left_values, **right_values}})
+                    else:
+                        if left_label:
+                            revenue_mix.append({"label": left_label, "format": "percent", "decimalPlaces": 1, "values": left_values})
+                        if right_label:
+                            revenue_mix.append({"label": right_label, "format": "percent", "decimalPlaces": 1, "values": right_values})
+
+            periods.append({
+                "id": period_id,
+                "label": period_label,
+                "groups": [
+                    {"label": "Tech Driven Brokers", "companies": [name for name, _, group in COMPANY_COLUMNS if group == "tech"]},
+                    {"label": "Traditional Brokers", "companies": [name for name, _, group in COMPANY_COLUMNS if group == "traditional"]},
+                ],
+                "financials": financials,
+                "revenueMix": revenue_mix,
+            })
 
     unique_periods = {}
-    for item in output:
-        unique_periods.setdefault(item["id"], item)
+    for period in periods:
+        unique_periods.setdefault(period["id"], period)
     return {"periods": list(unique_periods.values())}
 
 

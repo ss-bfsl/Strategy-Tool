@@ -34,7 +34,7 @@ export const COMPETITION_DATA = {
             "Angel One": 5072.0,
             "Zerodha": 7464.0,
             "Bajaj Broking": 1069.63,
-            "Motilal": 4890.0,
+            "Motilal": 4896.0,
             "ICICI Sec": 5889.8,
             "HDFC Sec": 3110.15,
             "Kotak Sec": 5461.4937
@@ -118,7 +118,7 @@ export const COMPETITION_DATA = {
           "format": "percent",
           "decimalPlaces": 1,
           "values": {
-            "Motilal": 0.15912603524401842,
+            "Motilal": 0.15893102784788604,
             "ICICI Sec": 0.282,
             "HDFC Sec": 0.325386235390576,
             "Kotak Sec": 0.44
@@ -133,7 +133,7 @@ export const COMPETITION_DATA = {
             "Angel One": 0.0825,
             "Zerodha": null,
             "Bajaj Broking": 0.0797,
-            "Motilal": 0.17236108577029652,
+            "Motilal": 0.17214985894949958,
             "ICICI Sec": null,
             "HDFC Sec": null,
             "Kotak Sec": null
@@ -148,7 +148,7 @@ export const COMPETITION_DATA = {
             "Angel One": 0.06,
             "Zerodha": null,
             "Bajaj Broking": null,
-            "Motilal": 0.05549623780410634,
+            "Motilal": 0.055428227708758174,
             "ICICI Sec": null,
             "HDFC Sec": null,
             "Kotak Sec": null
@@ -163,7 +163,7 @@ export const COMPETITION_DATA = {
             "Angel One": 0.037,
             "Zerodha": null,
             "Bajaj Broking": null,
-            "Motilal": 0.18988490239522635,
+            "Motilal": 0.18965220030895769,
             "ICICI Sec": 0.1867635573364121,
             "HDFC Sec": 0.15658408758420012,
             "Kotak Sec": null
@@ -185,7 +185,7 @@ export const COMPETITION_DATA = {
           "format": "percent",
           "decimalPlaces": 1,
           "values": {
-            "Motilal": 0.16012269938650306,
+            "Motilal": 0.15992647058823528,
             "ICICI Sec": 0.264,
             "HDFC Sec": 0.29341028567753963,
             "Kotak Sec": 0.26
@@ -200,7 +200,7 @@ export const COMPETITION_DATA = {
             "Angel One": null,
             "Zerodha": null,
             "Bajaj Broking": 0.0308,
-            "Motilal": 0.06053169734151329,
+            "Motilal": 0.06045751633986928,
             "ICICI Sec": null,
             "HDFC Sec": 0.014468755526260792,
             "Kotak Sec": null
@@ -215,7 +215,7 @@ export const COMPETITION_DATA = {
             "Angel One": 0.15358832807570977,
             "Zerodha": 0.3039924973204716,
             "Bajaj Broking": 0.1011,
-            "Motilal": 0.10777096114519427,
+            "Motilal": 0.1076388888888889,
             "ICICI Sec": 0.198,
             "HDFC Sec": 0.17374724691735124,
             "Kotak Sec": 0.21
@@ -230,10 +230,584 @@ export const COMPETITION_DATA = {
             "Angel One": 0.04629652996845435,
             "Zerodha": 0.2689860664523044,
             "Bajaj Broking": 0.0709,
-            "Motilal": 0.09470638091314176,
+            "Motilal": 0.09581580936790512,
             "ICICI Sec": 0.06923644266358786,
             "HDFC Sec": 0.03640338890407224,
             "Kotak Sec": 0.09
+          }
+        }
+      ]
+    },
+    {
+      "id": "FY27Q1",
+      "label": "Q1 FY27",
+      "groups": [
+        {
+          "label": "Tech Driven Brokers",
+          "companies": [
+            "Groww",
+            "Angel One",
+            "Zerodha",
+            "Bajaj Broking"
+          ]
+        },
+        {
+          "label": "Traditional Brokers",
+          "companies": [
+            "Motilal",
+            "ICICI Sec",
+            "HDFC Sec",
+            "Kotak Sec"
+          ]
+        }
+      ],
+      "financials": [
+        {
+          "label": "Total Revenue",
+          "format": "currency",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 1473.0,
+            "Angel One": 1429.0,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 1810.0,
+            "ICICI Sec": 1547.4,
+            "HDFC Sec": 949.0,
+            "Kotak Sec": 1809.0
+          }
+        },
+        {
+          "label": "PAT",
+          "format": "currency",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 735.0,
+            "Angel One": 231.4,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 664.0,
+            "ICICI Sec": 419.0,
+            "HDFC Sec": 297.0,
+            "Kotak Sec": 533.0
+          }
+        },
+        {
+          "label": "Avg Networth",
+          "format": "currency",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 10018.5,
+            "Angel One": 6283.0,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 8208.0,
+            "ICICI Sec": 6303.0,
+            "HDFC Sec": 3659.0,
+            "Kotak Sec": 11836.5
+          }
+        },
+        {
+          "label": "ROE (Quarterly)",
+          "format": "percent",
+          "decimalPlaces": 2,
+          "values": {
+            "Groww": 0.07336427608923492,
+            "Angel One": 0.03682954002864874,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 0.08089668615984405,
+            "ICICI Sec": 0.066476281135967,
+            "HDFC Sec": 0.08116971850232303,
+            "Kotak Sec": 0.04503020318506315
+          }
+        },
+        {
+          "label": "MTF book",
+          "format": "currency",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 3775.0,
+            "Angel One": 6140.0,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 7800.0,
+            "ICICI Sec": null,
+            "HDFC Sec": 10081.0,
+            "Kotak Sec": null
+          }
+        }
+      ],
+      "revenueMix": [
+        {
+          "label": "Equity Derivatives (F&O)",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 0.52,
+            "Angel One": 0.451,
+            "Zerodha": null,
+            "Bajaj Broking": null
+          }
+        },
+        {
+          "label": "Broking",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Motilal": 0.322,
+            "ICICI Sec": null,
+            "HDFC Sec": null,
+            "Kotak Sec": null
+          }
+        },
+        {
+          "label": "Stocks (Cash)",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 0.161,
+            "Angel One": 0.086,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": null,
+            "ICICI Sec": null,
+            "HDFC Sec": null,
+            "Kotak Sec": null
+          }
+        },
+        {
+          "label": "Commodity Derivatives",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 0.049,
+            "Angel One": 0.064,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": null,
+            "ICICI Sec": null,
+            "HDFC Sec": null,
+            "Kotak Sec": null
+          }
+        },
+        {
+          "label": "Distribution/Services",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": null,
+            "Angel One": 0.03,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 0.0401,
+            "ICICI Sec": null,
+            "HDFC Sec": null,
+            "Kotak Sec": null
+          }
+        },
+        {
+          "label": "MTF",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 0.08,
+            "Angel One": 0.326,
+            "Zerodha": null,
+            "Bajaj Broking": null
+          }
+        },
+        {
+          "label": "MTF/Loan Interest",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Motilal": null,
+            "ICICI Sec": null,
+            "HDFC Sec": null,
+            "Kotak Sec": null
+          }
+        },
+        {
+          "label": "Treasury/Interest Income (Float + Treasury)",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 0.084,
+            "Angel One": null,
+            "Zerodha": null,
+            "Bajaj Broking": null
+          }
+        },
+        {
+          "label": "Treasury/Interest Income",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Motilal": null,
+            "ICICI Sec": null,
+            "HDFC Sec": null,
+            "Kotak Sec": null
+          }
+        },
+        {
+          "label": "Others (PL + LAS + Other Income)",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 0.107,
+            "Angel One": 0.043,
+            "Zerodha": null,
+            "Bajaj Broking": null
+          }
+        },
+        {
+          "label": "Others",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Motilal": null,
+            "ICICI Sec": null,
+            "HDFC Sec": null,
+            "Kotak Sec": null
+          }
+        }
+      ]
+    },
+    {
+      "id": "FY27H1",
+      "label": "H1 FY27",
+      "groups": [
+        {
+          "label": "Tech Driven Brokers",
+          "companies": [
+            "Groww",
+            "Angel One",
+            "Zerodha",
+            "Bajaj Broking"
+          ]
+        },
+        {
+          "label": "Traditional Brokers",
+          "companies": [
+            "Motilal",
+            "ICICI Sec",
+            "HDFC Sec",
+            "Kotak Sec"
+          ]
+        }
+      ],
+      "financials": [
+        {
+          "label": "Total Revenue",
+          "format": "currency",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 2970.0,
+            "Angel One": 2856.0,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 3589.0,
+            "ICICI Sec": 3209.4,
+            "HDFC Sec": 1913.0,
+            "Kotak Sec": 3400.0
+          }
+        },
+        {
+          "label": "PAT",
+          "format": "currency",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 1460.0,
+            "Angel One": 566.4,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 1229.6,
+            "ICICI Sec": 857.0,
+            "HDFC Sec": 562.0,
+            "Kotak Sec": 881.0
+          }
+        },
+        {
+          "label": "Avg Networth",
+          "format": "currency",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 10653.2,
+            "Angel One": 6430.0,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 8697.28,
+            "ICICI Sec": 6457.75,
+            "HDFC Sec": 3674.46,
+            "Kotak Sec": 12016.2
+          }
+        },
+        {
+          "label": "ROE (Quarterly)",
+          "format": "percent",
+          "decimalPlaces": 2,
+          "values": {
+            "Groww": 0.2740960462584012,
+            "Angel One": 0.17617418351477449,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 0.2827550682512233,
+            "ICICI Sec": 0.2654175215825946,
+            "HDFC Sec": 0.3058952880151097,
+            "Kotak Sec": 0.14663537557630532
+          }
+        },
+        {
+          "label": "MTF book",
+          "format": "currency",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 4351.0,
+            "Angel One": 8211.0,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 9956.0,
+            "ICICI Sec": 20220.0,
+            "HDFC Sec": 11197.0,
+            "Kotak Sec": 22260.0
+          }
+        }
+      ],
+      "revenueMix": []
+    },
+    {
+      "id": "FY27Q2",
+      "label": "Q2 FY27",
+      "groups": [
+        {
+          "label": "Tech Driven Brokers",
+          "companies": [
+            "Groww",
+            "Angel One",
+            "Zerodha",
+            "Bajaj Broking"
+          ]
+        },
+        {
+          "label": "Traditional Brokers",
+          "companies": [
+            "Motilal",
+            "ICICI Sec",
+            "HDFC Sec",
+            "Kotak Sec"
+          ]
+        }
+      ],
+      "financials": [
+        {
+          "label": "Total Revenue",
+          "format": "currency",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 1497.0,
+            "Angel One": 1427.0,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 1779.0,
+            "ICICI Sec": 1662.0,
+            "HDFC Sec": 964.0,
+            "Kotak Sec": 1591.0
+          }
+        },
+        {
+          "label": "PAT",
+          "format": "currency",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 725.0,
+            "Angel One": 335.0,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 565.6,
+            "ICICI Sec": 438.0,
+            "HDFC Sec": 265.0,
+            "Kotak Sec": 348.0
+          }
+        },
+        {
+          "label": "Avg Networth",
+          "format": "currency",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 11020.5,
+            "Angel One": 6565.0,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 9135.0,
+            "ICICI Sec": 6466.5,
+            "HDFC Sec": 3738.0,
+            "Kotak Sec": 12247.0
+          }
+        },
+        {
+          "label": "ROE (Quarterly)",
+          "format": "percent",
+          "decimalPlaces": 2,
+          "values": {
+            "Groww": 0.0657864888162969,
+            "Angel One": 0.051028179741051026,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 0.061915708812260536,
+            "ICICI Sec": 0.06773370447691951,
+            "HDFC Sec": 0.07089352594970573,
+            "Kotak Sec": 0.028415122070711195
+          }
+        },
+        {
+          "label": "MTF book",
+          "format": "currency",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 4351.0,
+            "Angel One": 7450.0,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": 9956.0,
+            "ICICI Sec": 20220.0,
+            "HDFC Sec": 11197.0,
+            "Kotak Sec": null
+          }
+        }
+      ],
+      "revenueMix": [
+        {
+          "label": "Equity Derivatives (F&O)",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 0.448,
+            "Angel One": 0.387,
+            "Zerodha": null,
+            "Bajaj Broking": null
+          }
+        },
+        {
+          "label": "Broking",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Motilal": null,
+            "ICICI Sec": null,
+            "HDFC Sec": null,
+            "Kotak Sec": null
+          }
+        },
+        {
+          "label": "Stocks (Cash)",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 0.174,
+            "Angel One": 0.087,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": null,
+            "ICICI Sec": null,
+            "HDFC Sec": null,
+            "Kotak Sec": null
+          }
+        },
+        {
+          "label": "Commodity Derivatives",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 0.062,
+            "Angel One": 0.071,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": null,
+            "ICICI Sec": null,
+            "HDFC Sec": null,
+            "Kotak Sec": null
+          }
+        },
+        {
+          "label": "Distribution/Services",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": null,
+            "Angel One": 0.048,
+            "Zerodha": null,
+            "Bajaj Broking": null,
+            "Motilal": null,
+            "ICICI Sec": null,
+            "HDFC Sec": null,
+            "Kotak Sec": null
+          }
+        },
+        {
+          "label": "MTF",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 0.101,
+            "Angel One": 0.356,
+            "Zerodha": null,
+            "Bajaj Broking": null
+          }
+        },
+        {
+          "label": "MTF/Loan Interest",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Motilal": null,
+            "ICICI Sec": null,
+            "HDFC Sec": null,
+            "Kotak Sec": null
+          }
+        },
+        {
+          "label": "Treasury/Interest Income (Float + Treasury)",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 0.084,
+            "Angel One": null,
+            "Zerodha": null,
+            "Bajaj Broking": null
+          }
+        },
+        {
+          "label": "Treasury/Interest Income",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Motilal": null,
+            "ICICI Sec": null,
+            "HDFC Sec": null,
+            "Kotak Sec": null
+          }
+        },
+        {
+          "label": "Others (PL + LAS + Other Income)",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Groww": 0.132,
+            "Angel One": 0.051,
+            "Zerodha": null,
+            "Bajaj Broking": null
+          }
+        },
+        {
+          "label": "Others",
+          "format": "percent",
+          "decimalPlaces": 1,
+          "values": {
+            "Motilal": null,
+            "ICICI Sec": null,
+            "HDFC Sec": null,
+            "Kotak Sec": null
           }
         }
       ]
