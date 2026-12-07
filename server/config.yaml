@@ -377,7 +377,6 @@ excluded_keywords:
   # Note: Removed "product launch" - it's valuable news we want to capture
 
   # --- Short-term Price Movement Chatter ---
-  - "share price"
   - "shares gain"
   - "shares rise"
   - "shares fall"
@@ -396,7 +395,6 @@ excluded_keywords:
   - "stock rallies"
   - "stock in focus"
   - "stocks in focus"
-  - "shares in focus"
   - "52-week high"
   - "52-week low"
   - "block deal"
@@ -540,6 +538,16 @@ companies:
       - "user base"
 
   - name: "Angel One"
+    news_context_keywords:
+      - "business update"
+      - "biz update"
+      - "monthly orders"
+      - "daily orders"
+      - "average daily orders"
+      - "ADTO"
+      - "average daily turnover"
+      - "commodity futures"
+      - "client base"
     news_keywords:
       - "Super App"
       - "NXT"
@@ -552,6 +560,12 @@ companies:
       - "SEBI"
       - "Dinesh Thakkar"
       - "user growth"
+      - "business update"
+      - "biz update"
+      - "orders"
+      - "ADTO"
+      - "average daily turnover"
+      - "commodity futures"
 
   - name: "Upstox"
     # blog_rss: "https://upstox.com/news/feed/"
