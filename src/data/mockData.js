@@ -6540,12 +6540,12 @@ export const INDUSTRY_PARAMS = [
   {
     "category": "Market Calendar",
     "param": "Trading Days",
-    "value": "21",
+    "value": "20",
     "prevValue": "21",
-    "change": 0.0,
+    "change": -4.8,
     "source": "NSE/ Sebi bulletin",
     "sourceUrl": "https://www.nseindia.com",
-    "asOf": "Sep 2026",
+    "asOf": "Oct 2026",
     "history": [
       {
         "month": "Apr 2024",
@@ -6666,18 +6666,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 21.0
+      },
+      {
+        "month": "Oct 2026",
+        "value": 20.0
       }
     ]
   },
   {
     "category": "Demat Accounts",
     "param": "NSDL Demat Account",
-    "value": "4.70 Cr",
+    "value": "4.80 Cr",
     "prevValue": "4.70 Cr",
-    "change": 0.0,
+    "change": 2.1,
     "source": "SEBI bulletin",
     "sourceUrl": "https://www.sebi.gov.in",
-    "asOf": "Sep 2026",
+    "asOf": "Oct 2026",
     "history": [
       {
         "month": "Mar 2024",
@@ -6802,18 +6806,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 4.7
+      },
+      {
+        "month": "Oct 2026",
+        "value": 4.8
       }
     ]
   },
   {
     "category": "Demat Accounts",
     "param": "CDSL Demat Account",
-    "value": "19.30 Cr",
-    "prevValue": "19.10 Cr",
-    "change": 1.0,
+    "value": "19.60 Cr",
+    "prevValue": "19.30 Cr",
+    "change": 1.6,
     "source": "SEBI bulletin",
     "sourceUrl": "https://www.sebi.gov.in",
-    "asOf": "Sep 2026",
+    "asOf": "Oct 2026",
     "history": [
       {
         "month": "Mar 2024",
@@ -6938,18 +6946,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 19.3
+      },
+      {
+        "month": "Oct 2026",
+        "value": 19.6
       }
     ]
   },
   {
     "category": "Demat Accounts",
     "param": "Total Demat accounts",
-    "value": "24",
-    "prevValue": "23.80",
-    "change": 0.8,
+    "value": "24.40",
+    "prevValue": "24",
+    "change": 1.7,
     "source": "Internal calc.",
     "sourceUrl": "https://www.nseindia.com",
-    "asOf": "Sep 2026",
+    "asOf": "Oct 2026",
     "history": [
       {
         "month": "Mar 2024",
@@ -7074,18 +7086,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 24.0
+      },
+      {
+        "month": "Oct 2026",
+        "value": 24.400000000000002
       }
     ]
   },
   {
     "category": "Demat Accounts",
     "param": "New Demat Account",
-    "value": "0.20",
-    "prevValue": "0.40",
-    "change": -50.0,
+    "value": "0.40",
+    "prevValue": "0.20",
+    "change": 100.0,
     "source": "Difference of 2 & 3",
     "sourceUrl": "https://www.nseindia.com",
-    "asOf": "Sep 2026",
+    "asOf": "Oct 2026",
     "history": [
       {
         "month": "Apr 2024",
@@ -7206,18 +7222,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 0.1999999999999993
+      },
+      {
+        "month": "Oct 2026",
+        "value": 0.40000000000000213
       }
     ]
   },
   {
     "category": "Active Clients",
     "param": "NSE Active clients",
-    "value": "4.61 Cr",
-    "prevValue": "4.59 Cr",
-    "change": 0.4,
+    "value": "4.67 Cr",
+    "prevValue": "4.61 Cr",
+    "change": 1.3,
     "source": "NSE",
     "sourceUrl": "https://www.nseindia.com/invest/arbitration-status",
-    "asOf": "Sep 2026",
+    "asOf": "Oct 2026",
     "history": [
       {
         "month": "Mar 2024",
@@ -7342,18 +7362,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 4.61
+      },
+      {
+        "month": "Oct 2026",
+        "value": 4.67
       }
     ]
   },
   {
     "category": "Active Clients",
     "param": "NSE Unique PANs",
-    "value": "13.50 Cr",
+    "value": "13.80 Cr",
     "prevValue": "13.50 Cr",
-    "change": 0.0,
+    "change": 2.2,
     "source": "NSE Pulse",
     "sourceUrl": "https://www.nseindia.com/research/publications-reports-nse-pulse",
-    "asOf": "Sep 2026",
+    "asOf": "Oct 2026",
     "history": [
       {
         "month": "Apr 2024",
@@ -7474,18 +7498,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 13.5
+      },
+      {
+        "month": "Oct 2026",
+        "value": 13.8
       }
     ]
   },
   {
     "category": "FII/DII Flows",
     "param": "FII Volume (cash)",
-    "value": "₹-44,012 Cr",
-    "prevValue": "₹-7,532 Cr",
-    "change": -484.3,
+    "value": "₹135,884 Cr",
+    "prevValue": "₹-45,162 Cr",
+    "change": 400.9,
     "source": "Internal calc.",
     "sourceUrl": "https://www.nseindia.com",
-    "asOf": "Sep 2026",
+    "asOf": "Nov 2026",
     "history": [
       {
         "month": "May 2025",
@@ -7554,18 +7582,26 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": -44012.0
+      },
+      {
+        "month": "Oct 2026",
+        "value": -45161.71
+      },
+      {
+        "month": "Nov 2026",
+        "value": 135884.24
       }
     ]
   },
   {
     "category": "FII/DII Flows",
     "param": "DII Volume (Cash)",
-    "value": "₹76,030 Cr",
-    "prevValue": "₹58,268 Cr",
-    "change": 30.5,
+    "value": "₹-57,760 Cr",
+    "prevValue": "₹62,220 Cr",
+    "change": -192.8,
     "source": "Internal calc.",
     "sourceUrl": "https://www.nseindia.com",
-    "asOf": "Sep 2026",
+    "asOf": "Nov 2026",
     "history": [
       {
         "month": "May 2025",
@@ -7634,18 +7670,26 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 76030.0
+      },
+      {
+        "month": "Oct 2026",
+        "value": 62220.11
+      },
+      {
+        "month": "Nov 2026",
+        "value": -57759.68
       }
     ]
   },
   {
     "category": "FII/DII Flows",
     "param": "FII Volume (Future)",
-    "value": "₹-20,769 Cr",
-    "prevValue": "₹-12,900 Cr",
-    "change": -61.0,
+    "value": "₹24,657 Cr",
+    "prevValue": "₹-4,975 Cr",
+    "change": 595.6,
     "source": "Internal calc.",
     "sourceUrl": "https://www.nseindia.com",
-    "asOf": "Sep 2026",
+    "asOf": "Nov 2026",
     "history": [
       {
         "month": "May 2025",
@@ -7714,18 +7758,26 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": -20769.0
+      },
+      {
+        "month": "Oct 2026",
+        "value": -4974.78
+      },
+      {
+        "month": "Nov 2026",
+        "value": 24657.24
       }
     ]
   },
   {
     "category": "FII/DII Flows",
     "param": "FII Volume (OPTION)",
-    "value": "₹-90,566 Cr",
-    "prevValue": "₹-26,904 Cr",
-    "change": -236.6,
+    "value": "₹60,149 Cr",
+    "prevValue": "₹-31,214 Cr",
+    "change": 292.7,
     "source": "Internal calc.",
     "sourceUrl": "https://www.nseindia.com",
-    "asOf": "Sep 2026",
+    "asOf": "Nov 2026",
     "history": [
       {
         "month": "May 2025",
@@ -7794,18 +7846,26 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": -90566.0
+      },
+      {
+        "month": "Oct 2026",
+        "value": -31214.3
+      },
+      {
+        "month": "Nov 2026",
+        "value": 60149.2
       }
     ]
   },
   {
     "category": "Market Cap by Investor Type",
     "param": "Private Indian promoters",
-    "value": "₹150.5 Lakh Cr",
-    "prevValue": "₹130.0 Lakh Cr",
-    "change": 15.8,
+    "value": "₹151.5 Lakh Cr",
+    "prevValue": "₹150.5 Lakh Cr",
+    "change": 0.7,
     "source": "NSE Pulse",
     "sourceUrl": "https://www.nseindia.com/research/publications-reports-nse-pulse",
-    "asOf": "Jun 2026",
+    "asOf": "Sep 2026",
     "history": [
       {
         "month": "Mar 2024",
@@ -7846,18 +7906,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Jun 2026",
         "value": 150.5
+      },
+      {
+        "month": "Sep 2026",
+        "value": 151.5
       }
     ]
   },
   {
     "category": "Market Cap by Investor Type",
     "param": "Govt",
-    "value": "₹45.7 Lakh Cr",
-    "prevValue": "₹42.0 Lakh Cr",
-    "change": 8.8,
+    "value": "₹42.3 Lakh Cr",
+    "prevValue": "₹45.7 Lakh Cr",
+    "change": -7.4,
     "source": "NSE Pulse",
     "sourceUrl": "https://www.nseindia.com/research/publications-reports-nse-pulse",
-    "asOf": "Jun 2026",
+    "asOf": "Sep 2026",
     "history": [
       {
         "month": "Mar 2024",
@@ -7898,18 +7962,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Jun 2026",
         "value": 45.7
+      },
+      {
+        "month": "Sep 2026",
+        "value": 42.3
       }
     ]
   },
   {
     "category": "Market Cap by Investor Type",
     "param": "Foreign promoters",
-    "value": "₹41.7 Lakh Cr",
-    "prevValue": "₹34.5 Lakh Cr",
-    "change": 20.9,
+    "value": "₹42.3 Lakh Cr",
+    "prevValue": "₹41.7 Lakh Cr",
+    "change": 1.4,
     "source": "NSE Pulse",
     "sourceUrl": "https://www.nseindia.com/research/publications-reports-nse-pulse",
-    "asOf": "Jun 2026",
+    "asOf": "Sep 2026",
     "history": [
       {
         "month": "Mar 2024",
@@ -7950,18 +8018,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Jun 2026",
         "value": 41.7
+      },
+      {
+        "month": "Sep 2026",
+        "value": 42.3
       }
     ]
   },
   {
     "category": "Market Cap by Investor Type",
     "param": "Passive DMFs ^",
-    "value": "₹9.8 Lakh Cr",
+    "value": "₹9.7 Lakh Cr",
     "prevValue": "₹9.8 Lakh Cr",
-    "change": 0.0,
+    "change": -1.0,
     "source": "NSE Pulse",
     "sourceUrl": "https://www.nseindia.com/research/publications-reports-nse-pulse",
-    "asOf": "Jun 2026",
+    "asOf": "Sep 2026",
     "history": [
       {
         "month": "Mar 2024",
@@ -8002,18 +8074,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Jun 2026",
         "value": 9.8
+      },
+      {
+        "month": "Sep 2026",
+        "value": 9.7
       }
     ]
   },
   {
     "category": "Market Cap by Investor Type",
     "param": "Active DMFs $",
-    "value": "₹44.6 Lakh Cr",
-    "prevValue": "₹36.9 Lakh Cr",
-    "change": 20.9,
+    "value": "₹45.0 Lakh Cr",
+    "prevValue": "₹44.6 Lakh Cr",
+    "change": 0.9,
     "source": "NSE Pulse",
     "sourceUrl": "https://www.nseindia.com/research/publications-reports-nse-pulse",
-    "asOf": "Jun 2026",
+    "asOf": "Sep 2026",
     "history": [
       {
         "month": "Mar 2024",
@@ -8054,18 +8130,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Jun 2026",
         "value": 44.6
+      },
+      {
+        "month": "Sep 2026",
+        "value": 45.0
       }
     ]
   },
   {
     "category": "Market Cap by Investor Type",
     "param": "Banks, FIs & Insurance",
-    "value": "₹25.0 Lakh Cr",
-    "prevValue": "₹22.7 Lakh Cr",
-    "change": 10.1,
+    "value": "₹24.0 Lakh Cr",
+    "prevValue": "₹25.0 Lakh Cr",
+    "change": -4.0,
     "source": "NSE Pulse",
     "sourceUrl": "https://www.nseindia.com/research/publications-reports-nse-pulse",
-    "asOf": "Jun 2026",
+    "asOf": "Sep 2026",
     "history": [
       {
         "month": "Mar 2024",
@@ -8106,18 +8186,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Jun 2026",
         "value": 25.0
+      },
+      {
+        "month": "Sep 2026",
+        "value": 24.0
       }
     ]
   },
   {
     "category": "Market Cap by Investor Type",
     "param": "FPIs *",
-    "value": "₹70.7 Lakh Cr",
-    "prevValue": "₹64.6 Lakh Cr",
-    "change": 9.4,
+    "value": "₹68.1 Lakh Cr",
+    "prevValue": "₹70.7 Lakh Cr",
+    "change": -3.7,
     "source": "NSE Pulse",
     "sourceUrl": "https://www.nseindia.com/research/publications-reports-nse-pulse",
-    "asOf": "Jun 2026",
+    "asOf": "Sep 2026",
     "history": [
       {
         "month": "Mar 2024",
@@ -8158,18 +8242,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Jun 2026",
         "value": 70.7
+      },
+      {
+        "month": "Sep 2026",
+        "value": 68.1
       }
     ]
   },
   {
     "category": "Market Cap by Investor Type",
     "param": "Non-promoter corporate",
-    "value": "₹8.7 Lakh Cr",
-    "prevValue": "₹7.2 Lakh Cr",
-    "change": 20.8,
+    "value": "₹8.8 Lakh Cr",
+    "prevValue": "₹8.7 Lakh Cr",
+    "change": 1.1,
     "source": "NSE Pulse",
     "sourceUrl": "https://www.nseindia.com/research/publications-reports-nse-pulse",
-    "asOf": "Jun 2026",
+    "asOf": "Sep 2026",
     "history": [
       {
         "month": "Mar 2024",
@@ -8210,6 +8298,10 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Jun 2026",
         "value": 8.7
+      },
+      {
+        "month": "Sep 2026",
+        "value": 8.8
       }
     ]
   },
@@ -8217,11 +8309,11 @@ export const INDUSTRY_PARAMS = [
     "category": "Market Cap by Investor Type",
     "param": "Individual Investor",
     "value": "₹44.6 Lakh Cr",
-    "prevValue": "₹37.4 Lakh Cr",
-    "change": 19.3,
+    "prevValue": "₹44.6 Lakh Cr",
+    "change": 0.0,
     "source": "NSE Pulse",
     "sourceUrl": "https://www.nseindia.com/research/publications-reports-nse-pulse",
-    "asOf": "Jun 2026",
+    "asOf": "Sep 2026",
     "history": [
       {
         "month": "Mar 2024",
@@ -8262,18 +8354,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Jun 2026",
         "value": 44.6
+      },
+      {
+        "month": "Sep 2026",
+        "value": 44.6
       }
     ]
   },
   {
     "category": "Market Cap by Investor Type",
     "param": "Others **",
-    "value": "₹27.6 Lakh Cr",
-    "prevValue": "₹23.5 Lakh Cr",
-    "change": 17.4,
+    "value": "₹27.2 Lakh Cr",
+    "prevValue": "₹27.6 Lakh Cr",
+    "change": -1.4,
     "source": "NSE Pulse",
     "sourceUrl": "https://www.nseindia.com/research/publications-reports-nse-pulse",
-    "asOf": "Jun 2026",
+    "asOf": "Sep 2026",
     "history": [
       {
         "month": "Mar 2024",
@@ -8314,18 +8410,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Jun 2026",
         "value": 27.6
+      },
+      {
+        "month": "Sep 2026",
+        "value": 27.2
       }
     ]
   },
   {
     "category": "Market Turnover",
     "param": "Equity Volume",
-    "value": "₹2,644,322 Cr",
-    "prevValue": "₹2,735,711 Cr",
-    "change": -3.3,
+    "value": "₹2,486,622 Cr",
+    "prevValue": "₹2,644,322 Cr",
+    "change": -6.0,
     "source": "SEBI bulletin",
     "sourceUrl": "https://www.sebi.gov.in",
-    "asOf": "Sep 2026",
+    "asOf": "Oct 2026",
     "history": [
       {
         "month": "Apr 2024",
@@ -8446,18 +8546,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 2644322.0
+      },
+      {
+        "month": "Oct 2026",
+        "value": 2486622.42
       }
     ]
   },
   {
     "category": "Market Turnover",
     "param": "F&O Volume (Premium)",
-    "value": "₹1,562,802 Cr",
-    "prevValue": "₹1,281,099 Cr",
-    "change": 22.0,
+    "value": "₹2,120,152 Cr",
+    "prevValue": "₹1,562,802 Cr",
+    "change": 35.7,
     "source": "SEBI bulletin",
     "sourceUrl": "https://www.sebi.gov.in",
-    "asOf": "Sep 2026",
+    "asOf": "Oct 2026",
     "history": [
       {
         "month": "Apr 2024",
@@ -8578,18 +8682,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 1562802.0
+      },
+      {
+        "month": "Oct 2026",
+        "value": 2120151.67168299
       }
     ]
   },
   {
     "category": "Market Turnover",
     "param": "Total Volume (premium)",
-    "value": "₹4,207,124 Cr",
-    "prevValue": "₹4,016,810 Cr",
-    "change": 4.7,
+    "value": "₹4,606,774 Cr",
+    "prevValue": "₹4,207,124 Cr",
+    "change": 9.5,
     "source": "SEBI bulletin",
     "sourceUrl": "https://www.sebi.gov.in",
-    "asOf": "Sep 2026",
+    "asOf": "Oct 2026",
     "history": [
       {
         "month": "Apr 2024",
@@ -8710,18 +8818,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 4207124.0
+      },
+      {
+        "month": "Oct 2026",
+        "value": 4606774.09168299
       }
     ]
   },
   {
     "category": "Market Turnover",
     "param": "F&O Volume (Notional)",
-    "value": "₹816,094,572 Cr",
-    "prevValue": "₹725,917,342 Cr",
-    "change": 12.4,
+    "value": "₹1,014,598,144 Cr",
+    "prevValue": "₹816,094,572 Cr",
+    "change": 24.3,
     "source": "SEBI bulletin",
     "sourceUrl": "https://www.sebi.gov.in",
-    "asOf": "Sep 2026",
+    "asOf": "Oct 2026",
     "history": [
       {
         "month": "Apr 2024",
@@ -8842,18 +8954,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 816094572.3961941
+      },
+      {
+        "month": "Oct 2026",
+        "value": 1014598143.6968539
       }
     ]
   },
   {
     "category": "Market Turnover",
     "param": "Total Volume (Notional)",
-    "value": "₹818,738,894 Cr",
-    "prevValue": "₹728,653,053 Cr",
-    "change": 12.4,
+    "value": "₹1,017,084,766 Cr",
+    "prevValue": "₹818,738,894 Cr",
+    "change": 24.2,
     "source": "SEBI bulletin",
     "sourceUrl": "https://www.sebi.gov.in",
-    "asOf": "Sep 2026",
+    "asOf": "Oct 2026",
     "history": [
       {
         "month": "Apr 2024",
@@ -8974,18 +9090,22 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 818738894.3961941
+      },
+      {
+        "month": "Oct 2026",
+        "value": 1017084766.1168538
       }
     ]
   },
   {
     "category": "Margin Trading (MTF)",
     "param": "BSE MTF Book",
-    "value": "₹7,579 Cr",
-    "prevValue": "₹6,582 Cr",
-    "change": 15.1,
+    "value": "₹9,080 Cr",
+    "prevValue": "₹7,397 Cr",
+    "change": 22.8,
     "source": "BSE",
     "sourceUrl": "https://www.bseindia.com/markets/equity/eqreports/grossdel",
-    "asOf": "Sep 2026",
+    "asOf": "Nov 2026",
     "history": [
       {
         "month": "Apr 2024",
@@ -9088,6 +9208,10 @@ export const INDUSTRY_PARAMS = [
         "value": 4142.0
       },
       {
+        "month": "May 2026",
+        "value": 4977.0
+      },
+      {
         "month": "Jun 2026",
         "value": 5700.0
       },
@@ -9102,18 +9226,26 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 7579.0
+      },
+      {
+        "month": "Oct 2026",
+        "value": 7397.0
+      },
+      {
+        "month": "Nov 2026",
+        "value": 9080.0
       }
     ]
   },
   {
     "category": "Margin Trading (MTF)",
     "param": "NSE MTF Book",
-    "value": "₹143,982 Cr",
-    "prevValue": "₹145,924 Cr",
-    "change": -1.3,
+    "value": "₹147,502 Cr",
+    "prevValue": "₹143,928 Cr",
+    "change": 2.5,
     "source": "NSE",
     "sourceUrl": "https://www.nseindia.com/all-reports",
-    "asOf": "Sep 2026",
+    "asOf": "Nov 2026",
     "history": [
       {
         "month": "Apr 2024",
@@ -9216,6 +9348,10 @@ export const INDUSTRY_PARAMS = [
         "value": 116000.0
       },
       {
+        "month": "May 2026",
+        "value": 124552.0
+      },
+      {
         "month": "Jun 2026",
         "value": 135044.0
       },
@@ -9230,18 +9366,26 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 143982.0
+      },
+      {
+        "month": "Oct 2026",
+        "value": 143928.0
+      },
+      {
+        "month": "Nov 2026",
+        "value": 147502.0
       }
     ]
   },
   {
     "category": "Margin Trading (MTF)",
     "param": "Total MTF book",
-    "value": "₹151,561 Cr",
-    "prevValue": "₹152,506 Cr",
-    "change": -0.6,
+    "value": "₹156,582 Cr",
+    "prevValue": "₹151,325 Cr",
+    "change": 3.5,
     "source": "Internal calc.",
     "sourceUrl": "https://www.nseindia.com",
-    "asOf": "Sep 2026",
+    "asOf": "Nov 2026",
     "history": [
       {
         "month": "Apr 2024",
@@ -9344,6 +9488,10 @@ export const INDUSTRY_PARAMS = [
         "value": 120142.0
       },
       {
+        "month": "May 2026",
+        "value": 129529.0
+      },
+      {
         "month": "Jun 2026",
         "value": 140744.0
       },
@@ -9358,6 +9506,14 @@ export const INDUSTRY_PARAMS = [
       {
         "month": "Sep 2026",
         "value": 151561.0
+      },
+      {
+        "month": "Oct 2026",
+        "value": 151325.0
+      },
+      {
+        "month": "Nov 2026",
+        "value": 156582.0
       }
     ]
   },

@@ -45,10 +45,10 @@ jobs:
         run: pip install pandas openpyxl
 
       - name: Generate frontend data from Excel
-        if: hashFiles('Industry data.xlsx') != ''
+        if: hashFiles('Industry data - Updated.xlsx') != ''
         run: |
-          rm -f -- '~$Industry data.xlsx'
-          python scripts/generate_data.py "Industry data.xlsx"
+          rm -f -- '~$Industry data - Updated.xlsx'
+          python scripts/generate_data.py "Industry data - Updated.xlsx"
 
       - name: Generate news data
         run: python scripts/generate_news.py
