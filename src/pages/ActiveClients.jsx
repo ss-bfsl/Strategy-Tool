@@ -6,7 +6,7 @@ import { Search, Users, TrendingUp, Trophy } from 'lucide-react';
 
 export default function ActiveClients() {
   const { data, ...fetchMeta } = useDataset('brokerLeaderboard', 'monthly');
-  const [sortKey, setSortKey] = useState('rank');
+  const [sortKey, setSortKey] = useState('activeClients');
   const [sortDirection, setSortDirection] = useState('desc');
   const [selected, setSelected] = useState(null);
   const [query, setQuery] = useState('');

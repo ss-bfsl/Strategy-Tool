@@ -10,9 +10,9 @@ export const BROKER_LEADERBOARD = [
   {
     "rank": 1,
     "broker": "Groww Invest Tech Private Limited",
-    "activeClients": 13752402,
-    "marketShare": 30.11,
-    "change": 2.26,
+    "activeClients": 13848400,
+    "marketShare": 30.22,
+    "change": 0.7,
     "history": [
       {
         "month": "Apr 2026",
@@ -41,15 +41,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 13752402
+      },
+      {
+        "month": "Nov 2026",
+        "value": 13848400
       }
     ]
   },
   {
     "rank": 2,
     "broker": "Angel One Limited",
-    "activeClients": 6998516,
-    "marketShare": 15.32,
-    "change": 3.59,
+    "activeClients": 6998213,
+    "marketShare": 15.27,
+    "change": -0.0,
     "history": [
       {
         "month": "Apr 2026",
@@ -78,15 +82,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 6998516
+      },
+      {
+        "month": "Nov 2026",
+        "value": 6998213
       }
     ]
   },
   {
     "rank": 3,
     "broker": "Zerodha Broking Limited",
-    "activeClients": 6759106,
-    "marketShare": 14.8,
-    "change": -0.48,
+    "activeClients": 6774567,
+    "marketShare": 14.78,
+    "change": 0.23,
     "history": [
       {
         "month": "Apr 2026",
@@ -115,15 +123,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 6759106
+      },
+      {
+        "month": "Nov 2026",
+        "value": 6774567
       }
     ]
   },
   {
     "rank": 4,
     "broker": "Icici Securities Limited",
-    "activeClients": 2164341,
-    "marketShare": 4.74,
-    "change": 0.17,
+    "activeClients": 2164360,
+    "marketShare": 4.72,
+    "change": 0.0,
     "history": [
       {
         "month": "Apr 2026",
@@ -152,15 +164,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 2164341
+      },
+      {
+        "month": "Nov 2026",
+        "value": 2164360
       }
     ]
   },
   {
     "rank": 5,
     "broker": "Upstox Securities Private Limited",
-    "activeClients": 1842937,
-    "marketShare": 4.03,
-    "change": -0.61,
+    "activeClients": 1821432,
+    "marketShare": 3.97,
+    "change": -1.17,
     "history": [
       {
         "month": "Apr 2026",
@@ -189,15 +205,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1842937
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1821432
       }
     ]
   },
   {
     "rank": 6,
     "broker": "Kotak Securities Ltd.",
-    "activeClients": 1404735,
-    "marketShare": 3.08,
-    "change": 0.93,
+    "activeClients": 1408360,
+    "marketShare": 3.07,
+    "change": 0.26,
     "history": [
       {
         "month": "Apr 2026",
@@ -226,15 +246,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1404735
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1408360
       }
     ]
   },
   {
     "rank": 7,
     "broker": "Hdfc Securities Ltd.",
-    "activeClients": 1360386,
+    "activeClients": 1366800,
     "marketShare": 2.98,
-    "change": 0.48,
+    "change": 0.47,
     "history": [
       {
         "month": "Apr 2026",
@@ -263,15 +287,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1360386
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1366800
       }
     ]
   },
   {
     "rank": 8,
     "broker": "Raise Securities Private Limited (formerly Known As Moneylicious Securities Private Limited) (dhan App)",
-    "activeClients": 1146640,
-    "marketShare": 2.51,
-    "change": 2.3,
+    "activeClients": 1162804,
+    "marketShare": 2.54,
+    "change": 1.41,
     "history": [
       {
         "month": "Apr 2026",
@@ -300,52 +328,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1146640
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1162804
       }
     ]
   },
   {
     "rank": 9,
-    "broker": "Others",
-    "activeClients": 1057212,
-    "marketShare": NaN,
-    "change": 1.6,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 1778504
-      },
-      {
-        "month": "May 2026",
-        "value": 1356333
-      },
-      {
-        "month": "Jun 2026",
-        "value": 1218372
-      },
-      {
-        "month": "Jul 2026",
-        "value": 1080874
-      },
-      {
-        "month": "Aug 2026",
-        "value": 1036079
-      },
-      {
-        "month": "Sep 2026",
-        "value": 1040539
-      },
-      {
-        "month": "Oct 2026",
-        "value": 1057212
-      }
-    ]
-  },
-  {
-    "rank": 10,
     "broker": "Sbicap Securities Limited",
-    "activeClients": 1004107,
+    "activeClients": 1008886,
     "marketShare": 2.2,
-    "change": -1.68,
+    "change": 0.48,
     "history": [
       {
         "month": "Apr 2026",
@@ -374,15 +369,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1004107
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1008886
       }
     ]
   },
   {
-    "rank": 11,
+    "rank": 10,
     "broker": "Motilal Oswal Financial Services Limited",
-    "activeClients": 916270,
-    "marketShare": 2.01,
-    "change": 0.8,
+    "activeClients": 909977,
+    "marketShare": 1.99,
+    "change": -0.69,
     "history": [
       {
         "month": "Apr 2026",
@@ -411,52 +410,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 916270
+      },
+      {
+        "month": "Nov 2026",
+        "value": 909977
       }
     ]
   },
   {
-    "rank": 12,
-    "broker": "Paytm Money Ltd.",
-    "activeClients": 730292,
-    "marketShare": 1.6,
-    "change": -4.26,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 861706
-      },
-      {
-        "month": "May 2026",
-        "value": 846460
-      },
-      {
-        "month": "Jun 2026",
-        "value": 826579
-      },
-      {
-        "month": "Jul 2026",
-        "value": 799855
-      },
-      {
-        "month": "Aug 2026",
-        "value": 790743
-      },
-      {
-        "month": "Sep 2026",
-        "value": 762793
-      },
-      {
-        "month": "Oct 2026",
-        "value": 730292
-      }
-    ]
-  },
-  {
-    "rank": 13,
+    "rank": 11,
     "broker": "Indstocks Private Limited",
-    "activeClients": 720574,
+    "activeClients": 722254,
     "marketShare": 1.58,
-    "change": 0.26,
+    "change": 0.23,
     "history": [
       {
         "month": "Apr 2026",
@@ -485,15 +451,60 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 720574
+      },
+      {
+        "month": "Nov 2026",
+        "value": 722254
       }
     ]
   },
   {
-    "rank": 14,
+    "rank": 12,
+    "broker": "Paytm Money Ltd.",
+    "activeClients": 701101,
+    "marketShare": 1.53,
+    "change": -4.0,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 861706
+      },
+      {
+        "month": "May 2026",
+        "value": 846460
+      },
+      {
+        "month": "Jun 2026",
+        "value": 826579
+      },
+      {
+        "month": "Jul 2026",
+        "value": 799855
+      },
+      {
+        "month": "Aug 2026",
+        "value": 790743
+      },
+      {
+        "month": "Sep 2026",
+        "value": 762793
+      },
+      {
+        "month": "Oct 2026",
+        "value": 730292
+      },
+      {
+        "month": "Nov 2026",
+        "value": 701101
+      }
+    ]
+  },
+  {
+    "rank": 13,
     "broker": "Sharekhan Ltd.",
-    "activeClients": 529021,
-    "marketShare": 1.16,
-    "change": 0.29,
+    "activeClients": 525823,
+    "marketShare": 1.15,
+    "change": -0.6,
     "history": [
       {
         "month": "Apr 2026",
@@ -522,15 +533,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 529021
+      },
+      {
+        "month": "Nov 2026",
+        "value": 525823
       }
     ]
   },
   {
-    "rank": 15,
+    "rank": 14,
     "broker": "Axis Securities Limited",
-    "activeClients": 421853,
-    "marketShare": 0.92,
-    "change": -1.47,
+    "activeClients": 416645,
+    "marketShare": 0.91,
+    "change": -1.23,
     "history": [
       {
         "month": "Apr 2026",
@@ -559,89 +574,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 421853
+      },
+      {
+        "month": "Nov 2026",
+        "value": 416645
       }
     ]
   },
   {
-    "rank": 16,
-    "broker": "Iifl Capital Services Ltd.",
-    "activeClients": 346052,
-    "marketShare": 0.76,
-    "change": 1.49,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 341109
-      },
-      {
-        "month": "May 2026",
-        "value": 328655
-      },
-      {
-        "month": "Jun 2026",
-        "value": 326236
-      },
-      {
-        "month": "Jul 2026",
-        "value": 333471
-      },
-      {
-        "month": "Aug 2026",
-        "value": 338771
-      },
-      {
-        "month": "Sep 2026",
-        "value": 340957
-      },
-      {
-        "month": "Oct 2026",
-        "value": 346052
-      }
-    ]
-  },
-  {
-    "rank": 17,
-    "broker": "5paisa Capital Limited",
-    "activeClients": 321263,
-    "marketShare": 0.7,
-    "change": 0.03,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 331486
-      },
-      {
-        "month": "May 2026",
-        "value": 325999
-      },
-      {
-        "month": "Jun 2026",
-        "value": 320693
-      },
-      {
-        "month": "Jul 2026",
-        "value": 315412
-      },
-      {
-        "month": "Aug 2026",
-        "value": 321573
-      },
-      {
-        "month": "Sep 2026",
-        "value": 321174
-      },
-      {
-        "month": "Oct 2026",
-        "value": 321263
-      }
-    ]
-  },
-  {
-    "rank": 18,
+    "rank": 15,
     "broker": "Aaritya Broking Private Ltd (Sahi)",
-    "activeClients": 315400,
-    "marketShare": 0.69,
-    "change": 12.23,
+    "activeClients": 352911,
+    "marketShare": 0.77,
+    "change": 11.89,
     "history": [
       {
         "month": "Apr 2026",
@@ -670,15 +615,142 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 315400
+      },
+      {
+        "month": "Nov 2026",
+        "value": 352911
+      }
+    ]
+  },
+  {
+    "rank": 16,
+    "broker": "Iifl Capital Services Ltd.",
+    "activeClients": 344262,
+    "marketShare": 0.75,
+    "change": -0.52,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 341109
+      },
+      {
+        "month": "May 2026",
+        "value": 328655
+      },
+      {
+        "month": "Jun 2026",
+        "value": 326236
+      },
+      {
+        "month": "Jul 2026",
+        "value": 333471
+      },
+      {
+        "month": "Aug 2026",
+        "value": 338771
+      },
+      {
+        "month": "Sep 2026",
+        "value": 340957
+      },
+      {
+        "month": "Oct 2026",
+        "value": 346052
+      },
+      {
+        "month": "Nov 2026",
+        "value": 344262
+      }
+    ]
+  },
+  {
+    "rank": 17,
+    "broker": "5paisa Capital Limited",
+    "activeClients": 319950,
+    "marketShare": 0.7,
+    "change": -0.41,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 331486
+      },
+      {
+        "month": "May 2026",
+        "value": 325999
+      },
+      {
+        "month": "Jun 2026",
+        "value": 320693
+      },
+      {
+        "month": "Jul 2026",
+        "value": 315412
+      },
+      {
+        "month": "Aug 2026",
+        "value": 321573
+      },
+      {
+        "month": "Sep 2026",
+        "value": 321174
+      },
+      {
+        "month": "Oct 2026",
+        "value": 321263
+      },
+      {
+        "month": "Nov 2026",
+        "value": 319950
+      }
+    ]
+  },
+  {
+    "rank": 18,
+    "broker": "Others",
+    "activeClients": 307995,
+    "marketShare": NaN,
+    "change": -70.87,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 1778504
+      },
+      {
+        "month": "May 2026",
+        "value": 1356333
+      },
+      {
+        "month": "Jun 2026",
+        "value": 1218372
+      },
+      {
+        "month": "Jul 2026",
+        "value": 1080874
+      },
+      {
+        "month": "Aug 2026",
+        "value": 1036079
+      },
+      {
+        "month": "Sep 2026",
+        "value": 1040539
+      },
+      {
+        "month": "Oct 2026",
+        "value": 1057212
+      },
+      {
+        "month": "Nov 2026",
+        "value": 307995
       }
     ]
   },
   {
     "rank": 19,
     "broker": "Choice Equity Broking Private Limited",
-    "activeClients": 243203,
-    "marketShare": 0.53,
-    "change": 0.45,
+    "activeClients": 245672,
+    "marketShare": 0.54,
+    "change": 1.02,
     "history": [
       {
         "month": "Apr 2026",
@@ -707,15 +779,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 243203
+      },
+      {
+        "month": "Nov 2026",
+        "value": 245672
       }
     ]
   },
   {
     "rank": 20,
     "broker": "Phonepe Wealth Broking Private Limited",
-    "activeClients": 213639,
-    "marketShare": 0.47,
-    "change": 3.41,
+    "activeClients": 217825,
+    "marketShare": 0.48,
+    "change": 1.96,
     "history": [
       {
         "month": "Apr 2026",
@@ -744,89 +820,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 213639
+      },
+      {
+        "month": "Nov 2026",
+        "value": 217825
       }
     ]
   },
   {
     "rank": 21,
-    "broker": "Geojit Investments Limited",
-    "activeClients": 200967,
-    "marketShare": 0.44,
-    "change": -3.14,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 216303
-      },
-      {
-        "month": "May 2026",
-        "value": 214157
-      },
-      {
-        "month": "Jun 2026",
-        "value": 211409
-      },
-      {
-        "month": "Jul 2026",
-        "value": 209053
-      },
-      {
-        "month": "Aug 2026",
-        "value": 209373
-      },
-      {
-        "month": "Sep 2026",
-        "value": 207487
-      },
-      {
-        "month": "Oct 2026",
-        "value": 200967
-      }
-    ]
-  },
-  {
-    "rank": 22,
-    "broker": "Fyers Securities Private Limited",
-    "activeClients": 199413,
-    "marketShare": NaN,
-    "change": 1.03,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 200810
-      },
-      {
-        "month": "May 2026",
-        "value": 196906
-      },
-      {
-        "month": "Jun 2026",
-        "value": 195684
-      },
-      {
-        "month": "Jul 2026",
-        "value": 195119
-      },
-      {
-        "month": "Aug 2026",
-        "value": 196429
-      },
-      {
-        "month": "Sep 2026",
-        "value": 197380
-      },
-      {
-        "month": "Oct 2026",
-        "value": 199413
-      }
-    ]
-  },
-  {
-    "rank": 23,
     "broker": "Nu Investors Technologies Private Limited (lemonn)",
-    "activeClients": 178748,
-    "marketShare": NaN,
-    "change": 17.4,
+    "activeClients": 207775,
+    "marketShare": 0.45,
+    "change": 16.24,
     "history": [
       {
         "month": "Apr 2026",
@@ -855,15 +861,101 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 178748
+      },
+      {
+        "month": "Nov 2026",
+        "value": 207775
+      }
+    ]
+  },
+  {
+    "rank": 22,
+    "broker": "Geojit Investments Limited",
+    "activeClients": 204456,
+    "marketShare": 0.45,
+    "change": 1.74,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 216303
+      },
+      {
+        "month": "May 2026",
+        "value": 214157
+      },
+      {
+        "month": "Jun 2026",
+        "value": 211409
+      },
+      {
+        "month": "Jul 2026",
+        "value": 209053
+      },
+      {
+        "month": "Aug 2026",
+        "value": 209373
+      },
+      {
+        "month": "Sep 2026",
+        "value": 207487
+      },
+      {
+        "month": "Oct 2026",
+        "value": 200967
+      },
+      {
+        "month": "Nov 2026",
+        "value": 204456
+      }
+    ]
+  },
+  {
+    "rank": 23,
+    "broker": "Fyers Securities Private Limited",
+    "activeClients": 201635,
+    "marketShare": 0.44,
+    "change": 1.11,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 200810
+      },
+      {
+        "month": "May 2026",
+        "value": 196906
+      },
+      {
+        "month": "Jun 2026",
+        "value": 195684
+      },
+      {
+        "month": "Jul 2026",
+        "value": 195119
+      },
+      {
+        "month": "Aug 2026",
+        "value": 196429
+      },
+      {
+        "month": "Sep 2026",
+        "value": 197380
+      },
+      {
+        "month": "Oct 2026",
+        "value": 199413
+      },
+      {
+        "month": "Nov 2026",
+        "value": 201635
       }
     ]
   },
   {
     "rank": 24,
     "broker": "Mirae Asset Capital Markets ( India ) Private Limited",
-    "activeClients": 177283,
-    "marketShare": NaN,
-    "change": -3.54,
+    "activeClients": 171652,
+    "marketShare": 0.37,
+    "change": -3.18,
     "history": [
       {
         "month": "Apr 2026",
@@ -892,15 +984,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 177283
+      },
+      {
+        "month": "Nov 2026",
+        "value": 171652
       }
     ]
   },
   {
     "rank": 25,
     "broker": "Jainam Broking Limited",
-    "activeClients": 160575,
-    "marketShare": NaN,
-    "change": 4.3,
+    "activeClients": 161834,
+    "marketShare": 0.35,
+    "change": 0.78,
     "history": [
       {
         "month": "Apr 2026",
@@ -929,15 +1025,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 160575
+      },
+      {
+        "month": "Nov 2026",
+        "value": 161834
       }
     ]
   },
   {
     "rank": 26,
     "broker": "Smc Global Securities Ltd.",
-    "activeClients": 159550,
-    "marketShare": NaN,
-    "change": -0.02,
+    "activeClients": 158607,
+    "marketShare": 0.35,
+    "change": -0.59,
     "history": [
       {
         "month": "Apr 2026",
@@ -966,15 +1066,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 159550
+      },
+      {
+        "month": "Nov 2026",
+        "value": 158607
       }
     ]
   },
   {
     "rank": 27,
     "broker": "Anand Rathi Share And Stock Brokers Limited",
-    "activeClients": 155883,
-    "marketShare": NaN,
-    "change": 1.73,
+    "activeClients": 155336,
+    "marketShare": 0.34,
+    "change": -0.35,
     "history": [
       {
         "month": "Apr 2026",
@@ -1003,15 +1107,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 155883
+      },
+      {
+        "month": "Nov 2026",
+        "value": 155336
       }
     ]
   },
   {
     "rank": 28,
     "broker": "Nuvama Wealth And Investment Limited.",
-    "activeClients": 138045,
-    "marketShare": NaN,
-    "change": -0.22,
+    "activeClients": 137856,
+    "marketShare": 0.3,
+    "change": -0.14,
     "history": [
       {
         "month": "Apr 2026",
@@ -1040,15 +1148,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 138045
+      },
+      {
+        "month": "Nov 2026",
+        "value": 137856
       }
     ]
   },
   {
     "rank": 29,
     "broker": "Nirmal Bang Securities Pvt. Ltd.",
-    "activeClients": 135865,
-    "marketShare": NaN,
-    "change": 0.27,
+    "activeClients": 135043,
+    "marketShare": 0.29,
+    "change": -0.61,
     "history": [
       {
         "month": "Apr 2026",
@@ -1077,15 +1189,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 135865
+      },
+      {
+        "month": "Nov 2026",
+        "value": 135043
       }
     ]
   },
   {
     "rank": 30,
     "broker": "Marwadi Shares And Finance Limited",
-    "activeClients": 134859,
-    "marketShare": NaN,
-    "change": 2.35,
+    "activeClients": 133876,
+    "marketShare": 0.29,
+    "change": -0.73,
     "history": [
       {
         "month": "May 2026",
@@ -1110,15 +1226,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 134859
+      },
+      {
+        "month": "Nov 2026",
+        "value": 133876
       }
     ]
   },
   {
     "rank": 31,
     "broker": "Religare Broking Limited",
-    "activeClients": 124670,
-    "marketShare": NaN,
-    "change": -0.91,
+    "activeClients": 123812,
+    "marketShare": 0.27,
+    "change": -0.69,
     "history": [
       {
         "month": "Apr 2026",
@@ -1147,15 +1267,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 124670
+      },
+      {
+        "month": "Nov 2026",
+        "value": 123812
       }
     ]
   },
   {
     "rank": 32,
     "broker": "Jm Financial Services Limited",
-    "activeClients": 113283,
-    "marketShare": NaN,
-    "change": -0.09,
+    "activeClients": 112295,
+    "marketShare": 0.25,
+    "change": -0.87,
     "history": [
       {
         "month": "Apr 2026",
@@ -1184,15 +1308,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 113283
+      },
+      {
+        "month": "Nov 2026",
+        "value": 112295
       }
     ]
   },
   {
     "rank": 33,
     "broker": "Ventura Securities Limited",
-    "activeClients": 99757,
-    "marketShare": NaN,
-    "change": 0.08,
+    "activeClients": 99351,
+    "marketShare": 0.22,
+    "change": -0.41,
     "history": [
       {
         "month": "May 2026",
@@ -1217,15 +1345,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 99757
+      },
+      {
+        "month": "Nov 2026",
+        "value": 99351
       }
     ]
   },
   {
     "rank": 34,
     "broker": "Alice Blue Fin Svcs P Ltd",
-    "activeClients": 95440,
-    "marketShare": NaN,
-    "change": 0.55,
+    "activeClients": 96323,
+    "marketShare": 0.21,
+    "change": 0.93,
     "history": [
       {
         "month": "Apr 2026",
@@ -1254,15 +1386,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 95440
+      },
+      {
+        "month": "Nov 2026",
+        "value": 96323
       }
     ]
   },
   {
     "rank": 35,
     "broker": "Yes Securities (india) Limited",
-    "activeClients": 95134,
-    "marketShare": NaN,
-    "change": -0.55,
+    "activeClients": 94893,
+    "marketShare": 0.21,
+    "change": -0.25,
     "history": [
       {
         "month": "Apr 2026",
@@ -1291,15 +1427,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 95134
+      },
+      {
+        "month": "Nov 2026",
+        "value": 94893
       }
     ]
   },
   {
     "rank": 36,
     "broker": "Finvasia Securities Private Limited",
-    "activeClients": 90985,
-    "marketShare": NaN,
-    "change": -1.31,
+    "activeClients": 89896,
+    "marketShare": 0.2,
+    "change": -1.2,
     "history": [
       {
         "month": "Apr 2026",
@@ -1328,15 +1468,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 90985
+      },
+      {
+        "month": "Nov 2026",
+        "value": 89896
       }
     ]
   },
   {
     "rank": 37,
     "broker": "Moneywise Finvest Limited (Stoxkart)",
-    "activeClients": 81738,
-    "marketShare": NaN,
-    "change": 0.45,
+    "activeClients": 82617,
+    "marketShare": 0.18,
+    "change": 1.08,
     "history": [
       {
         "month": "Apr 2026",
@@ -1365,15 +1509,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 81738
+      },
+      {
+        "month": "Nov 2026",
+        "value": 82617
       }
     ]
   },
   {
     "rank": 38,
     "broker": "Tradebulls Securities (p) Ltd.",
-    "activeClients": 79312,
-    "marketShare": NaN,
-    "change": 1.35,
+    "activeClients": 78498,
+    "marketShare": 0.17,
+    "change": -1.03,
     "history": [
       {
         "month": "Apr 2026",
@@ -1402,15 +1550,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 79312
+      },
+      {
+        "month": "Nov 2026",
+        "value": 78498
       }
     ]
   },
   {
     "rank": 39,
     "broker": "Nj India Invest Private Limited",
-    "activeClients": 75941,
-    "marketShare": NaN,
-    "change": 1.73,
+    "activeClients": 75777,
+    "marketShare": 0.17,
+    "change": -0.22,
     "history": [
       {
         "month": "Apr 2026",
@@ -1439,15 +1591,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 75941
+      },
+      {
+        "month": "Nov 2026",
+        "value": 75777
       }
     ]
   },
   {
     "rank": 40,
     "broker": "Stockholding Services Limited",
-    "activeClients": 69998,
-    "marketShare": NaN,
-    "change": -1.54,
+    "activeClients": 69514,
+    "marketShare": 0.15,
+    "change": -0.69,
     "history": [
       {
         "month": "Apr 2026",
@@ -1476,52 +1632,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 69998
+      },
+      {
+        "month": "Nov 2026",
+        "value": 69514
       }
     ]
   },
   {
     "rank": 41,
-    "broker": "Aditya Birla Money Limited",
-    "activeClients": 68762,
-    "marketShare": NaN,
-    "change": 0.04,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 68417
-      },
-      {
-        "month": "May 2026",
-        "value": 68170
-      },
-      {
-        "month": "Jun 2026",
-        "value": 68006
-      },
-      {
-        "month": "Jul 2026",
-        "value": 67870
-      },
-      {
-        "month": "Aug 2026",
-        "value": 68323
-      },
-      {
-        "month": "Sep 2026",
-        "value": 68735
-      },
-      {
-        "month": "Oct 2026",
-        "value": 68762
-      }
-    ]
-  },
-  {
-    "rank": 42,
     "broker": "Bajaj Financial Securities Ltd.",
-    "activeClients": 68012,
-    "marketShare": NaN,
-    "change": 1.6,
+    "activeClients": 69253,
+    "marketShare": 0.15,
+    "change": 1.82,
     "history": [
       {
         "month": "Apr 2026",
@@ -1550,15 +1673,60 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 68012
+      },
+      {
+        "month": "Nov 2026",
+        "value": 69253
+      }
+    ]
+  },
+  {
+    "rank": 42,
+    "broker": "Aditya Birla Money Limited",
+    "activeClients": 69020,
+    "marketShare": 0.15,
+    "change": 0.38,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 68417
+      },
+      {
+        "month": "May 2026",
+        "value": 68170
+      },
+      {
+        "month": "Jun 2026",
+        "value": 68006
+      },
+      {
+        "month": "Jul 2026",
+        "value": 67870
+      },
+      {
+        "month": "Aug 2026",
+        "value": 68323
+      },
+      {
+        "month": "Sep 2026",
+        "value": 68735
+      },
+      {
+        "month": "Oct 2026",
+        "value": 68762
+      },
+      {
+        "month": "Nov 2026",
+        "value": 69020
       }
     ]
   },
   {
     "rank": 43,
     "broker": "Master Capital Services Limited",
-    "activeClients": 61965,
-    "marketShare": NaN,
-    "change": 4.85,
+    "activeClients": 62379,
+    "marketShare": 0.14,
+    "change": 0.67,
     "history": [
       {
         "month": "Apr 2026",
@@ -1587,15 +1755,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 61965
+      },
+      {
+        "month": "Nov 2026",
+        "value": 62379
       }
     ]
   },
   {
     "rank": 44,
     "broker": "Indiabulls Securities Limited (formerly Known As Dhani Stocks Limited)",
-    "activeClients": 61109,
-    "marketShare": NaN,
-    "change": -0.4,
+    "activeClients": 60635,
+    "marketShare": 0.13,
+    "change": -0.78,
     "history": [
       {
         "month": "Apr 2026",
@@ -1624,52 +1796,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 61109
+      },
+      {
+        "month": "Nov 2026",
+        "value": 60635
       }
     ]
   },
   {
     "rank": 45,
-    "broker": "Jhaveri Securities Limited",
-    "activeClients": 60703,
-    "marketShare": NaN,
-    "change": 2.28,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 58508
-      },
-      {
-        "month": "May 2026",
-        "value": 58384
-      },
-      {
-        "month": "Jun 2026",
-        "value": 58061
-      },
-      {
-        "month": "Jul 2026",
-        "value": 58016
-      },
-      {
-        "month": "Aug 2026",
-        "value": 58790
-      },
-      {
-        "month": "Sep 2026",
-        "value": 59352
-      },
-      {
-        "month": "Oct 2026",
-        "value": 60703
-      }
-    ]
-  },
-  {
-    "rank": 46,
     "broker": "Idbi Capital Markets & Securities Ltd.",
-    "activeClients": 59626,
-    "marketShare": NaN,
-    "change": 1.9,
+    "activeClients": 60180,
+    "marketShare": 0.13,
+    "change": 0.93,
     "history": [
       {
         "month": "Apr 2026",
@@ -1698,15 +1837,60 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 59626
+      },
+      {
+        "month": "Nov 2026",
+        "value": 60180
+      }
+    ]
+  },
+  {
+    "rank": 46,
+    "broker": "Jhaveri Securities Limited",
+    "activeClients": 60162,
+    "marketShare": 0.13,
+    "change": -0.89,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 58508
+      },
+      {
+        "month": "May 2026",
+        "value": 58384
+      },
+      {
+        "month": "Jun 2026",
+        "value": 58061
+      },
+      {
+        "month": "Jul 2026",
+        "value": 58016
+      },
+      {
+        "month": "Aug 2026",
+        "value": 58790
+      },
+      {
+        "month": "Sep 2026",
+        "value": 59352
+      },
+      {
+        "month": "Oct 2026",
+        "value": 60703
+      },
+      {
+        "month": "Nov 2026",
+        "value": 60162
       }
     ]
   },
   {
     "rank": 47,
     "broker": "Arihant Capital Markets Limited",
-    "activeClients": 55893,
-    "marketShare": NaN,
-    "change": 1.34,
+    "activeClients": 55850,
+    "marketShare": 0.12,
+    "change": -0.08,
     "history": [
       {
         "month": "Apr 2026",
@@ -1735,15 +1919,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 55893
+      },
+      {
+        "month": "Nov 2026",
+        "value": 55850
       }
     ]
   },
   {
     "rank": 48,
     "broker": "Bonanza Portfolio Ltd.",
-    "activeClients": 55696,
-    "marketShare": NaN,
-    "change": 1.01,
+    "activeClients": 55732,
+    "marketShare": 0.12,
+    "change": 0.06,
     "history": [
       {
         "month": "Apr 2026",
@@ -1772,15 +1960,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 55696
+      },
+      {
+        "month": "Nov 2026",
+        "value": 55732
       }
     ]
   },
   {
     "rank": 49,
     "broker": "Monarch Networth Capital Limited",
-    "activeClients": 51913,
-    "marketShare": NaN,
-    "change": 1.34,
+    "activeClients": 51660,
+    "marketShare": 0.11,
+    "change": -0.49,
     "history": [
       {
         "month": "May 2026",
@@ -1805,89 +1997,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 51913
+      },
+      {
+        "month": "Nov 2026",
+        "value": 51660
       }
     ]
   },
   {
     "rank": 50,
-    "broker": "Globe Capital Market Limited",
-    "activeClients": 51716,
-    "marketShare": NaN,
-    "change": -1.18,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 54618
-      },
-      {
-        "month": "May 2026",
-        "value": 54061
-      },
-      {
-        "month": "Jun 2026",
-        "value": 53628
-      },
-      {
-        "month": "Jul 2026",
-        "value": 52829
-      },
-      {
-        "month": "Aug 2026",
-        "value": 52849
-      },
-      {
-        "month": "Sep 2026",
-        "value": 52333
-      },
-      {
-        "month": "Oct 2026",
-        "value": 51716
-      }
-    ]
-  },
-  {
-    "rank": 51,
-    "broker": "Samco Securities Limited",
-    "activeClients": 51500,
-    "marketShare": NaN,
-    "change": -1.8,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 50359
-      },
-      {
-        "month": "May 2026",
-        "value": 49201
-      },
-      {
-        "month": "Jun 2026",
-        "value": 48322
-      },
-      {
-        "month": "Jul 2026",
-        "value": 52198
-      },
-      {
-        "month": "Aug 2026",
-        "value": 53166
-      },
-      {
-        "month": "Sep 2026",
-        "value": 52444
-      },
-      {
-        "month": "Oct 2026",
-        "value": 51500
-      }
-    ]
-  },
-  {
-    "rank": 52,
     "broker": "Integrated Enterprises (india) Private Limited",
-    "activeClients": 50917,
-    "marketShare": NaN,
-    "change": -0.14,
+    "activeClients": 51416,
+    "marketShare": 0.11,
+    "change": 0.98,
     "history": [
       {
         "month": "Apr 2026",
@@ -1916,15 +2038,138 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 50917
+      },
+      {
+        "month": "Nov 2026",
+        "value": 51416
+      }
+    ]
+  },
+  {
+    "rank": 51,
+    "broker": "Globe Capital Market Limited",
+    "activeClients": 50989,
+    "marketShare": 0.11,
+    "change": -1.41,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 54618
+      },
+      {
+        "month": "May 2026",
+        "value": 54061
+      },
+      {
+        "month": "Jun 2026",
+        "value": 53628
+      },
+      {
+        "month": "Jul 2026",
+        "value": 52829
+      },
+      {
+        "month": "Aug 2026",
+        "value": 52849
+      },
+      {
+        "month": "Sep 2026",
+        "value": 52333
+      },
+      {
+        "month": "Oct 2026",
+        "value": 51716
+      },
+      {
+        "month": "Nov 2026",
+        "value": 50989
+      }
+    ]
+  },
+  {
+    "rank": 52,
+    "broker": "South Asian Stocks Ltd. (incredstocko.in)",
+    "activeClients": 50376,
+    "marketShare": 0.11,
+    "change": 3.66,
+    "history": [
+      {
+        "month": "May 2026",
+        "value": 13659
+      },
+      {
+        "month": "Jun 2026",
+        "value": 17543
+      },
+      {
+        "month": "Jul 2026",
+        "value": 32150
+      },
+      {
+        "month": "Aug 2026",
+        "value": 41057
+      },
+      {
+        "month": "Sep 2026",
+        "value": 44365
+      },
+      {
+        "month": "Oct 2026",
+        "value": 48597
+      },
+      {
+        "month": "Nov 2026",
+        "value": 50376
       }
     ]
   },
   {
     "rank": 53,
+    "broker": "Samco Securities Limited",
+    "activeClients": 50128,
+    "marketShare": 0.11,
+    "change": -2.66,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 50359
+      },
+      {
+        "month": "May 2026",
+        "value": 49201
+      },
+      {
+        "month": "Jun 2026",
+        "value": 48322
+      },
+      {
+        "month": "Jul 2026",
+        "value": 52198
+      },
+      {
+        "month": "Aug 2026",
+        "value": 53166
+      },
+      {
+        "month": "Sep 2026",
+        "value": 52444
+      },
+      {
+        "month": "Oct 2026",
+        "value": 51500
+      },
+      {
+        "month": "Nov 2026",
+        "value": 50128
+      }
+    ]
+  },
+  {
+    "rank": 54,
     "broker": "Swastika Investmart Limited",
-    "activeClients": 50550,
-    "marketShare": NaN,
-    "change": 0.8,
+    "activeClients": 50075,
+    "marketShare": 0.11,
+    "change": -0.94,
     "history": [
       {
         "month": "Apr 2026",
@@ -1953,15 +2198,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 50550
+      },
+      {
+        "month": "Nov 2026",
+        "value": 50075
       }
     ]
   },
   {
-    "rank": 54,
+    "rank": 55,
     "broker": "Indusind Securities (Reliance Securities Limited)",
-    "activeClients": 48688,
-    "marketShare": NaN,
-    "change": 0.16,
+    "activeClients": 48371,
+    "marketShare": 0.11,
+    "change": -0.65,
     "history": [
       {
         "month": "Apr 2026",
@@ -1986,48 +2235,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 48688
-      }
-    ]
-  },
-  {
-    "rank": 55,
-    "broker": "South Asian Stocks Ltd. (incredstocko.in)",
-    "activeClients": 48597,
-    "marketShare": NaN,
-    "change": 9.54,
-    "history": [
-      {
-        "month": "May 2026",
-        "value": 13659
       },
       {
-        "month": "Jun 2026",
-        "value": 17543
-      },
-      {
-        "month": "Jul 2026",
-        "value": 32150
-      },
-      {
-        "month": "Aug 2026",
-        "value": 41057
-      },
-      {
-        "month": "Sep 2026",
-        "value": 44365
-      },
-      {
-        "month": "Oct 2026",
-        "value": 48597
+        "month": "Nov 2026",
+        "value": 48371
       }
     ]
   },
   {
     "rank": 56,
     "broker": "Sushil Financial Services Private Limited",
-    "activeClients": 47810,
-    "marketShare": NaN,
-    "change": 0.69,
+    "activeClients": 47795,
+    "marketShare": 0.1,
+    "change": -0.03,
     "history": [
       {
         "month": "Apr 2026",
@@ -2056,15 +2276,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 47810
+      },
+      {
+        "month": "Nov 2026",
+        "value": 47795
       }
     ]
   },
   {
     "rank": 57,
     "broker": "Prabhudas Lilladher Pvt. Ltd.",
-    "activeClients": 45437,
-    "marketShare": NaN,
-    "change": 0.66,
+    "activeClients": 45351,
+    "marketShare": 0.1,
+    "change": -0.19,
     "history": [
       {
         "month": "Apr 2026",
@@ -2093,15 +2317,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 45437
+      },
+      {
+        "month": "Nov 2026",
+        "value": 45351
       }
     ]
   },
   {
     "rank": 58,
     "broker": "Flattrade Broking Private Limited",
-    "activeClients": 41530,
-    "marketShare": NaN,
-    "change": 1.8,
+    "activeClients": 42370,
+    "marketShare": 0.09,
+    "change": 2.02,
     "history": [
       {
         "month": "Apr 2026",
@@ -2130,15 +2358,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 41530
+      },
+      {
+        "month": "Nov 2026",
+        "value": 42370
       }
     ]
   },
   {
     "rank": 59,
     "broker": "Univest Stock Broking Private Limited",
-    "activeClients": 38131,
-    "marketShare": NaN,
-    "change": 2.79,
+    "activeClients": 39737,
+    "marketShare": 0.09,
+    "change": 4.21,
     "history": [
       {
         "month": "Apr 2026",
@@ -2167,15 +2399,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 38131
+      },
+      {
+        "month": "Nov 2026",
+        "value": 39737
       }
     ]
   },
   {
     "rank": 60,
     "broker": "Econo Broking Private Limited",
-    "activeClients": 34634,
-    "marketShare": NaN,
-    "change": 3.54,
+    "activeClients": 34315,
+    "marketShare": 0.07,
+    "change": -0.92,
     "history": [
       {
         "month": "Jul 2026",
@@ -2192,15 +2428,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 34634
+      },
+      {
+        "month": "Nov 2026",
+        "value": 34315
       }
     ]
   },
   {
     "rank": 61,
     "broker": "Shri Parasram Holdings Pvt. Ltd.",
-    "activeClients": 32859,
-    "marketShare": NaN,
-    "change": 0.69,
+    "activeClients": 32622,
+    "marketShare": 0.07,
+    "change": -0.72,
     "history": [
       {
         "month": "May 2026",
@@ -2225,15 +2465,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 32859
+      },
+      {
+        "month": "Nov 2026",
+        "value": 32622
       }
     ]
   },
   {
     "rank": 62,
     "broker": "Aionion Capital Market Services Private Limited",
-    "activeClients": 31887,
-    "marketShare": NaN,
-    "change": 0.83,
+    "activeClients": 32089,
+    "marketShare": 0.07,
+    "change": 0.63,
     "history": [
       {
         "month": "Jul 2026",
@@ -2250,15 +2494,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 31887
+      },
+      {
+        "month": "Nov 2026",
+        "value": 32089
       }
     ]
   },
   {
     "rank": 63,
     "broker": "Marketwolf Securities Private Limited",
-    "activeClients": 29541,
-    "marketShare": NaN,
-    "change": -5.29,
+    "activeClients": 28443,
+    "marketShare": 0.06,
+    "change": -3.72,
     "history": [
       {
         "month": "May 2026",
@@ -2283,15 +2531,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 29541
+      },
+      {
+        "month": "Nov 2026",
+        "value": 28443
       }
     ]
   },
   {
     "rank": 64,
     "broker": "Lakshmishree Investment & Securities Pvt. Ltd.",
-    "activeClients": 27325,
-    "marketShare": NaN,
-    "change": 2.59,
+    "activeClients": 27044,
+    "marketShare": 0.06,
+    "change": -1.03,
     "history": [
       {
         "month": "Jun 2026",
@@ -2312,15 +2564,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 27325
+      },
+      {
+        "month": "Nov 2026",
+        "value": 27044
       }
     ]
   },
   {
     "rank": 65,
     "broker": "Eureka Stock & Share Broking Services Limited",
-    "activeClients": 25772,
-    "marketShare": NaN,
-    "change": -1.26,
+    "activeClients": 25631,
+    "marketShare": 0.06,
+    "change": -0.55,
     "history": [
       {
         "month": "Apr 2026",
@@ -2349,15 +2605,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 25772
+      },
+      {
+        "month": "Nov 2026",
+        "value": 25631
       }
     ]
   },
   {
     "rank": 66,
     "broker": "Shriram Insight Share Brokers Limited",
-    "activeClients": 25507,
-    "marketShare": NaN,
-    "change": -0.68,
+    "activeClients": 25400,
+    "marketShare": 0.06,
+    "change": -0.42,
     "history": [
       {
         "month": "Apr 2026",
@@ -2386,15 +2646,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 25507
+      },
+      {
+        "month": "Nov 2026",
+        "value": 25400
       }
     ]
   },
   {
     "rank": 67,
     "broker": "Profitmart Securities Private Limited",
-    "activeClients": 24472,
-    "marketShare": NaN,
-    "change": -1.12,
+    "activeClients": 24145,
+    "marketShare": 0.05,
+    "change": -1.34,
     "history": [
       {
         "month": "Apr 2026",
@@ -2423,15 +2687,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 24472
+      },
+      {
+        "month": "Nov 2026",
+        "value": 24145
       }
     ]
   },
   {
     "rank": 68,
     "broker": "Lkp Securities Ltd.",
-    "activeClients": 22955,
-    "marketShare": NaN,
-    "change": -0.96,
+    "activeClients": 22697,
+    "marketShare": 0.05,
+    "change": -1.12,
     "history": [
       {
         "month": "Apr 2026",
@@ -2460,15 +2728,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 22955
+      },
+      {
+        "month": "Nov 2026",
+        "value": 22697
       }
     ]
   },
   {
     "rank": 69,
     "broker": "Way2wealth Brokers Private Limited",
-    "activeClients": 21657,
-    "marketShare": NaN,
-    "change": -1.02,
+    "activeClients": 21330,
+    "marketShare": 0.05,
+    "change": -1.51,
     "history": [
       {
         "month": "Jun 2026",
@@ -2489,15 +2761,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 21657
+      },
+      {
+        "month": "Nov 2026",
+        "value": 21330
       }
     ]
   },
   {
     "rank": 70,
     "broker": "Goodwill Wealth Management Pvt Ltd",
-    "activeClients": 21002,
-    "marketShare": NaN,
-    "change": -0.81,
+    "activeClients": 20875,
+    "marketShare": 0.05,
+    "change": -0.6,
     "history": [
       {
         "month": "Apr 2026",
@@ -2526,15 +2802,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 21002
+      },
+      {
+        "month": "Nov 2026",
+        "value": 20875
       }
     ]
   },
   {
     "rank": 71,
     "broker": "Kifs Trade Capital Private Limited",
-    "activeClients": 20981,
-    "marketShare": NaN,
-    "change": 1.92,
+    "activeClients": 20791,
+    "marketShare": 0.05,
+    "change": -0.91,
     "history": [
       {
         "month": "Apr 2026",
@@ -2563,15 +2843,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 20981
+      },
+      {
+        "month": "Nov 2026",
+        "value": 20791
       }
     ]
   },
   {
     "rank": 72,
     "broker": "Ashika Stock Broking Ltd.",
-    "activeClients": 19973,
-    "marketShare": NaN,
-    "change": 0.03,
+    "activeClients": 20020,
+    "marketShare": 0.04,
+    "change": 0.24,
     "history": [
       {
         "month": "Apr 2026",
@@ -2600,52 +2884,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 19973
+      },
+      {
+        "month": "Nov 2026",
+        "value": 20020
       }
     ]
   },
   {
     "rank": 73,
-    "broker": "B N Rathi Securities Limited",
-    "activeClients": 18913,
-    "marketShare": NaN,
-    "change": 1.13,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 18607
-      },
-      {
-        "month": "May 2026",
-        "value": 18697
-      },
-      {
-        "month": "Jun 2026",
-        "value": 18682
-      },
-      {
-        "month": "Jul 2026",
-        "value": 18541
-      },
-      {
-        "month": "Aug 2026",
-        "value": 18705
-      },
-      {
-        "month": "Sep 2026",
-        "value": 18702
-      },
-      {
-        "month": "Oct 2026",
-        "value": 18913
-      }
-    ]
-  },
-  {
-    "rank": 74,
     "broker": "Bob Capital Markets Limited",
-    "activeClients": 17773,
-    "marketShare": NaN,
-    "change": 8.47,
+    "activeClients": 19895,
+    "marketShare": 0.04,
+    "change": 11.94,
     "history": [
       {
         "month": "Apr 2026",
@@ -2674,15 +2925,60 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 17773
+      },
+      {
+        "month": "Nov 2026",
+        "value": 19895
+      }
+    ]
+  },
+  {
+    "rank": 74,
+    "broker": "B N Rathi Securities Limited",
+    "activeClients": 19052,
+    "marketShare": 0.04,
+    "change": 0.73,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 18607
+      },
+      {
+        "month": "May 2026",
+        "value": 18697
+      },
+      {
+        "month": "Jun 2026",
+        "value": 18682
+      },
+      {
+        "month": "Jul 2026",
+        "value": 18541
+      },
+      {
+        "month": "Aug 2026",
+        "value": 18705
+      },
+      {
+        "month": "Sep 2026",
+        "value": 18702
+      },
+      {
+        "month": "Oct 2026",
+        "value": 18913
+      },
+      {
+        "month": "Nov 2026",
+        "value": 19052
       }
     ]
   },
   {
     "rank": 75,
     "broker": "Canara Bank Securities Limited",
-    "activeClients": 17241,
-    "marketShare": NaN,
-    "change": -1.45,
+    "activeClients": 17146,
+    "marketShare": 0.04,
+    "change": -0.55,
     "history": [
       {
         "month": "Apr 2026",
@@ -2711,15 +3007,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 17241
+      },
+      {
+        "month": "Nov 2026",
+        "value": 17146
       }
     ]
   },
   {
     "rank": 76,
     "broker": "Ans Pvt. Ltd.",
-    "activeClients": 15987,
-    "marketShare": NaN,
-    "change": 3.23,
+    "activeClients": 15810,
+    "marketShare": 0.03,
+    "change": -1.11,
     "history": [
       {
         "month": "Jul 2026",
@@ -2736,52 +3036,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 15987
+      },
+      {
+        "month": "Nov 2026",
+        "value": 15810
       }
     ]
   },
   {
     "rank": 77,
-    "broker": "Acumen Capital Market (india) Ltd",
-    "activeClients": 15854,
-    "marketShare": NaN,
-    "change": -1.8,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 17123
-      },
-      {
-        "month": "May 2026",
-        "value": 16921
-      },
-      {
-        "month": "Jun 2026",
-        "value": 16709
-      },
-      {
-        "month": "Jul 2026",
-        "value": 16437
-      },
-      {
-        "month": "Aug 2026",
-        "value": 16321
-      },
-      {
-        "month": "Sep 2026",
-        "value": 16145
-      },
-      {
-        "month": "Oct 2026",
-        "value": 15854
-      }
-    ]
-  },
-  {
-    "rank": 78,
     "broker": "Navia Markets Ltd.",
-    "activeClients": 15343,
-    "marketShare": NaN,
-    "change": 1.21,
+    "activeClients": 15689,
+    "marketShare": 0.03,
+    "change": 2.26,
     "history": [
       {
         "month": "Apr 2026",
@@ -2810,152 +3077,60 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 15343
+      },
+      {
+        "month": "Nov 2026",
+        "value": 15689
+      }
+    ]
+  },
+  {
+    "rank": 78,
+    "broker": "Acumen Capital Market (india) Ltd",
+    "activeClients": 15582,
+    "marketShare": 0.03,
+    "change": -1.72,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 17123
+      },
+      {
+        "month": "May 2026",
+        "value": 16921
+      },
+      {
+        "month": "Jun 2026",
+        "value": 16709
+      },
+      {
+        "month": "Jul 2026",
+        "value": 16437
+      },
+      {
+        "month": "Aug 2026",
+        "value": 16321
+      },
+      {
+        "month": "Sep 2026",
+        "value": 16145
+      },
+      {
+        "month": "Oct 2026",
+        "value": 15854
+      },
+      {
+        "month": "Nov 2026",
+        "value": 15582
       }
     ]
   },
   {
     "rank": 79,
-    "broker": "Bhansali Value Creations Private Limited",
-    "activeClients": 14655,
-    "marketShare": NaN,
-    "change": 2.07,
-    "history": [
-      {
-        "month": "Jul 2026",
-        "value": 13966
-      },
-      {
-        "month": "Aug 2026",
-        "value": 14188
-      },
-      {
-        "month": "Sep 2026",
-        "value": 14358
-      },
-      {
-        "month": "Oct 2026",
-        "value": 14655
-      }
-    ]
-  },
-  {
-    "rank": 80,
-    "broker": "Iss Enterprise Limited",
-    "activeClients": 14343,
-    "marketShare": NaN,
-    "change": 0.42,
-    "history": [
-      {
-        "month": "Aug 2026",
-        "value": 14234
-      },
-      {
-        "month": "Sep 2026",
-        "value": 14283
-      },
-      {
-        "month": "Oct 2026",
-        "value": 14343
-      }
-    ]
-  },
-  {
-    "rank": 81,
-    "broker": "Gopocket Invest Tech Private Limited (formerly Known As Sky Commodities India Pvt Ltd)",
-    "activeClients": 14197,
-    "marketShare": NaN,
-    "change": -1.97,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 14900
-      },
-      {
-        "month": "May 2026",
-        "value": 14915
-      },
-      {
-        "month": "Jun 2026",
-        "value": 15026
-      },
-      {
-        "month": "Jul 2026",
-        "value": 14948
-      },
-      {
-        "month": "Aug 2026",
-        "value": 14943
-      },
-      {
-        "month": "Sep 2026",
-        "value": 14483
-      },
-      {
-        "month": "Oct 2026",
-        "value": 14197
-      }
-    ]
-  },
-  {
-    "rank": 82,
-    "broker": "Market Pulse Securities Private Limited",
-    "activeClients": 13933,
-    "marketShare": NaN,
-    "change": -4.12,
-    "history": [
-      {
-        "month": "Jun 2026",
-        "value": 16646
-      },
-      {
-        "month": "Jul 2026",
-        "value": 15891
-      },
-      {
-        "month": "Aug 2026",
-        "value": 15353
-      },
-      {
-        "month": "Sep 2026",
-        "value": 14532
-      },
-      {
-        "month": "Oct 2026",
-        "value": 13933
-      }
-    ]
-  },
-  {
-    "rank": 83,
-    "broker": "Alankit Imaginations Limited",
-    "activeClients": 13811,
-    "marketShare": NaN,
-    "change": 1.03,
-    "history": [
-      {
-        "month": "Jul 2026",
-        "value": 13579
-      },
-      {
-        "month": "Aug 2026",
-        "value": 13638
-      },
-      {
-        "month": "Sep 2026",
-        "value": 13670
-      },
-      {
-        "month": "Oct 2026",
-        "value": 13811
-      }
-    ]
-  },
-  {
-    "rank": 84,
     "broker": "Pocketful Fintech Capital Private Limited",
-    "activeClients": 13462,
-    "marketShare": NaN,
-    "change": 17.47,
+    "activeClients": 14712,
+    "marketShare": 0.03,
+    "change": 9.29,
     "history": [
       {
         "month": "Apr 2026",
@@ -2984,15 +3159,176 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 13462
+      },
+      {
+        "month": "Nov 2026",
+        "value": 14712
+      }
+    ]
+  },
+  {
+    "rank": 80,
+    "broker": "Bhansali Value Creations Private Limited",
+    "activeClients": 14464,
+    "marketShare": 0.03,
+    "change": -1.3,
+    "history": [
+      {
+        "month": "Jul 2026",
+        "value": 13966
+      },
+      {
+        "month": "Aug 2026",
+        "value": 14188
+      },
+      {
+        "month": "Sep 2026",
+        "value": 14358
+      },
+      {
+        "month": "Oct 2026",
+        "value": 14655
+      },
+      {
+        "month": "Nov 2026",
+        "value": 14464
+      }
+    ]
+  },
+  {
+    "rank": 81,
+    "broker": "Iss Enterprise Limited",
+    "activeClients": 14441,
+    "marketShare": 0.03,
+    "change": 0.68,
+    "history": [
+      {
+        "month": "Aug 2026",
+        "value": 14234
+      },
+      {
+        "month": "Sep 2026",
+        "value": 14283
+      },
+      {
+        "month": "Oct 2026",
+        "value": 14343
+      },
+      {
+        "month": "Nov 2026",
+        "value": 14441
+      }
+    ]
+  },
+  {
+    "rank": 82,
+    "broker": "Alankit Imaginations Limited",
+    "activeClients": 13764,
+    "marketShare": 0.03,
+    "change": -0.34,
+    "history": [
+      {
+        "month": "Jul 2026",
+        "value": 13579
+      },
+      {
+        "month": "Aug 2026",
+        "value": 13638
+      },
+      {
+        "month": "Sep 2026",
+        "value": 13670
+      },
+      {
+        "month": "Oct 2026",
+        "value": 13811
+      },
+      {
+        "month": "Nov 2026",
+        "value": 13764
+      }
+    ]
+  },
+  {
+    "rank": 83,
+    "broker": "Gopocket Invest Tech Private Limited (formerly Known As Sky Commodities India Pvt Ltd)",
+    "activeClients": 13669,
+    "marketShare": 0.03,
+    "change": -3.72,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 14900
+      },
+      {
+        "month": "May 2026",
+        "value": 14915
+      },
+      {
+        "month": "Jun 2026",
+        "value": 15026
+      },
+      {
+        "month": "Jul 2026",
+        "value": 14948
+      },
+      {
+        "month": "Aug 2026",
+        "value": 14943
+      },
+      {
+        "month": "Sep 2026",
+        "value": 14483
+      },
+      {
+        "month": "Oct 2026",
+        "value": 14197
+      },
+      {
+        "month": "Nov 2026",
+        "value": 13669
+      }
+    ]
+  },
+  {
+    "rank": 84,
+    "broker": "Market Pulse Securities Private Limited",
+    "activeClients": 13365,
+    "marketShare": 0.03,
+    "change": -4.08,
+    "history": [
+      {
+        "month": "Jun 2026",
+        "value": 16646
+      },
+      {
+        "month": "Jul 2026",
+        "value": 15891
+      },
+      {
+        "month": "Aug 2026",
+        "value": 15353
+      },
+      {
+        "month": "Sep 2026",
+        "value": 14532
+      },
+      {
+        "month": "Oct 2026",
+        "value": 13933
+      },
+      {
+        "month": "Nov 2026",
+        "value": 13365
       }
     ]
   },
   {
     "rank": 85,
     "broker": "Rudra Shares & Stock Brokers Ltd",
-    "activeClients": 13339,
-    "marketShare": NaN,
-    "change": 2.52,
+    "activeClients": 13272,
+    "marketShare": 0.03,
+    "change": -0.5,
     "history": [
       {
         "month": "Apr 2026",
@@ -3021,15 +3357,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 13339
+      },
+      {
+        "month": "Nov 2026",
+        "value": 13272
       }
     ]
   },
   {
     "rank": 86,
     "broker": "Bp Equities Private Limited",
-    "activeClients": 12701,
-    "marketShare": NaN,
-    "change": 1.11,
+    "activeClients": 12628,
+    "marketShare": 0.03,
+    "change": -0.57,
     "history": [
       {
         "month": "Apr 2026",
@@ -3058,15 +3398,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 12701
+      },
+      {
+        "month": "Nov 2026",
+        "value": 12628
       }
     ]
   },
   {
     "rank": 87,
     "broker": "Bgse Financials Limited",
-    "activeClients": 12258,
-    "marketShare": NaN,
-    "change": -0.57,
+    "activeClients": 12203,
+    "marketShare": 0.03,
+    "change": -0.45,
     "history": [
       {
         "month": "Apr 2026",
@@ -3095,15 +3439,81 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 12258
+      },
+      {
+        "month": "Nov 2026",
+        "value": 12203
       }
     ]
   },
   {
     "rank": 88,
+    "broker": "Astha Credit & Securities (p) Ltd",
+    "activeClients": 11711,
+    "marketShare": 0.03,
+    "change": -0.65,
+    "history": [
+      {
+        "month": "Jun 2026",
+        "value": 12112
+      },
+      {
+        "month": "Jul 2026",
+        "value": 11932
+      },
+      {
+        "month": "Aug 2026",
+        "value": 11917
+      },
+      {
+        "month": "Sep 2026",
+        "value": 11813
+      },
+      {
+        "month": "Oct 2026",
+        "value": 11788
+      },
+      {
+        "month": "Nov 2026",
+        "value": 11711
+      }
+    ]
+  },
+  {
+    "rank": 89,
+    "broker": "Pravin Ratilal Share And Stock Brokers Ltd",
+    "activeClients": 11685,
+    "marketShare": 0.03,
+    "change": -0.5,
+    "history": [
+      {
+        "month": "Jul 2026",
+        "value": 11272
+      },
+      {
+        "month": "Aug 2026",
+        "value": 11409
+      },
+      {
+        "month": "Sep 2026",
+        "value": 11545
+      },
+      {
+        "month": "Oct 2026",
+        "value": 11744
+      },
+      {
+        "month": "Nov 2026",
+        "value": 11685
+      }
+    ]
+  },
+  {
+    "rank": 90,
     "broker": "Indbank Merchant Banking Services Ltd.",
-    "activeClients": 11823,
-    "marketShare": NaN,
-    "change": -2.28,
+    "activeClients": 11661,
+    "marketShare": 0.03,
+    "change": -1.37,
     "history": [
       {
         "month": "Apr 2026",
@@ -3132,164 +3542,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 11823
-      }
-    ]
-  },
-  {
-    "rank": 89,
-    "broker": "Astha Credit & Securities (p) Ltd",
-    "activeClients": 11788,
-    "marketShare": NaN,
-    "change": -0.21,
-    "history": [
-      {
-        "month": "Jun 2026",
-        "value": 12112
       },
       {
-        "month": "Jul 2026",
-        "value": 11932
-      },
-      {
-        "month": "Aug 2026",
-        "value": 11917
-      },
-      {
-        "month": "Sep 2026",
-        "value": 11813
-      },
-      {
-        "month": "Oct 2026",
-        "value": 11788
-      }
-    ]
-  },
-  {
-    "rank": 90,
-    "broker": "Pravin Ratilal Share And Stock Brokers Ltd",
-    "activeClients": 11744,
-    "marketShare": NaN,
-    "change": 1.72,
-    "history": [
-      {
-        "month": "Jul 2026",
-        "value": 11272
-      },
-      {
-        "month": "Aug 2026",
-        "value": 11409
-      },
-      {
-        "month": "Sep 2026",
-        "value": 11545
-      },
-      {
-        "month": "Oct 2026",
-        "value": 11744
+        "month": "Nov 2026",
+        "value": 11661
       }
     ]
   },
   {
     "rank": 91,
-    "broker": "Tradejini Financial Services Pvt Ltd",
-    "activeClients": 11626,
-    "marketShare": NaN,
-    "change": -0.46,
-    "history": [
-      {
-        "month": "Jun 2026",
-        "value": 11591
-      },
-      {
-        "month": "Jul 2026",
-        "value": 11528
-      },
-      {
-        "month": "Aug 2026",
-        "value": 11521
-      },
-      {
-        "month": "Sep 2026",
-        "value": 11680
-      },
-      {
-        "month": "Oct 2026",
-        "value": 11626
-      }
-    ]
-  },
-  {
-    "rank": 92,
-    "broker": "Inventure Growth & Securities Limited",
-    "activeClients": 11164,
-    "marketShare": NaN,
-    "change": 0.32,
-    "history": [
-      {
-        "month": "Jun 2026",
-        "value": 11275
-      },
-      {
-        "month": "Jul 2026",
-        "value": 11131
-      },
-      {
-        "month": "Aug 2026",
-        "value": 11187
-      },
-      {
-        "month": "Sep 2026",
-        "value": 11128
-      },
-      {
-        "month": "Oct 2026",
-        "value": 11164
-      }
-    ]
-  },
-  {
-    "rank": 93,
-    "broker": "Finwizard Technology Private Limited",
-    "activeClients": 11127,
-    "marketShare": NaN,
-    "change": -9.76,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 16494
-      },
-      {
-        "month": "May 2026",
-        "value": 15795
-      },
-      {
-        "month": "Jun 2026",
-        "value": 14913
-      },
-      {
-        "month": "Jul 2026",
-        "value": 13988
-      },
-      {
-        "month": "Aug 2026",
-        "value": 13270
-      },
-      {
-        "month": "Sep 2026",
-        "value": 12331
-      },
-      {
-        "month": "Oct 2026",
-        "value": 11127
-      }
-    ]
-  },
-  {
-    "rank": 94,
     "broker": "Enrich Financial Market Private Limited",
-    "activeClients": 10741,
-    "marketShare": NaN,
-    "change": 2.18,
+    "activeClients": 11325,
+    "marketShare": 0.02,
+    "change": 5.44,
     "history": [
       {
         "month": "Apr 2026",
@@ -3318,15 +3583,85 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 10741
+      },
+      {
+        "month": "Nov 2026",
+        "value": 11325
       }
     ]
   },
   {
-    "rank": 95,
+    "rank": 92,
+    "broker": "Tradejini Financial Services Pvt Ltd",
+    "activeClients": 11310,
+    "marketShare": 0.02,
+    "change": -2.72,
+    "history": [
+      {
+        "month": "Jun 2026",
+        "value": 11591
+      },
+      {
+        "month": "Jul 2026",
+        "value": 11528
+      },
+      {
+        "month": "Aug 2026",
+        "value": 11521
+      },
+      {
+        "month": "Sep 2026",
+        "value": 11680
+      },
+      {
+        "month": "Oct 2026",
+        "value": 11626
+      },
+      {
+        "month": "Nov 2026",
+        "value": 11310
+      }
+    ]
+  },
+  {
+    "rank": 93,
+    "broker": "Inventure Growth & Securities Limited",
+    "activeClients": 11044,
+    "marketShare": 0.02,
+    "change": -1.07,
+    "history": [
+      {
+        "month": "Jun 2026",
+        "value": 11275
+      },
+      {
+        "month": "Jul 2026",
+        "value": 11131
+      },
+      {
+        "month": "Aug 2026",
+        "value": 11187
+      },
+      {
+        "month": "Sep 2026",
+        "value": 11128
+      },
+      {
+        "month": "Oct 2026",
+        "value": 11164
+      },
+      {
+        "month": "Nov 2026",
+        "value": 11044
+      }
+    ]
+  },
+  {
+    "rank": 94,
     "broker": "Kunvarji Finstock Pvt. Ltd.",
-    "activeClients": 10546,
-    "marketShare": NaN,
-    "change": 0.76,
+    "activeClients": 10371,
+    "marketShare": 0.02,
+    "change": -1.66,
     "history": [
       {
         "month": "May 2026",
@@ -3351,15 +3686,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 10546
+      },
+      {
+        "month": "Nov 2026",
+        "value": 10371
       }
     ]
   },
   {
-    "rank": 96,
+    "rank": 95,
     "broker": "Trustline Securities Limited",
-    "activeClients": 10364,
-    "marketShare": NaN,
-    "change": -0.82,
+    "activeClients": 10256,
+    "marketShare": 0.02,
+    "change": -1.04,
     "history": [
       {
         "month": "May 2026",
@@ -3384,15 +3723,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 10364
+      },
+      {
+        "month": "Nov 2026",
+        "value": 10256
       }
     ]
   },
   {
-    "rank": 97,
+    "rank": 96,
     "broker": "Jk Securities Pvt. Ltd.",
-    "activeClients": 10214,
-    "marketShare": NaN,
-    "change": 0.42,
+    "activeClients": 10186,
+    "marketShare": 0.02,
+    "change": -0.27,
     "history": [
       {
         "month": "May 2026",
@@ -3417,15 +3760,60 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 10214
+      },
+      {
+        "month": "Nov 2026",
+        "value": 10186
+      }
+    ]
+  },
+  {
+    "rank": 97,
+    "broker": "Finwizard Technology Private Limited",
+    "activeClients": 10016,
+    "marketShare": 0.02,
+    "change": -9.98,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 16494
+      },
+      {
+        "month": "May 2026",
+        "value": 15795
+      },
+      {
+        "month": "Jun 2026",
+        "value": 14913
+      },
+      {
+        "month": "Jul 2026",
+        "value": 13988
+      },
+      {
+        "month": "Aug 2026",
+        "value": 13270
+      },
+      {
+        "month": "Sep 2026",
+        "value": 12331
+      },
+      {
+        "month": "Oct 2026",
+        "value": 11127
+      },
+      {
+        "month": "Nov 2026",
+        "value": 10016
       }
     ]
   },
   {
     "rank": 98,
     "broker": "Indira Securities Private Limited",
-    "activeClients": 9866,
-    "marketShare": NaN,
-    "change": 1.65,
+    "activeClients": 9901,
+    "marketShare": 0.02,
+    "change": 0.35,
     "history": [
       {
         "month": "Aug 2026",
@@ -3438,15 +3826,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 9866
+      },
+      {
+        "month": "Nov 2026",
+        "value": 9901
       }
     ]
   },
   {
     "rank": 99,
     "broker": "Gepl Capital Private Limited",
-    "activeClients": 9442,
-    "marketShare": NaN,
-    "change": -4.69,
+    "activeClients": 9625,
+    "marketShare": 0.02,
+    "change": 1.94,
     "history": [
       {
         "month": "May 2026",
@@ -3471,15 +3863,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 9442
+      },
+      {
+        "month": "Nov 2026",
+        "value": 9625
       }
     ]
   },
   {
     "rank": 100,
     "broker": "Standard Chartered Securities (india) Limited",
-    "activeClients": 9054,
-    "marketShare": NaN,
-    "change": -0.04,
+    "activeClients": 9126,
+    "marketShare": 0.02,
+    "change": 0.8,
     "history": [
       {
         "month": "Aug 2026",
@@ -3492,15 +3888,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 9054
+      },
+      {
+        "month": "Nov 2026",
+        "value": 9126
       }
     ]
   },
   {
     "rank": 101,
     "broker": "Share India Securities Limited",
-    "activeClients": 8803,
-    "marketShare": NaN,
-    "change": 0.06,
+    "activeClients": 8813,
+    "marketShare": 0.02,
+    "change": 0.11,
     "history": [
       {
         "month": "Apr 2026",
@@ -3529,15 +3929,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 8803
+      },
+      {
+        "month": "Nov 2026",
+        "value": 8813
       }
     ]
   },
   {
     "rank": 102,
     "broker": "Adroit Financial Services Private Limited",
-    "activeClients": 8369,
-    "marketShare": NaN,
-    "change": 1.8,
+    "activeClients": 8375,
+    "marketShare": 0.02,
+    "change": 0.07,
     "history": [
       {
         "month": "Jul 2026",
@@ -3554,15 +3958,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 8369
+      },
+      {
+        "month": "Nov 2026",
+        "value": 8375
       }
     ]
   },
   {
     "rank": 103,
     "broker": "Wealthyin Broking Private Limited",
-    "activeClients": 7894,
-    "marketShare": NaN,
-    "change": 5.9,
+    "activeClients": 8211,
+    "marketShare": 0.02,
+    "change": 4.02,
     "history": [
       {
         "month": "Apr 2026",
@@ -3591,36 +3999,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 7894
+      },
+      {
+        "month": "Nov 2026",
+        "value": 8211
       }
     ]
   },
   {
     "rank": 104,
-    "broker": "Sunidhi Securities & Finance Limited",
-    "activeClients": 7708,
-    "marketShare": NaN,
-    "change": -1.22,
-    "history": [
-      {
-        "month": "Aug 2026",
-        "value": 7816
-      },
-      {
-        "month": "Sep 2026",
-        "value": 7803
-      },
-      {
-        "month": "Oct 2026",
-        "value": 7708
-      }
-    ]
-  },
-  {
-    "rank": 105,
     "broker": "Definedge Securities Broking Private Limited",
-    "activeClients": 7659,
-    "marketShare": NaN,
-    "change": 1.62,
+    "activeClients": 7828,
+    "marketShare": 0.02,
+    "change": 2.21,
     "history": [
       {
         "month": "Jun 2026",
@@ -3641,15 +4032,44 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 7659
+      },
+      {
+        "month": "Nov 2026",
+        "value": 7828
+      }
+    ]
+  },
+  {
+    "rank": 105,
+    "broker": "Sunidhi Securities & Finance Limited",
+    "activeClients": 7773,
+    "marketShare": 0.02,
+    "change": 0.84,
+    "history": [
+      {
+        "month": "Aug 2026",
+        "value": 7816
+      },
+      {
+        "month": "Sep 2026",
+        "value": 7803
+      },
+      {
+        "month": "Oct 2026",
+        "value": 7708
+      },
+      {
+        "month": "Nov 2026",
+        "value": 7773
       }
     ]
   },
   {
     "rank": 106,
     "broker": "Smifs Limited",
-    "activeClients": 7203,
-    "marketShare": NaN,
-    "change": 2.97,
+    "activeClients": 7409,
+    "marketShare": 0.02,
+    "change": 2.86,
     "history": [
       {
         "month": "Apr 2026",
@@ -3678,15 +4098,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 7203
+      },
+      {
+        "month": "Nov 2026",
+        "value": 7409
       }
     ]
   },
   {
     "rank": 107,
     "broker": "Capstocks & Securities (india) Private Limited",
-    "activeClients": 6568,
-    "marketShare": NaN,
-    "change": -0.86,
+    "activeClients": 6539,
+    "marketShare": 0.01,
+    "change": -0.44,
     "history": [
       {
         "month": "Aug 2026",
@@ -3699,15 +4123,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 6568
+      },
+      {
+        "month": "Nov 2026",
+        "value": 6539
       }
     ]
   },
   {
     "rank": 108,
     "broker": "Prithvi Finmart Private Limited",
-    "activeClients": 6486,
-    "marketShare": NaN,
-    "change": -0.66,
+    "activeClients": 6438,
+    "marketShare": 0.01,
+    "change": -0.74,
     "history": [
       {
         "month": "Apr 2026",
@@ -3736,44 +4164,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 6486
+      },
+      {
+        "month": "Nov 2026",
+        "value": 6438
       }
     ]
   },
   {
     "rank": 109,
-    "broker": "Sunlight Broking Llp",
-    "activeClients": 6439,
-    "marketShare": NaN,
-    "change": -0.34,
-    "history": [
-      {
-        "month": "Jun 2026",
-        "value": 6505
-      },
-      {
-        "month": "Jul 2026",
-        "value": 6400
-      },
-      {
-        "month": "Aug 2026",
-        "value": 6452
-      },
-      {
-        "month": "Sep 2026",
-        "value": 6461
-      },
-      {
-        "month": "Oct 2026",
-        "value": 6439
-      }
-    ]
-  },
-  {
-    "rank": 110,
     "broker": "Mintcap Brokers Private Limited",
-    "activeClients": 6416,
-    "marketShare": NaN,
-    "change": 0.12,
+    "activeClients": 6412,
+    "marketShare": 0.01,
+    "change": -0.06,
     "history": [
       {
         "month": "Apr 2026",
@@ -3802,15 +4205,52 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 6416
+      },
+      {
+        "month": "Nov 2026",
+        "value": 6412
+      }
+    ]
+  },
+  {
+    "rank": 110,
+    "broker": "Sunlight Broking Llp",
+    "activeClients": 6391,
+    "marketShare": 0.01,
+    "change": -0.75,
+    "history": [
+      {
+        "month": "Jun 2026",
+        "value": 6505
+      },
+      {
+        "month": "Jul 2026",
+        "value": 6400
+      },
+      {
+        "month": "Aug 2026",
+        "value": 6452
+      },
+      {
+        "month": "Sep 2026",
+        "value": 6461
+      },
+      {
+        "month": "Oct 2026",
+        "value": 6439
+      },
+      {
+        "month": "Nov 2026",
+        "value": 6391
       }
     ]
   },
   {
     "rank": 111,
     "broker": "R K Global Shares & Securities Limited",
-    "activeClients": 6263,
-    "marketShare": NaN,
-    "change": -0.41,
+    "activeClients": 6191,
+    "marketShare": 0.01,
+    "change": -1.15,
     "history": [
       {
         "month": "Apr 2026",
@@ -3839,15 +4279,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 6263
+      },
+      {
+        "month": "Nov 2026",
+        "value": 6191
       }
     ]
   },
   {
     "rank": 112,
     "broker": "Elite Wealth Limited",
-    "activeClients": 5846,
-    "marketShare": NaN,
-    "change": 3.25,
+    "activeClients": 5998,
+    "marketShare": 0.01,
+    "change": 2.6,
     "history": [
       {
         "month": "Apr 2026",
@@ -3876,15 +4320,56 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 5846
+      },
+      {
+        "month": "Nov 2026",
+        "value": 5998
       }
     ]
   },
   {
     "rank": 113,
+    "broker": "Zanskar Securities Private Limited",
+    "activeClients": 5833,
+    "marketShare": 0.01,
+    "change": 4.63,
+    "history": [
+      {
+        "month": "May 2026",
+        "value": 3390
+      },
+      {
+        "month": "Jun 2026",
+        "value": 3452
+      },
+      {
+        "month": "Jul 2026",
+        "value": 3767
+      },
+      {
+        "month": "Aug 2026",
+        "value": 4872
+      },
+      {
+        "month": "Sep 2026",
+        "value": 5272
+      },
+      {
+        "month": "Oct 2026",
+        "value": 5575
+      },
+      {
+        "month": "Nov 2026",
+        "value": 5833
+      }
+    ]
+  },
+  {
+    "rank": 114,
     "broker": "Mangal Keshav Financial Services Llp",
-    "activeClients": 5670,
-    "marketShare": NaN,
-    "change": -0.49,
+    "activeClients": 5587,
+    "marketShare": 0.01,
+    "change": -1.46,
     "history": [
       {
         "month": "Apr 2026",
@@ -3913,48 +4398,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 5670
-      }
-    ]
-  },
-  {
-    "rank": 114,
-    "broker": "Zanskar Securities Private Limited",
-    "activeClients": 5575,
-    "marketShare": NaN,
-    "change": 5.75,
-    "history": [
-      {
-        "month": "May 2026",
-        "value": 3390
       },
       {
-        "month": "Jun 2026",
-        "value": 3452
-      },
-      {
-        "month": "Jul 2026",
-        "value": 3767
-      },
-      {
-        "month": "Aug 2026",
-        "value": 4872
-      },
-      {
-        "month": "Sep 2026",
-        "value": 5272
-      },
-      {
-        "month": "Oct 2026",
-        "value": 5575
+        "month": "Nov 2026",
+        "value": 5587
       }
     ]
   },
   {
     "rank": 115,
     "broker": "Raghunandan Capital Private Limited",
-    "activeClients": 5460,
-    "marketShare": NaN,
-    "change": 0.85,
+    "activeClients": 5493,
+    "marketShare": 0.01,
+    "change": 0.6,
     "history": [
       {
         "month": "Apr 2026",
@@ -3983,15 +4439,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 5460
+      },
+      {
+        "month": "Nov 2026",
+        "value": 5493
       }
     ]
   },
   {
     "rank": 116,
     "broker": "Rikhav Securities Limited",
-    "activeClients": 5192,
-    "marketShare": NaN,
-    "change": 0.58,
+    "activeClients": 5189,
+    "marketShare": 0.01,
+    "change": -0.06,
     "history": [
       {
         "month": "May 2026",
@@ -4016,44 +4476,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 5192
+      },
+      {
+        "month": "Nov 2026",
+        "value": 5189
       }
     ]
   },
   {
     "rank": 117,
-    "broker": "India Advantage Securities Private Limited",
-    "activeClients": 4520,
-    "marketShare": NaN,
-    "change": 0.53,
-    "history": [
-      {
-        "month": "Jun 2026",
-        "value": 4521
-      },
-      {
-        "month": "Jul 2026",
-        "value": 4493
-      },
-      {
-        "month": "Aug 2026",
-        "value": 4490
-      },
-      {
-        "month": "Sep 2026",
-        "value": 4496
-      },
-      {
-        "month": "Oct 2026",
-        "value": 4520
-      }
-    ]
-  },
-  {
-    "rank": 118,
     "broker": "Peerless Securities Limited",
-    "activeClients": 4379,
-    "marketShare": NaN,
-    "change": -0.39,
+    "activeClients": 4701,
+    "marketShare": 0.01,
+    "change": 7.35,
     "history": [
       {
         "month": "Apr 2026",
@@ -4082,15 +4517,52 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 4379
+      },
+      {
+        "month": "Nov 2026",
+        "value": 4701
+      }
+    ]
+  },
+  {
+    "rank": 118,
+    "broker": "India Advantage Securities Private Limited",
+    "activeClients": 4531,
+    "marketShare": 0.01,
+    "change": 0.24,
+    "history": [
+      {
+        "month": "Jun 2026",
+        "value": 4521
+      },
+      {
+        "month": "Jul 2026",
+        "value": 4493
+      },
+      {
+        "month": "Aug 2026",
+        "value": 4490
+      },
+      {
+        "month": "Sep 2026",
+        "value": 4496
+      },
+      {
+        "month": "Oct 2026",
+        "value": 4520
+      },
+      {
+        "month": "Nov 2026",
+        "value": 4531
       }
     ]
   },
   {
     "rank": 119,
     "broker": "Tradeswift Broking Private Limited",
-    "activeClients": 4191,
-    "marketShare": NaN,
-    "change": 1.26,
+    "activeClients": 4149,
+    "marketShare": 0.01,
+    "change": -1.0,
     "history": [
       {
         "month": "May 2026",
@@ -4115,6 +4587,10 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 4191
+      },
+      {
+        "month": "Nov 2026",
+        "value": 4149
       }
     ]
   },
@@ -4122,8 +4598,8 @@ export const BROKER_LEADERBOARD = [
     "rank": 120,
     "broker": "Zuari Finserv Limited",
     "activeClients": 4068,
-    "marketShare": NaN,
-    "change": 0.32,
+    "marketShare": 0.01,
+    "change": 0.0,
     "history": [
       {
         "month": "Jun 2026",
@@ -4144,15 +4620,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 4068
+      },
+      {
+        "month": "Nov 2026",
+        "value": 4068
       }
     ]
   },
   {
     "rank": 121,
     "broker": "Pace Stock Broking Services Private Limited",
-    "activeClients": 4046,
-    "marketShare": NaN,
-    "change": -0.83,
+    "activeClients": 4047,
+    "marketShare": 0.01,
+    "change": 0.02,
     "history": [
       {
         "month": "Jun 2026",
@@ -4173,15 +4653,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 4046
+      },
+      {
+        "month": "Nov 2026",
+        "value": 4047
       }
     ]
   },
   {
     "rank": 122,
     "broker": "Ifci Financial Services Limited",
-    "activeClients": 3566,
-    "marketShare": NaN,
-    "change": 0.11,
+    "activeClients": 3514,
+    "marketShare": 0.01,
+    "change": -1.46,
     "history": [
       {
         "month": "Jul 2026",
@@ -4198,15 +4682,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 3566
+      },
+      {
+        "month": "Nov 2026",
+        "value": 3514
       }
     ]
   },
   {
     "rank": 123,
     "broker": "Muthoot Securities Ltd.",
-    "activeClients": 3465,
-    "marketShare": NaN,
-    "change": -5.17,
+    "activeClients": 3397,
+    "marketShare": 0.01,
+    "change": -1.96,
     "history": [
       {
         "month": "Aug 2026",
@@ -4219,15 +4707,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 3465
+      },
+      {
+        "month": "Nov 2026",
+        "value": 3397
       }
     ]
   },
   {
     "rank": 124,
     "broker": "Arham Wealth Management Pvt Ltd",
-    "activeClients": 3383,
-    "marketShare": NaN,
-    "change": 1.08,
+    "activeClients": 3378,
+    "marketShare": 0.01,
+    "change": -0.15,
     "history": [
       {
         "month": "Apr 2026",
@@ -4256,15 +4748,56 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 3383
+      },
+      {
+        "month": "Nov 2026",
+        "value": 3378
       }
     ]
   },
   {
     "rank": 125,
+    "broker": "Centrum Finverse Limited",
+    "activeClients": 3335,
+    "marketShare": 0.01,
+    "change": 6.04,
+    "history": [
+      {
+        "month": "May 2026",
+        "value": 2002
+      },
+      {
+        "month": "Jun 2026",
+        "value": 2234
+      },
+      {
+        "month": "Jul 2026",
+        "value": 2499
+      },
+      {
+        "month": "Aug 2026",
+        "value": 2710
+      },
+      {
+        "month": "Sep 2026",
+        "value": 2886
+      },
+      {
+        "month": "Oct 2026",
+        "value": 3145
+      },
+      {
+        "month": "Nov 2026",
+        "value": 3335
+      }
+    ]
+  },
+  {
+    "rank": 126,
     "broker": "Julius Baer Wealth Advisors (india) Private Limited",
-    "activeClients": 3256,
-    "marketShare": NaN,
-    "change": -0.12,
+    "activeClients": 3257,
+    "marketShare": 0.01,
+    "change": 0.03,
     "history": [
       {
         "month": "Aug 2026",
@@ -4277,15 +4810,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 3256
+      },
+      {
+        "month": "Nov 2026",
+        "value": 3257
       }
     ]
   },
   {
-    "rank": 126,
+    "rank": 127,
     "broker": "Kantilal Chhaganlal Securities Private Limited",
-    "activeClients": 3152,
-    "marketShare": NaN,
-    "change": -0.47,
+    "activeClients": 3128,
+    "marketShare": 0.01,
+    "change": -0.76,
     "history": [
       {
         "month": "Apr 2026",
@@ -4314,48 +4851,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 3152
-      }
-    ]
-  },
-  {
-    "rank": 127,
-    "broker": "Centrum Finverse Limited",
-    "activeClients": 3145,
-    "marketShare": NaN,
-    "change": 8.97,
-    "history": [
-      {
-        "month": "May 2026",
-        "value": 2002
       },
       {
-        "month": "Jun 2026",
-        "value": 2234
-      },
-      {
-        "month": "Jul 2026",
-        "value": 2499
-      },
-      {
-        "month": "Aug 2026",
-        "value": 2710
-      },
-      {
-        "month": "Sep 2026",
-        "value": 2886
-      },
-      {
-        "month": "Oct 2026",
-        "value": 3145
+        "month": "Nov 2026",
+        "value": 3128
       }
     ]
   },
   {
     "rank": 128,
     "broker": "Ashlar Securities Private Limited",
-    "activeClients": 3113,
-    "marketShare": NaN,
-    "change": -1.14,
+    "activeClients": 3076,
+    "marketShare": 0.01,
+    "change": -1.19,
     "history": [
       {
         "month": "Apr 2026",
@@ -4384,15 +4892,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 3113
+      },
+      {
+        "month": "Nov 2026",
+        "value": 3076
       }
     ]
   },
   {
     "rank": 129,
     "broker": "Ats Share Brokers Private Limited",
-    "activeClients": 2809,
-    "marketShare": NaN,
-    "change": 1.15,
+    "activeClients": 2850,
+    "marketShare": 0.01,
+    "change": 1.46,
     "history": [
       {
         "month": "Apr 2026",
@@ -4421,15 +4933,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 2809
+      },
+      {
+        "month": "Nov 2026",
+        "value": 2850
       }
     ]
   },
   {
     "rank": 130,
     "broker": "Kedia Capital Services Private Limited",
-    "activeClients": 2791,
-    "marketShare": NaN,
-    "change": 0.18,
+    "activeClients": 2828,
+    "marketShare": 0.01,
+    "change": 1.33,
     "history": [
       {
         "month": "Jul 2026",
@@ -4446,15 +4962,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 2791
+      },
+      {
+        "month": "Nov 2026",
+        "value": 2828
       }
     ]
   },
   {
     "rank": 131,
     "broker": "Navkar Share & Stock Brokers Private Limited",
-    "activeClients": 2636,
-    "marketShare": NaN,
-    "change": 1.35,
+    "activeClients": 2604,
+    "marketShare": 0.01,
+    "change": -1.21,
     "history": [
       {
         "month": "May 2026",
@@ -4479,15 +4999,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 2636
+      },
+      {
+        "month": "Nov 2026",
+        "value": 2604
       }
     ]
   },
   {
     "rank": 132,
     "broker": "Skp Securities Ltd.",
-    "activeClients": 2316,
-    "marketShare": NaN,
-    "change": -1.86,
+    "activeClients": 2293,
+    "marketShare": 0.01,
+    "change": -0.99,
     "history": [
       {
         "month": "Aug 2026",
@@ -4500,15 +5024,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 2316
+      },
+      {
+        "month": "Nov 2026",
+        "value": 2293
       }
     ]
   },
   {
     "rank": 133,
     "broker": "Greshma Shares & Stocks Limited",
-    "activeClients": 2216,
-    "marketShare": NaN,
-    "change": 1.47,
+    "activeClients": 2232,
+    "marketShare": 0.0,
+    "change": 0.72,
     "history": [
       {
         "month": "Apr 2026",
@@ -4537,15 +5065,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 2216
+      },
+      {
+        "month": "Nov 2026",
+        "value": 2232
       }
     ]
   },
   {
     "rank": 134,
     "broker": "Mandot Securities Private Limited",
-    "activeClients": 2201,
-    "marketShare": NaN,
-    "change": 0.5,
+    "activeClients": 2211,
+    "marketShare": 0.0,
+    "change": 0.45,
     "history": [
       {
         "month": "May 2026",
@@ -4570,44 +5102,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 2201
+      },
+      {
+        "month": "Nov 2026",
+        "value": 2211
       }
     ]
   },
   {
     "rank": 135,
-    "broker": "Mse Financial Services Ltd.",
-    "activeClients": 2163,
-    "marketShare": NaN,
-    "change": -10.84,
-    "history": [
-      {
-        "month": "Jun 2026",
-        "value": 3021
-      },
-      {
-        "month": "Jul 2026",
-        "value": 2791
-      },
-      {
-        "month": "Aug 2026",
-        "value": 2652
-      },
-      {
-        "month": "Sep 2026",
-        "value": 2426
-      },
-      {
-        "month": "Oct 2026",
-        "value": 2163
-      }
-    ]
-  },
-  {
-    "rank": 136,
     "broker": "Balaji Equities Ltd.",
-    "activeClients": 2014,
-    "marketShare": NaN,
-    "change": -1.03,
+    "activeClients": 2003,
+    "marketShare": 0.0,
+    "change": -0.55,
     "history": [
       {
         "month": "Jun 2026",
@@ -4628,15 +5135,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 2014
+      },
+      {
+        "month": "Nov 2026",
+        "value": 2003
       }
     ]
   },
   {
-    "rank": 137,
+    "rank": 136,
     "broker": "Ghalla Bhansali Stock Brokers Private Limited",
-    "activeClients": 1992,
-    "marketShare": NaN,
-    "change": 3.37,
+    "activeClients": 1985,
+    "marketShare": 0.0,
+    "change": -0.35,
     "history": [
       {
         "month": "Jun 2026",
@@ -4657,15 +5168,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1992
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1985
       }
     ]
   },
   {
-    "rank": 138,
+    "rank": 137,
     "broker": "Ajcon Global Services Limited",
-    "activeClients": 1964,
-    "marketShare": NaN,
-    "change": -3.16,
+    "activeClients": 1957,
+    "marketShare": 0.0,
+    "change": -0.36,
     "history": [
       {
         "month": "May 2026",
@@ -4690,15 +5205,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1964
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1957
       }
     ]
   },
   {
-    "rank": 139,
+    "rank": 138,
     "broker": "Nikunj Stock Brokers Ltd.",
-    "activeClients": 1888,
-    "marketShare": NaN,
-    "change": -0.53,
+    "activeClients": 1873,
+    "marketShare": 0.0,
+    "change": -0.79,
     "history": [
       {
         "month": "Jul 2026",
@@ -4715,52 +5234,52 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1888
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1873
+      }
+    ]
+  },
+  {
+    "rank": 139,
+    "broker": "Mse Financial Services Ltd.",
+    "activeClients": 1872,
+    "marketShare": 0.0,
+    "change": -13.45,
+    "history": [
+      {
+        "month": "Jun 2026",
+        "value": 3021
+      },
+      {
+        "month": "Jul 2026",
+        "value": 2791
+      },
+      {
+        "month": "Aug 2026",
+        "value": 2652
+      },
+      {
+        "month": "Sep 2026",
+        "value": 2426
+      },
+      {
+        "month": "Oct 2026",
+        "value": 2163
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1872
       }
     ]
   },
   {
     "rank": 140,
-    "broker": "Centrum Broking Limited",
-    "activeClients": 1767,
-    "marketShare": NaN,
-    "change": -12.05,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 2817
-      },
-      {
-        "month": "May 2026",
-        "value": 2703
-      },
-      {
-        "month": "Jun 2026",
-        "value": 2559
-      },
-      {
-        "month": "Jul 2026",
-        "value": 2387
-      },
-      {
-        "month": "Aug 2026",
-        "value": 2243
-      },
-      {
-        "month": "Sep 2026",
-        "value": 2009
-      },
-      {
-        "month": "Oct 2026",
-        "value": 1767
-      }
-    ]
-  },
-  {
-    "rank": 141,
     "broker": "Ski Capital Services Ltd.",
-    "activeClients": 1660,
-    "marketShare": NaN,
-    "change": -1.19,
+    "activeClients": 1653,
+    "marketShare": 0.0,
+    "change": -0.42,
     "history": [
       {
         "month": "Apr 2026",
@@ -4789,15 +5308,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1660
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1653
       }
     ]
   },
   {
-    "rank": 142,
+    "rank": 141,
     "broker": "Ambalal Shares And Stocks Private Limited",
-    "activeClients": 1505,
-    "marketShare": NaN,
-    "change": -1.51,
+    "activeClients": 1506,
+    "marketShare": 0.0,
+    "change": 0.07,
     "history": [
       {
         "month": "Jun 2026",
@@ -4818,15 +5341,60 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1505
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1506
+      }
+    ]
+  },
+  {
+    "rank": 142,
+    "broker": "Centrum Broking Limited",
+    "activeClients": 1471,
+    "marketShare": 0.0,
+    "change": -16.75,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 2817
+      },
+      {
+        "month": "May 2026",
+        "value": 2703
+      },
+      {
+        "month": "Jun 2026",
+        "value": 2559
+      },
+      {
+        "month": "Jul 2026",
+        "value": 2387
+      },
+      {
+        "month": "Aug 2026",
+        "value": 2243
+      },
+      {
+        "month": "Sep 2026",
+        "value": 2009
+      },
+      {
+        "month": "Oct 2026",
+        "value": 1767
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1471
       }
     ]
   },
   {
     "rank": 143,
     "broker": "Fair Intermediate Investment Pvt. Ltd.",
-    "activeClients": 1430,
-    "marketShare": NaN,
-    "change": 0.42,
+    "activeClients": 1417,
+    "marketShare": 0.0,
+    "change": -0.91,
     "history": [
       {
         "month": "Apr 2026",
@@ -4855,15 +5423,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1430
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1417
       }
     ]
   },
   {
     "rank": 144,
     "broker": "Bondbazaar Securities Private Limited",
-    "activeClients": 1408,
-    "marketShare": NaN,
-    "change": 1.51,
+    "activeClients": 1410,
+    "marketShare": 0.0,
+    "change": 0.14,
     "history": [
       {
         "month": "Jul 2026",
@@ -4880,15 +5452,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1408
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1410
       }
     ]
   },
   {
     "rank": 145,
     "broker": "Frr Shares And Securities Limited",
-    "activeClients": 1408,
-    "marketShare": NaN,
-    "change": -1.54,
+    "activeClients": 1402,
+    "marketShare": 0.0,
+    "change": -0.43,
     "history": [
       {
         "month": "Jun 2026",
@@ -4909,15 +5485,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1408
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1402
       }
     ]
   },
   {
     "rank": 146,
     "broker": "Abhipra Capital Limited",
-    "activeClients": 1206,
-    "marketShare": NaN,
-    "change": -1.31,
+    "activeClients": 1184,
+    "marketShare": 0.0,
+    "change": -1.82,
     "history": [
       {
         "month": "Jul 2026",
@@ -4934,52 +5514,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1206
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1184
       }
     ]
   },
   {
     "rank": 147,
-    "broker": "Dealmoney Commodities Pvt. Ltd.",
-    "activeClients": 1106,
-    "marketShare": NaN,
-    "change": -14.59,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 1931
-      },
-      {
-        "month": "May 2026",
-        "value": 1836
-      },
-      {
-        "month": "Jun 2026",
-        "value": 1716
-      },
-      {
-        "month": "Jul 2026",
-        "value": 1602
-      },
-      {
-        "month": "Aug 2026",
-        "value": 1498
-      },
-      {
-        "month": "Sep 2026",
-        "value": 1295
-      },
-      {
-        "month": "Oct 2026",
-        "value": 1106
-      }
-    ]
-  },
-  {
-    "rank": 148,
     "broker": "Interactive Brokers (india) Private Limited",
-    "activeClients": 1085,
-    "marketShare": NaN,
-    "change": -1.18,
+    "activeClients": 1078,
+    "marketShare": 0.0,
+    "change": -0.65,
     "history": [
       {
         "month": "Apr 2026",
@@ -5008,69 +5555,60 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1085
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1078
+      }
+    ]
+  },
+  {
+    "rank": 148,
+    "broker": "Dealmoney Commodities Pvt. Ltd.",
+    "activeClients": 1007,
+    "marketShare": 0.0,
+    "change": -8.95,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 1931
+      },
+      {
+        "month": "May 2026",
+        "value": 1836
+      },
+      {
+        "month": "Jun 2026",
+        "value": 1716
+      },
+      {
+        "month": "Jul 2026",
+        "value": 1602
+      },
+      {
+        "month": "Aug 2026",
+        "value": 1498
+      },
+      {
+        "month": "Sep 2026",
+        "value": 1295
+      },
+      {
+        "month": "Oct 2026",
+        "value": 1106
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1007
       }
     ]
   },
   {
     "rank": 149,
-    "broker": "Aum Securities Private Ltd.",
-    "activeClients": 876,
-    "marketShare": NaN,
-    "change": -0.9,
-    "history": [
-      {
-        "month": "Jun 2026",
-        "value": 904
-      },
-      {
-        "month": "Jul 2026",
-        "value": 897
-      },
-      {
-        "month": "Aug 2026",
-        "value": 891
-      },
-      {
-        "month": "Sep 2026",
-        "value": 884
-      },
-      {
-        "month": "Oct 2026",
-        "value": 876
-      }
-    ]
-  },
-  {
-    "rank": 150,
-    "broker": "Nnm Securities Pvt. Ltd.",
-    "activeClients": 859,
-    "marketShare": NaN,
-    "change": -1.94,
-    "history": [
-      {
-        "month": "Jul 2026",
-        "value": 897
-      },
-      {
-        "month": "Aug 2026",
-        "value": 885
-      },
-      {
-        "month": "Sep 2026",
-        "value": 876
-      },
-      {
-        "month": "Oct 2026",
-        "value": 859
-      }
-    ]
-  },
-  {
-    "rank": 151,
     "broker": "Stockology Securities Private Limited",
-    "activeClients": 828,
-    "marketShare": NaN,
-    "change": 22.3,
+    "activeClients": 982,
+    "marketShare": 0.0,
+    "change": 18.6,
     "history": [
       {
         "month": "May 2026",
@@ -5095,15 +5633,180 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 828
+      },
+      {
+        "month": "Nov 2026",
+        "value": 982
+      }
+    ]
+  },
+  {
+    "rank": 150,
+    "broker": "Nnm Securities Pvt. Ltd.",
+    "activeClients": 840,
+    "marketShare": 0.0,
+    "change": -2.21,
+    "history": [
+      {
+        "month": "Jul 2026",
+        "value": 897
+      },
+      {
+        "month": "Aug 2026",
+        "value": 885
+      },
+      {
+        "month": "Sep 2026",
+        "value": 876
+      },
+      {
+        "month": "Oct 2026",
+        "value": 859
+      },
+      {
+        "month": "Nov 2026",
+        "value": 840
+      }
+    ]
+  },
+  {
+    "rank": 151,
+    "broker": "Neo Wealth Management Private Limited",
+    "activeClients": 807,
+    "marketShare": 0.0,
+    "change": 9.95,
+    "history": [
+      {
+        "month": "Aug 2026",
+        "value": 643
+      },
+      {
+        "month": "Sep 2026",
+        "value": 701
+      },
+      {
+        "month": "Oct 2026",
+        "value": 734
+      },
+      {
+        "month": "Nov 2026",
+        "value": 807
       }
     ]
   },
   {
     "rank": 152,
+    "broker": "Aum Securities Private Ltd.",
+    "activeClients": 796,
+    "marketShare": 0.0,
+    "change": -9.13,
+    "history": [
+      {
+        "month": "Jun 2026",
+        "value": 904
+      },
+      {
+        "month": "Jul 2026",
+        "value": 897
+      },
+      {
+        "month": "Aug 2026",
+        "value": 891
+      },
+      {
+        "month": "Sep 2026",
+        "value": 884
+      },
+      {
+        "month": "Oct 2026",
+        "value": 876
+      },
+      {
+        "month": "Nov 2026",
+        "value": 796
+      }
+    ]
+  },
+  {
+    "rank": 153,
+    "broker": "Achintya Securities Limited",
+    "activeClients": 771,
+    "marketShare": 0.0,
+    "change": 0.13,
+    "history": [
+      {
+        "month": "May 2026",
+        "value": 727
+      },
+      {
+        "month": "Jun 2026",
+        "value": 735
+      },
+      {
+        "month": "Jul 2026",
+        "value": 745
+      },
+      {
+        "month": "Aug 2026",
+        "value": 759
+      },
+      {
+        "month": "Sep 2026",
+        "value": 768
+      },
+      {
+        "month": "Oct 2026",
+        "value": 770
+      },
+      {
+        "month": "Nov 2026",
+        "value": 771
+      }
+    ]
+  },
+  {
+    "rank": 154,
+    "broker": "Baljit Securities Pvt. Ltd.",
+    "activeClients": 753,
+    "marketShare": 0.0,
+    "change": -0.26,
+    "history": [
+      {
+        "month": "May 2026",
+        "value": 763
+      },
+      {
+        "month": "Jun 2026",
+        "value": 753
+      },
+      {
+        "month": "Jul 2026",
+        "value": 746
+      },
+      {
+        "month": "Aug 2026",
+        "value": 742
+      },
+      {
+        "month": "Sep 2026",
+        "value": 738
+      },
+      {
+        "month": "Oct 2026",
+        "value": 755
+      },
+      {
+        "month": "Nov 2026",
+        "value": 753
+      }
+    ]
+  },
+  {
+    "rank": 155,
     "broker": "Uae Exchange & Finance Ltd.",
-    "activeClients": 825,
-    "marketShare": NaN,
-    "change": -10.81,
+    "activeClients": 735,
+    "marketShare": 0.0,
+    "change": -10.91,
     "history": [
       {
         "month": "Apr 2026",
@@ -5132,93 +5835,10 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 825
-      }
-    ]
-  },
-  {
-    "rank": 153,
-    "broker": "Achintya Securities Limited",
-    "activeClients": 770,
-    "marketShare": NaN,
-    "change": 0.26,
-    "history": [
-      {
-        "month": "May 2026",
-        "value": 727
       },
       {
-        "month": "Jun 2026",
+        "month": "Nov 2026",
         "value": 735
-      },
-      {
-        "month": "Jul 2026",
-        "value": 745
-      },
-      {
-        "month": "Aug 2026",
-        "value": 759
-      },
-      {
-        "month": "Sep 2026",
-        "value": 768
-      },
-      {
-        "month": "Oct 2026",
-        "value": 770
-      }
-    ]
-  },
-  {
-    "rank": 154,
-    "broker": "Baljit Securities Pvt. Ltd.",
-    "activeClients": 755,
-    "marketShare": NaN,
-    "change": 2.3,
-    "history": [
-      {
-        "month": "May 2026",
-        "value": 763
-      },
-      {
-        "month": "Jun 2026",
-        "value": 753
-      },
-      {
-        "month": "Jul 2026",
-        "value": 746
-      },
-      {
-        "month": "Aug 2026",
-        "value": 742
-      },
-      {
-        "month": "Sep 2026",
-        "value": 738
-      },
-      {
-        "month": "Oct 2026",
-        "value": 755
-      }
-    ]
-  },
-  {
-    "rank": 155,
-    "broker": "Neo Wealth Management Private Limited",
-    "activeClients": 734,
-    "marketShare": NaN,
-    "change": 4.71,
-    "history": [
-      {
-        "month": "Aug 2026",
-        "value": 643
-      },
-      {
-        "month": "Sep 2026",
-        "value": 701
-      },
-      {
-        "month": "Oct 2026",
-        "value": 734
       }
     ]
   },
@@ -5226,8 +5846,8 @@ export const BROKER_LEADERBOARD = [
     "rank": 156,
     "broker": "Kedia Shares & Stocks Brokers Limited",
     "activeClients": 706,
-    "marketShare": NaN,
-    "change": 0.28,
+    "marketShare": 0.0,
+    "change": 0.0,
     "history": [
       {
         "month": "May 2026",
@@ -5252,15 +5872,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 706
+      },
+      {
+        "month": "Nov 2026",
+        "value": 706
       }
     ]
   },
   {
     "rank": 157,
     "broker": "Lalkar Securities Private Limited",
-    "activeClients": 655,
-    "marketShare": NaN,
-    "change": -0.91,
+    "activeClients": 657,
+    "marketShare": 0.0,
+    "change": 0.31,
     "history": [
       {
         "month": "May 2026",
@@ -5285,15 +5909,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 655
+      },
+      {
+        "month": "Nov 2026",
+        "value": 657
       }
     ]
   },
   {
     "rank": 158,
     "broker": "Marck Securities Pvt. Ltd.",
-    "activeClients": 475,
-    "marketShare": NaN,
-    "change": -2.06,
+    "activeClients": 469,
+    "marketShare": 0.0,
+    "change": -1.26,
     "history": [
       {
         "month": "Apr 2026",
@@ -5322,15 +5950,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 475
+      },
+      {
+        "month": "Nov 2026",
+        "value": 469
       }
     ]
   },
   {
     "rank": 159,
     "broker": "Morgan Stanley India Company Private Limited",
-    "activeClients": 401,
-    "marketShare": NaN,
-    "change": -1.23,
+    "activeClients": 414,
+    "marketShare": 0.0,
+    "change": 3.24,
     "history": [
       {
         "month": "Jun 2026",
@@ -5351,15 +5983,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 401
+      },
+      {
+        "month": "Nov 2026",
+        "value": 414
       }
     ]
   },
   {
     "rank": 160,
     "broker": "Growth Securities Private Limited",
-    "activeClients": 318,
-    "marketShare": NaN,
-    "change": -0.62,
+    "activeClients": 320,
+    "marketShare": 0.0,
+    "change": 0.63,
     "history": [
       {
         "month": "May 2026",
@@ -5384,6 +6020,10 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 318
+      },
+      {
+        "month": "Nov 2026",
+        "value": 320
       }
     ]
   },
@@ -5391,8 +6031,8 @@ export const BROKER_LEADERBOARD = [
     "rank": 161,
     "broker": "Hsbc Securities & Capital Markets (india) Pvt. Ltd.",
     "activeClients": 256,
-    "marketShare": NaN,
-    "change": -0.78,
+    "marketShare": 0.0,
+    "change": 0.0,
     "history": [
       {
         "month": "May 2026",
@@ -5417,15 +6057,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 256
+      },
+      {
+        "month": "Nov 2026",
+        "value": 256
       }
     ]
   },
   {
     "rank": 162,
     "broker": "Barclays Securities (india) Private Limited",
-    "activeClients": 233,
-    "marketShare": NaN,
-    "change": -1.69,
+    "activeClients": 237,
+    "marketShare": 0.0,
+    "change": 1.72,
     "history": [
       {
         "month": "May 2026",
@@ -5450,98 +6094,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 233
+      },
+      {
+        "month": "Nov 2026",
+        "value": 237
       }
     ]
   },
   {
     "rank": 163,
-    "broker": "Sunshine Stock Broking Private Limited",
-    "activeClients": 185,
-    "marketShare": NaN,
-    "change": 1.09,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 181
-      },
-      {
-        "month": "May 2026",
-        "value": 183
-      },
-      {
-        "month": "Jun 2026",
-        "value": 182
-      },
-      {
-        "month": "Jul 2026",
-        "value": 179
-      },
-      {
-        "month": "Sep 2026",
-        "value": 183
-      },
-      {
-        "month": "Oct 2026",
-        "value": 185
-      }
-    ]
-  },
-  {
-    "rank": 164,
-    "broker": "Multigain Securities Services Pvt. Ltd.",
-    "activeClients": 182,
-    "marketShare": NaN,
-    "change": -1.62,
-    "history": [
-      {
-        "month": "May 2026",
-        "value": 189
-      },
-      {
-        "month": "Jun 2026",
-        "value": 189
-      },
-      {
-        "month": "Jul 2026",
-        "value": 187
-      },
-      {
-        "month": "Sep 2026",
-        "value": 185
-      },
-      {
-        "month": "Oct 2026",
-        "value": 182
-      }
-    ]
-  },
-  {
-    "rank": 165,
-    "broker": "Dyna Wegmans Securities Limited",
-    "activeClients": 171,
-    "marketShare": NaN,
-    "change": 1.79,
-    "history": [
-      {
-        "month": "Aug 2026",
-        "value": 173
-      },
-      {
-        "month": "Sep 2026",
-        "value": 168
-      },
-      {
-        "month": "Oct 2026",
-        "value": 171
-      }
-    ]
-  },
-  {
-    "rank": 166,
     "broker": "Avendus Wealth Management Private Limited",
-    "activeClients": 171,
-    "marketShare": NaN,
-    "change": 11.04,
+    "activeClients": 191,
+    "marketShare": 0.0,
+    "change": 11.7,
     "history": [
       {
         "month": "May 2026",
@@ -5566,6 +6131,105 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 171
+      },
+      {
+        "month": "Nov 2026",
+        "value": 191
+      }
+    ]
+  },
+  {
+    "rank": 164,
+    "broker": "Sunshine Stock Broking Private Limited",
+    "activeClients": 183,
+    "marketShare": 0.0,
+    "change": -1.08,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 181
+      },
+      {
+        "month": "May 2026",
+        "value": 183
+      },
+      {
+        "month": "Jun 2026",
+        "value": 182
+      },
+      {
+        "month": "Jul 2026",
+        "value": 179
+      },
+      {
+        "month": "Sep 2026",
+        "value": 183
+      },
+      {
+        "month": "Oct 2026",
+        "value": 185
+      },
+      {
+        "month": "Nov 2026",
+        "value": 183
+      }
+    ]
+  },
+  {
+    "rank": 165,
+    "broker": "Multigain Securities Services Pvt. Ltd.",
+    "activeClients": 181,
+    "marketShare": 0.0,
+    "change": -0.55,
+    "history": [
+      {
+        "month": "May 2026",
+        "value": 189
+      },
+      {
+        "month": "Jun 2026",
+        "value": 189
+      },
+      {
+        "month": "Jul 2026",
+        "value": 187
+      },
+      {
+        "month": "Sep 2026",
+        "value": 185
+      },
+      {
+        "month": "Oct 2026",
+        "value": 182
+      },
+      {
+        "month": "Nov 2026",
+        "value": 181
+      }
+    ]
+  },
+  {
+    "rank": 166,
+    "broker": "Dyna Wegmans Securities Limited",
+    "activeClients": 172,
+    "marketShare": 0.0,
+    "change": 0.58,
+    "history": [
+      {
+        "month": "Aug 2026",
+        "value": 173
+      },
+      {
+        "month": "Sep 2026",
+        "value": 168
+      },
+      {
+        "month": "Oct 2026",
+        "value": 171
+      },
+      {
+        "month": "Nov 2026",
+        "value": 172
       }
     ]
   },
@@ -5573,7 +6237,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 167,
     "broker": "Nirmal Bang Equities Private Limited",
     "activeClients": 154,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -5603,15 +6267,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 154
+      },
+      {
+        "month": "Nov 2026",
+        "value": 154
       }
     ]
   },
   {
     "rank": 168,
     "broker": "Fortune Capital Services",
-    "activeClients": 101,
-    "marketShare": NaN,
-    "change": -1.94,
+    "activeClients": 99,
+    "marketShare": 0.0,
+    "change": -1.98,
     "history": [
       {
         "month": "May 2026",
@@ -5632,15 +6300,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 101
+      },
+      {
+        "month": "Nov 2026",
+        "value": 99
       }
     ]
   },
   {
     "rank": 169,
     "broker": "New Berry Capitals Private Limited",
-    "activeClients": 80,
-    "marketShare": NaN,
-    "change": 0.0,
+    "activeClients": 77,
+    "marketShare": 0.0,
+    "change": -3.75,
     "history": [
       {
         "month": "Apr 2026",
@@ -5665,52 +6337,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 80
+      },
+      {
+        "month": "Nov 2026",
+        "value": 77
       }
     ]
   },
   {
     "rank": 170,
-    "broker": "Arete Securities Limited",
-    "activeClients": 76,
-    "marketShare": NaN,
-    "change": -1.3,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 77
-      },
-      {
-        "month": "May 2026",
-        "value": 77
-      },
-      {
-        "month": "Jun 2026",
-        "value": 77
-      },
-      {
-        "month": "Jul 2026",
-        "value": 79
-      },
-      {
-        "month": "Aug 2026",
-        "value": 2
-      },
-      {
-        "month": "Sep 2026",
-        "value": 77
-      },
-      {
-        "month": "Oct 2026",
-        "value": 76
-      }
-    ]
-  },
-  {
-    "rank": 171,
     "broker": "Ksn Credence Commodities Trading Private Limited",
-    "activeClients": 70,
-    "marketShare": NaN,
-    "change": 0.0,
+    "activeClients": 73,
+    "marketShare": 0.0,
+    "change": 4.29,
     "history": [
       {
         "month": "Apr 2026",
@@ -5739,15 +6378,60 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 70
+      },
+      {
+        "month": "Nov 2026",
+        "value": 73
+      }
+    ]
+  },
+  {
+    "rank": 171,
+    "broker": "Arete Securities Limited",
+    "activeClients": 73,
+    "marketShare": 0.0,
+    "change": -3.95,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 77
+      },
+      {
+        "month": "May 2026",
+        "value": 77
+      },
+      {
+        "month": "Jun 2026",
+        "value": 77
+      },
+      {
+        "month": "Jul 2026",
+        "value": 79
+      },
+      {
+        "month": "Aug 2026",
+        "value": 2
+      },
+      {
+        "month": "Sep 2026",
+        "value": 77
+      },
+      {
+        "month": "Oct 2026",
+        "value": 76
+      },
+      {
+        "month": "Nov 2026",
+        "value": 73
       }
     ]
   },
   {
     "rank": 172,
     "broker": "Svcm Securities Private Limited",
-    "activeClients": 69,
-    "marketShare": NaN,
-    "change": -12.66,
+    "activeClients": 63,
+    "marketShare": 0.0,
+    "change": -8.7,
     "history": [
       {
         "month": "Jul 2026",
@@ -5760,36 +6444,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 69
+      },
+      {
+        "month": "Nov 2026",
+        "value": 63
       }
     ]
   },
   {
     "rank": 173,
-    "broker": "Integra Securities Private Limited",
-    "activeClients": 53,
-    "marketShare": NaN,
-    "change": -5.36,
-    "history": [
-      {
-        "month": "Aug 2026",
-        "value": 56
-      },
-      {
-        "month": "Sep 2026",
-        "value": 56
-      },
-      {
-        "month": "Oct 2026",
-        "value": 53
-      }
-    ]
-  },
-  {
-    "rank": 174,
     "broker": "Maheshwari Equity Services (p) Limited",
     "activeClients": 52,
-    "marketShare": NaN,
-    "change": 1.96,
+    "marketShare": 0.0,
+    "change": 0.0,
     "history": [
       {
         "month": "Apr 2026",
@@ -5818,15 +6485,44 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 52
+      },
+      {
+        "month": "Nov 2026",
+        "value": 52
+      }
+    ]
+  },
+  {
+    "rank": 174,
+    "broker": "Integra Securities Private Limited",
+    "activeClients": 51,
+    "marketShare": 0.0,
+    "change": -3.77,
+    "history": [
+      {
+        "month": "Aug 2026",
+        "value": 56
+      },
+      {
+        "month": "Sep 2026",
+        "value": 56
+      },
+      {
+        "month": "Oct 2026",
+        "value": 53
+      },
+      {
+        "month": "Nov 2026",
+        "value": 51
       }
     ]
   },
   {
     "rank": 175,
     "broker": "Dynamic Equities Private Limited",
-    "activeClients": 40,
-    "marketShare": NaN,
-    "change": 0.0,
+    "activeClients": 37,
+    "marketShare": 0.0,
+    "change": -7.5,
     "history": [
       {
         "month": "Jul 2026",
@@ -5839,15 +6535,44 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 40
+      },
+      {
+        "month": "Nov 2026",
+        "value": 37
       }
     ]
   },
   {
     "rank": 176,
+    "broker": "Khosla Tradewise Private Limited",
+    "activeClients": 33,
+    "marketShare": 0.0,
+    "change": 0.0,
+    "history": [
+      {
+        "month": "Jul 2026",
+        "value": 33
+      },
+      {
+        "month": "Sep 2026",
+        "value": 33
+      },
+      {
+        "month": "Oct 2026",
+        "value": 33
+      },
+      {
+        "month": "Nov 2026",
+        "value": 33
+      }
+    ]
+  },
+  {
+    "rank": 177,
     "broker": "Shri Ram Commodities",
-    "activeClients": 34,
-    "marketShare": NaN,
-    "change": -5.56,
+    "activeClients": 31,
+    "marketShare": 0.0,
+    "change": -8.82,
     "history": [
       {
         "month": "Jun 2026",
@@ -5864,69 +6589,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 34
-      }
-    ]
-  },
-  {
-    "rank": 177,
-    "broker": "Khosla Tradewise Private Limited",
-    "activeClients": 33,
-    "marketShare": NaN,
-    "change": 0.0,
-    "history": [
-      {
-        "month": "Jul 2026",
-        "value": 33
       },
       {
-        "month": "Sep 2026",
-        "value": 33
-      },
-      {
-        "month": "Oct 2026",
-        "value": 33
+        "month": "Nov 2026",
+        "value": 31
       }
     ]
   },
   {
     "rank": 178,
-    "broker": "Singhal Capital Services Ltd.",
-    "activeClients": 29,
-    "marketShare": NaN,
-    "change": -50.85,
-    "history": [
-      {
-        "month": "Apr 2026",
-        "value": 87
-      },
-      {
-        "month": "May 2026",
-        "value": 85
-      },
-      {
-        "month": "Jun 2026",
-        "value": 83
-      },
-      {
-        "month": "Jul 2026",
-        "value": 77
-      },
-      {
-        "month": "Sep 2026",
-        "value": 59
-      },
-      {
-        "month": "Oct 2026",
-        "value": 29
-      }
-    ]
-  },
-  {
-    "rank": 179,
     "broker": "Junomoneta Finsol Private Limited",
-    "activeClients": 27,
-    "marketShare": NaN,
-    "change": 3.85,
+    "activeClients": 28,
+    "marketShare": 0.0,
+    "change": 3.7,
     "history": [
       {
         "month": "May 2026",
@@ -5951,15 +6626,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 27
+      },
+      {
+        "month": "Nov 2026",
+        "value": 28
       }
     ]
   },
   {
-    "rank": 180,
+    "rank": 179,
     "broker": "Share India Algoplus Private Limited",
     "activeClients": 21,
-    "marketShare": NaN,
-    "change": 5.0,
+    "marketShare": 0.0,
+    "change": 0.0,
     "history": [
       {
         "month": "Apr 2026",
@@ -5984,15 +6663,19 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 21
+      },
+      {
+        "month": "Nov 2026",
+        "value": 21
       }
     ]
   },
   {
-    "rank": 181,
+    "rank": 180,
     "broker": "Bajaj Share & Stock Brokers Pvt. Ltd",
     "activeClients": 18,
-    "marketShare": NaN,
-    "change": -10.0,
+    "marketShare": 0.0,
+    "change": 0.0,
     "history": [
       {
         "month": "May 2026",
@@ -6013,14 +6696,18 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 18
+      },
+      {
+        "month": "Nov 2026",
+        "value": 18
       }
     ]
   },
   {
-    "rank": 182,
+    "rank": 181,
     "broker": "Kifs Broking Private Limited",
     "activeClients": 6,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6038,6 +6725,47 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 6
+      },
+      {
+        "month": "Nov 2026",
+        "value": 6
+      }
+    ]
+  },
+  {
+    "rank": 182,
+    "broker": "Singhal Capital Services Ltd.",
+    "activeClients": 3,
+    "marketShare": 0.0,
+    "change": -89.66,
+    "history": [
+      {
+        "month": "Apr 2026",
+        "value": 87
+      },
+      {
+        "month": "May 2026",
+        "value": 85
+      },
+      {
+        "month": "Jun 2026",
+        "value": 83
+      },
+      {
+        "month": "Jul 2026",
+        "value": 77
+      },
+      {
+        "month": "Sep 2026",
+        "value": 59
+      },
+      {
+        "month": "Oct 2026",
+        "value": 29
+      },
+      {
+        "month": "Nov 2026",
+        "value": 3
       }
     ]
   },
@@ -6045,7 +6773,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 183,
     "broker": "Hensex Securities Private Limited",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6067,6 +6795,10 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1
       }
     ]
   },
@@ -6074,7 +6806,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 184,
     "broker": "Icici Bank Ltd.",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6103,6 +6835,10 @@ export const BROKER_LEADERBOARD = [
       },
       {
         "month": "Oct 2026",
+        "value": 1
+      },
+      {
+        "month": "Nov 2026",
         "value": 1
       }
     ]
@@ -6111,7 +6847,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 185,
     "broker": "Union Bank Of India",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6140,6 +6876,10 @@ export const BROKER_LEADERBOARD = [
       },
       {
         "month": "Oct 2026",
+        "value": 1
+      },
+      {
+        "month": "Nov 2026",
         "value": 1
       }
     ]
@@ -6148,7 +6888,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 186,
     "broker": "Citadel Securities India Markets Private Limited",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6169,6 +6909,10 @@ export const BROKER_LEADERBOARD = [
       },
       {
         "month": "Oct 2026",
+        "value": 1
+      },
+      {
+        "month": "Nov 2026",
         "value": 1
       }
     ]
@@ -6177,7 +6921,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 187,
     "broker": "Finsol Securities Private Limited",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6202,6 +6946,10 @@ export const BROKER_LEADERBOARD = [
       },
       {
         "month": "Oct 2026",
+        "value": 1
+      },
+      {
+        "month": "Nov 2026",
         "value": 1
       }
     ]
@@ -6210,7 +6958,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 188,
     "broker": "Punjab National Bank",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6231,6 +6979,10 @@ export const BROKER_LEADERBOARD = [
       },
       {
         "month": "Oct 2026",
+        "value": 1
+      },
+      {
+        "month": "Nov 2026",
         "value": 1
       }
     ]
@@ -6239,7 +6991,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 189,
     "broker": "State Bank Of India",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6260,6 +7012,10 @@ export const BROKER_LEADERBOARD = [
       },
       {
         "month": "Oct 2026",
+        "value": 1
+      },
+      {
+        "month": "Nov 2026",
         "value": 1
       }
     ]
@@ -6268,7 +7024,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 190,
     "broker": "Stockfield Financial Services Private Limited",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6285,6 +7041,10 @@ export const BROKER_LEADERBOARD = [
       },
       {
         "month": "Oct 2026",
+        "value": 1
+      },
+      {
+        "month": "Nov 2026",
         "value": 1
       }
     ]
@@ -6293,7 +7053,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 191,
     "broker": "Axis Bank Ltd.",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6315,6 +7075,10 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1
       }
     ]
   },
@@ -6322,7 +7086,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 192,
     "broker": "Icici Bank Ltd.",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6347,6 +7111,10 @@ export const BROKER_LEADERBOARD = [
       },
       {
         "month": "Oct 2026",
+        "value": 1
+      },
+      {
+        "month": "Nov 2026",
         "value": 1
       }
     ]
@@ -6355,7 +7123,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 193,
     "broker": "Union Bank Of India",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6381,6 +7149,10 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1
       }
     ]
   },
@@ -6388,7 +7160,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 194,
     "broker": "Citadel Securities India Markets Private Limited",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6406,6 +7178,10 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1
       }
     ]
   },
@@ -6413,7 +7189,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 195,
     "broker": "Finsol Securities Private Limited",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6435,6 +7211,10 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1
       }
     ]
   },
@@ -6442,7 +7222,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 196,
     "broker": "Axis Bank Ltd.",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6459,6 +7239,10 @@ export const BROKER_LEADERBOARD = [
       },
       {
         "month": "Oct 2026",
+        "value": 1
+      },
+      {
+        "month": "Nov 2026",
         "value": 1
       }
     ]
@@ -6467,7 +7251,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 197,
     "broker": "Punjab National Bank",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6484,6 +7268,10 @@ export const BROKER_LEADERBOARD = [
       },
       {
         "month": "Oct 2026",
+        "value": 1
+      },
+      {
+        "month": "Nov 2026",
         "value": 1
       }
     ]
@@ -6492,7 +7280,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 198,
     "broker": "State Bank Of India",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6510,6 +7298,10 @@ export const BROKER_LEADERBOARD = [
       {
         "month": "Oct 2026",
         "value": 1
+      },
+      {
+        "month": "Nov 2026",
+        "value": 1
       }
     ]
   },
@@ -6517,7 +7309,7 @@ export const BROKER_LEADERBOARD = [
     "rank": 199,
     "broker": "Stockfield Financial Services Private Limited",
     "activeClients": 1,
-    "marketShare": NaN,
+    "marketShare": 0.0,
     "change": 0.0,
     "history": [
       {
@@ -6530,6 +7322,10 @@ export const BROKER_LEADERBOARD = [
       },
       {
         "month": "Oct 2026",
+        "value": 1
+      },
+      {
+        "month": "Nov 2026",
         "value": 1
       }
     ]
