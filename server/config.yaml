@@ -561,6 +561,11 @@ companies:
 
   - name: "Zerodha"
     blog_rss: "https://zerodha.com/z-connect/feed/"
+    additional_feeds:
+      - name: "TradingQnA: Zerodha Feature Announcements"
+        url: "https://tradingqna.com/c/zerodha-feature-announcements/45.rss"
+        category: "competition"
+        capture_all: true
     blog_keywords:
       - "Zerodha"
       - "Nikhil Kamath"

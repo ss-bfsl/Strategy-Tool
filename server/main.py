@@ -268,6 +268,20 @@ def build_source_list(config):
     for company in config.get("companies", []):
         name = company["name"]
 
+        for feed_config in company.get("additional_feeds", []):
+            capture_all = feed_config.get("capture_all", False)
+            feed_keywords = unique_keywords(feed_config.get("keywords", []), global_keywords)
+            sources.append({
+                "name": feed_config.get("name", f"{name} Updates"),
+                "url": feed_config["url"],
+                "keywords": [] if capture_all else feed_keywords,
+                "business_keywords": [] if capture_all else unique_keywords(feed_keywords, search_keywords),
+                "price_chatter_keywords": [] if capture_all else price_chatter_keywords,
+                "excluded_keywords": [] if capture_all else excluded_keywords,
+                "category": feed_config.get("category", company.get("news_category", "competition")),
+                "company": name,
+            })
+
         if company.get("blog_rss"):
             blog_keywords = unique_keywords(company.get("blog_keywords", []), global_keywords)
             sources.append({
