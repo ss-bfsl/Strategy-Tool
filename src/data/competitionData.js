@@ -544,7 +544,7 @@ export const COMPETITION_DATA = {
           }
         },
         {
-          "label": "ROE (Quarterly)",
+          "label": "ROE",
           "format": "percent",
           "decimalPlaces": 2,
           "values": {

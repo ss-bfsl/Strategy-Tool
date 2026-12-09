@@ -377,7 +377,8 @@ def build_competition_data(xl):
                 values = {name: competition_number(df.iat[row, col]) if col < df.shape[1] else None for name, col, _ in company_cols}
                 if any(value is not None for value in values.values()):
                     is_percent = "roe" in label.lower()
-                    financials.append({"label": label, "format": "percent" if is_percent else "currency", "decimalPlaces": 2 if is_percent else 1, "values": values})
+                    display_label = "ROE" if period_id == "FY27H1" and label.lower() == "roe (quarterly)" else label
+                    financials.append({"label": display_label, "format": "percent" if is_percent else "currency", "decimalPlaces": 2 if is_percent else 1, "values": values})
 
             revenue_mix = []
             if revenue_header is not None:
