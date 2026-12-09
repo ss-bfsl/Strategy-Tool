@@ -100,20 +100,20 @@ export default function Competition() {
           <div><div className="eyebrow">BROKERAGE & ACCOUNT CHARGES</div><h2>Peer pricing comparison</h2></div>
           <span>Source: Peer Pricing Comparison workbook tab</span>
         </div>
-        <div className="peer-pricing-grid">
-          {pricing.players.map((player) => (
-            <article className="panel peer-pricing-card" key={player.name}>
-              <h3>{player.name}</h3>
-              <dl>
-                {pricing.metrics.map((metric) => (
-                  <div className="peer-pricing-row" key={metric}>
-                    <dt>{metric}</dt>
-                    <dd>{player.values?.[metric] == null ? '—' : String(player.values[metric])}</dd>
-                  </div>
+        <div className="panel peer-pricing-table-panel">
+          <div className="peer-pricing-table-wrap">
+            <table className="peer-pricing-table">
+              <thead><tr><th scope="col">Player</th>{pricing.metrics.map((metric) => <th scope="col" key={metric}>{metric}</th>)}</tr></thead>
+              <tbody>
+                {pricing.players.map((player) => (
+                  <tr key={player.name}>
+                    <th scope="row">{player.name}</th>
+                    {pricing.metrics.map((metric) => <td key={metric}>{player.values?.[metric] == null ? '—' : String(player.values[metric])}</td>)}
+                  </tr>
                 ))}
-              </dl>
-            </article>
-          ))}
+              </tbody>
+            </table>
+          </div>
         </div>
       </section>}
     </div>

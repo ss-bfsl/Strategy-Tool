@@ -361,27 +361,27 @@ button {
 .mix-track { position: absolute; inset: 5px 5px; display: block; overflow: hidden; border-radius: 3px; background: #111a24; }
 .mix-track i { display: block; height: 100%; border-radius: inherit; background: linear-gradient(90deg, #4da78955, #8bd7b51c); }
 .peer-pricing-section { padding-top: 8px; border-top: 1px solid var(--steel-soft); }
-.peer-pricing-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
-.peer-pricing-card { min-width: 0; overflow: hidden; border-radius: 7px; box-shadow: 0 8px 20px #05070c1c; }
-.peer-pricing-card h3 { margin: 0; padding: 13px 15px; color: var(--text); background: linear-gradient(100deg, #1b2434, #181f2e); border-bottom: 1px solid var(--steel-soft); font-size: 13px; font-weight: 600; }
-.peer-pricing-card dl { display: grid; gap: 0; margin: 0; }
-.peer-pricing-row { display: grid; grid-template-columns: minmax(82px, .65fr) minmax(0, 1.35fr); gap: 12px; padding: 10px 13px; border-bottom: 1px solid var(--steel-soft); }
-.peer-pricing-row:last-child { border-bottom: 0; }
-.peer-pricing-row dt { color: var(--text-faint); font-size: 10px; }
-.peer-pricing-row dd { min-width: 0; margin: 0; color: var(--text); font-size: 11px; line-height: 1.5; white-space: pre-line; overflow-wrap: anywhere; }
+.peer-pricing-table-panel { min-width: 0; overflow: hidden; border-radius: 7px; }
+.peer-pricing-table-wrap { width: 100%; min-width: 0; overflow-x: auto; }
+.peer-pricing-table { width: 100%; min-width: 1080px; table-layout: fixed; border-collapse: collapse; }
+.peer-pricing-table th, .peer-pricing-table td { padding: 12px 10px; border-bottom: 1px solid var(--steel-soft); text-align: left; vertical-align: top; overflow-wrap: anywhere; }
+.peer-pricing-table thead th { position: sticky; top: 0; z-index: 2; color: #a0a9bc; background: #121927; font-size: 10px; font-weight: 600; }
+.peer-pricing-table thead th:first-child { width: 110px; }
+.peer-pricing-table tbody th { position: sticky; left: 0; z-index: 1; width: 110px; color: var(--text); background: var(--panel); font-size: 11px; font-weight: 600; }
+.peer-pricing-table tbody td { color: var(--text-dim); font-size: 10.5px; line-height: 1.55; white-space: pre-line; }
+.peer-pricing-table tbody tr:hover th, .peer-pricing-table tbody tr:hover td { background-color: #1a2334; }
+.peer-pricing-table tbody tr:last-child th, .peer-pricing-table tbody tr:last-child td { border-bottom: 0; }
 .competition-empty { min-height: 300px; }
 .competition-empty > svg { color: var(--violet-pop); }
 
 @media (max-width: 1020px) {
   .competition-group-grid { grid-template-columns: 1fr; }
-  .peer-pricing-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (max-width: 640px) {
   .competition-page-head { align-items: flex-start; }
   .competition-period-toggle { width: 100%; }
   .competition-period-toggle button { flex: 1; padding-inline: 7px; }
   .competition-section-title { align-items: flex-start; flex-direction: column; gap: 4px; }
-  .peer-pricing-grid { grid-template-columns: minmax(0, 1fr); }
 }
 
 /* Small energy accents: expressive color and motion stay attached to data. */
