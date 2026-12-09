@@ -416,7 +416,37 @@ def build_competition_data(xl):
     unique_periods = {}
     for period in periods:
         unique_periods.setdefault(period["id"], period)
-    return {"periods": list(unique_periods.values())}
+    return {
+        "periods": list(unique_periods.values()),
+        "pricing": build_peer_pricing_data(xl),
+    }
+
+
+def build_peer_pricing_data(xl):
+    """Read peer pricing fields as comparable fee categories by broker."""
+    if "Peer Pricing Comparison" not in xl.sheet_names:
+        return {"players": [], "metrics": []}
+
+    df = pd.read_excel(xl, sheet_name="Peer Pricing Comparison", header=None, dtype=object)
+    if df.shape[0] < 2 or df.shape[1] < 3:
+        return {"players": [], "metrics": []}
+
+    metric_columns = [
+        (column, str(df.iat[0, column]).strip())
+        for column in range(2, df.shape[1])
+        if is_valid(df.iat[0, column])
+    ]
+    players = []
+    for row in range(1, df.shape[0]):
+        player = df.iat[row, 1]
+        if not is_valid(player):
+            continue
+        values = {}
+        for column, label in metric_columns:
+            value = df.iat[row, column]
+            values[label] = (value.strip() or None) if isinstance(value, str) else competition_number(value)
+        players.append({"name": str(player).strip(), "values": values})
+    return {"players": players, "metrics": [label for _, label in metric_columns]}
 
 
 # ────────────────────────── JS output ──────────────────────────

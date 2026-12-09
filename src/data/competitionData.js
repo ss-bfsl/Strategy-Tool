@@ -270,7 +270,7 @@ export const COMPETITION_DATA = {
             "Groww": 1473.0,
             "Angel One": 1429.0,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 321.0,
             "Motilal": 1810.0,
             "ICICI Sec": 1547.4,
             "HDFC Sec": 949.0,
@@ -285,7 +285,7 @@ export const COMPETITION_DATA = {
             "Groww": 735.0,
             "Angel One": 231.4,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 49.84,
             "Motilal": 664.0,
             "ICICI Sec": 419.0,
             "HDFC Sec": 297.0,
@@ -300,7 +300,7 @@ export const COMPETITION_DATA = {
             "Groww": 10018.5,
             "Angel One": 6283.0,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 2111.52,
             "Motilal": 8208.0,
             "ICICI Sec": 6303.0,
             "HDFC Sec": 3659.0,
@@ -315,7 +315,7 @@ export const COMPETITION_DATA = {
             "Groww": 0.07336427608923492,
             "Angel One": 0.03682954002864874,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 0.023603849359702965,
             "Motilal": 0.08089668615984405,
             "ICICI Sec": 0.066476281135967,
             "HDFC Sec": 0.08116971850232303,
@@ -330,7 +330,7 @@ export const COMPETITION_DATA = {
             "Groww": 3775.0,
             "Angel One": 6140.0,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 8421.9,
             "Motilal": 7800.0,
             "ICICI Sec": null,
             "HDFC Sec": 10081.0,
@@ -506,7 +506,7 @@ export const COMPETITION_DATA = {
             "Groww": 2970.0,
             "Angel One": 2856.0,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 688.44,
             "Motilal": 3589.0,
             "ICICI Sec": 3209.4,
             "HDFC Sec": 1913.0,
@@ -521,7 +521,7 @@ export const COMPETITION_DATA = {
             "Groww": 1460.0,
             "Angel One": 566.4,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 114.15,
             "Motilal": 1229.6,
             "ICICI Sec": 857.0,
             "HDFC Sec": 562.0,
@@ -536,7 +536,7 @@ export const COMPETITION_DATA = {
             "Groww": 10653.2,
             "Angel One": 6430.0,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 2192.755,
             "Motilal": 8697.28,
             "ICICI Sec": 6457.75,
             "HDFC Sec": 3674.46,
@@ -551,7 +551,7 @@ export const COMPETITION_DATA = {
             "Groww": 0.2740960462584012,
             "Angel One": 0.17617418351477449,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 0.10411559886991478,
             "Motilal": 0.2827550682512233,
             "ICICI Sec": 0.2654175215825946,
             "HDFC Sec": 0.3058952880151097,
@@ -566,7 +566,7 @@ export const COMPETITION_DATA = {
             "Groww": 4351.0,
             "Angel One": 8211.0,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 10498.5,
             "Motilal": 9956.0,
             "ICICI Sec": 20220.0,
             "HDFC Sec": 11197.0,
@@ -608,7 +608,7 @@ export const COMPETITION_DATA = {
             "Groww": 1497.0,
             "Angel One": 1427.0,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 367.44,
             "Motilal": 1779.0,
             "ICICI Sec": 1662.0,
             "HDFC Sec": 964.0,
@@ -623,7 +623,7 @@ export const COMPETITION_DATA = {
             "Groww": 725.0,
             "Angel One": 335.0,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 64.31,
             "Motilal": 565.6,
             "ICICI Sec": 438.0,
             "HDFC Sec": 265.0,
@@ -638,7 +638,7 @@ export const COMPETITION_DATA = {
             "Groww": 11020.5,
             "Angel One": 6565.0,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 2218.675,
             "Motilal": 9135.0,
             "ICICI Sec": 6466.5,
             "HDFC Sec": 3738.0,
@@ -653,7 +653,7 @@ export const COMPETITION_DATA = {
             "Groww": 0.0657864888162969,
             "Angel One": 0.051028179741051026,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 0.028985768533020834,
             "Motilal": 0.061915708812260536,
             "ICICI Sec": 0.06773370447691951,
             "HDFC Sec": 0.07089352594970573,
@@ -668,7 +668,7 @@ export const COMPETITION_DATA = {
             "Groww": 4351.0,
             "Angel One": 7450.0,
             "Zerodha": null,
-            "Bajaj Broking": null,
+            "Bajaj Broking": 10498.5,
             "Motilal": 9956.0,
             "ICICI Sec": 20220.0,
             "HDFC Sec": 11197.0,
@@ -812,5 +812,97 @@ export const COMPETITION_DATA = {
         }
       ]
     }
-  ]
+  ],
+  "pricing": {
+    "players": [
+      {
+        "name": "Groww",
+        "values": {
+          "Acc Opening": 0.0,
+          "AMC": 0.0,
+          "Equity Brokerage": "0.1% or ₹20 per executed order (whichever is lower), minimum ₹5",
+          "F&O": "Flat ₹20 per executed order",
+          "Pledge": "₹20 per ISIN, for pledge/unpledge order",
+          "MTF charges": "0.1% of order value per order (no ₹20 cap)",
+          "Intraday to MTF": "0.1% per order of the order value",
+          "DPC": "0.05% per day (~18.25% p.a., inclusive of GST; simple interest compounded monthly)"
+        }
+      },
+      {
+        "name": "Angel One",
+        "values": {
+          "Acc Opening": 0.0,
+          "AMC": "0\n₹450 from second year onwards",
+          "Equity Brokerage": "₹0 brokerage upto ₹500 for first 30 days*\nThen lower of ₹20 or 0.1% per\nexecuted order, minimum ₹5**",
+          "F&O": "₹0 brokerage upto ₹500 for first 30 days*\nThen, ₹20 per executed order",
+          "Pledge": "₹20 (+ GST) per ISIN (₹12 CDSL + ₹8 Angel One for MTF; ₹5 + ₹15 for Margin/CUSPA)",
+          "MTF charges": "Lower of ₹20 or 0.1% of order value (min ₹2)",
+          "Intraday to MTF": "Lower of ₹20 or 0.1% of order value (min ₹2)",
+          "DPC": "1.5% per month (18% p.a., levied every 15 days; ~0.049% per day on debit balance)"
+        }
+      },
+      {
+        "name": "Zerodha",
+        "values": {
+          "Acc Opening": 0.0,
+          "AMC": "₹0 Year 1; then ₹0 (BSDA ≤ ₹4L), ₹100/yr (₹4L–₹10L), or ₹300/yr + GST (Non-BSDA)",
+          "Equity Brokerage": "Delivery: ₹0\nIntraday: Lower of ₹20 or 0.03%",
+          "F&O": "Futures: Lower of ₹20 or 0.03%\nOptions: Flat ₹20",
+          "Pledge": "Margin: ₹30 + GST per ISIN\nMTF: ₹15 + GST per ISIN (pledge & unpledge each)",
+          "MTF charges": "Brokerage: Lower of ₹20 or 0.3%",
+          "Intraday to MTF": "Not directly supported (must convert MTF to CNC/Delivery; no conversion fee)",
+          "DPC": "0.05% per day (18% p.a.)"
+        }
+      },
+      {
+        "name": "Dhan",
+        "values": {
+          "Acc Opening": 0.0,
+          "AMC": 0.0,
+          "Equity Brokerage": "Delivery: ₹0\nIntraday: Lower of ₹20 or 0.03%",
+          "F&O": "Futures & Options: Flat ₹20 (₹10 for women)",
+          "Pledge": "₹15 + GST per ISIN (pledge & unpledge each)",
+          "MTF charges": "Interest: 12.49%–15.49% p.a. (slab-based)\nBrokerage: Lower of ₹20 or 0.03%",
+          "Intraday to MTF": "Lower of ₹20 or 0.03% per order (Capped at 20)",
+          "DPC": "0.05% per day (18.25% p.a.)"
+        }
+      },
+      {
+        "name": "Sahi",
+        "values": {
+          "Acc Opening": 0.0,
+          "AMC": 0.0,
+          "Equity Brokerage": "Delivery & Intraday: Lower of ₹10 or 0.05%",
+          "F&O": "Futures & Options: Flat ₹10 (up to freeze qty)",
+          "Pledge": "₹15 + GST per ISIN (pledge & unpledge each)",
+          "MTF charges": "Brokerage: 0.1% of order value",
+          "Intraday to MTF": "0.1% of order value (no ₹10/₹20 cap)",
+          "DPC": "0.045% per day (~16.4% p.a.)"
+        }
+      },
+      {
+        "name": "Lemonn",
+        "values": {
+          "Acc Opening": 0.0,
+          "AMC": 0.0,
+          "Equity Brokerage": "Delivery & Intraday: Lower of ₹20 or 0.05%",
+          "F&O": "Futures: Lower of ₹20 or 0.05%\nOptions: Flat ₹20",
+          "Pledge": "₹20 + ₹12 CDSL (+ GST) per request (₹15 + GST per ISIN on MTF)",
+          "MTF charges": "Brokerage: Lower of ₹20 or 0.05%",
+          "Intraday to MTF": "Lower of ₹20 or 0.05% per order",
+          "DPC": "Up to 18% p.a. + GST (~0.049% per day)"
+        }
+      }
+    ],
+    "metrics": [
+      "Acc Opening",
+      "AMC",
+      "Equity Brokerage",
+      "F&O",
+      "Pledge",
+      "MTF charges",
+      "Intraday to MTF",
+      "DPC"
+    ]
+  }
 };

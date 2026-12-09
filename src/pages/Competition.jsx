@@ -51,6 +51,7 @@ function CompanyTable({ group, rows, variant = 'financial' }) {
 export default function Competition() {
   const { data, loading } = useDataset('competition', 'monthly');
   const periods = data?.periods ?? [];
+  const pricing = data?.pricing;
   const [selectedView, setSelectedView] = useState('FY27H1');
   const periodIds = selectedView === 'FY27Q12'
     ? ['FY27Q1', 'FY27Q2']
@@ -93,6 +94,28 @@ export default function Competition() {
           </section>}
         </div>
       ))}
+
+      {!!pricing?.players?.length && <section className="competition-section peer-pricing-section">
+        <div className="competition-section-title">
+          <div><div className="eyebrow">BROKERAGE & ACCOUNT CHARGES</div><h2>Peer pricing comparison</h2></div>
+          <span>Source: Peer Pricing Comparison workbook tab</span>
+        </div>
+        <div className="peer-pricing-grid">
+          {pricing.players.map((player) => (
+            <article className="panel peer-pricing-card" key={player.name}>
+              <h3>{player.name}</h3>
+              <dl>
+                {pricing.metrics.map((metric) => (
+                  <div className="peer-pricing-row" key={metric}>
+                    <dt>{metric}</dt>
+                    <dd>{player.values?.[metric] == null ? '—' : String(player.values[metric])}</dd>
+                  </div>
+                ))}
+              </dl>
+            </article>
+          ))}
+        </div>
+      </section>}
     </div>
   );
 }
