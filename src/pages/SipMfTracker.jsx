@@ -70,7 +70,13 @@ export default function SipMfTracker() {
   }), [overall, categories]);
   const rows = period === 'all' ? allRows : allRows.slice(-Number(period));
   const latest = allRows.at(-1) ?? {};
-  const prev = allRows.at(-2) ?? {};
+  const latestReported = useMemo(() => Object.fromEntries(CORE.map(([key]) => {
+    const reported = [...allRows].reverse().find((row) => row[key] != null);
+    const previous = reported ? [...allRows].reverse().find((row) => row.month !== reported.month && row[key] != null) : null;
+    const change = reported && previous && previous[key] !== 0
+      ? ((reported[key] - previous[key]) / Math.abs(previous[key])) * 100 : null;
+    return [key, { row: reported, change }];
+  })), [allRows]);
   const group = GROUPS.find((item) => item.key === flowGroup) ?? GROUPS[0];
   const groupKeys = [...new Set(allRows.flatMap((row) => Object.keys(row[group.key] ?? {})))];
   const groupFields = groupKeys.map((key) => [key, key.replace(/([A-Z])/g, ' $1').replace(/^./, (letter) => letter.toUpperCase()), '₹ crore']);
@@ -95,9 +101,15 @@ export default function SipMfTracker() {
 
     <section className="sip-card-grid" aria-label="Latest mutual fund indicators">
       {headlineFields.map(([key, label, unit]) => {
-        const value = latest[key], previous = prev[key];
-        const change = value != null && previous ? ((value - previous) / Math.abs(previous)) * 100 : null;
-        return <article key={key} className="panel sip-stat"><span>{label}</span><strong>{display(value, unit)}</strong><small>{change == null || !Number.isFinite(change) ? 'Latest reported value' : `${change >= 0 ? '+' : ''}${change.toFixed(1)}% vs prior month`}</small></article>;
+        const { row: reported, change } = latestReported[key] ?? {};
+        const value = reported?.[key];
+        const isOlder = reported && reported.month !== latest.month;
+        const note = isOlder
+          ? `Latest reported · ${reported.label}`
+          : change == null || !Number.isFinite(change)
+            ? 'Latest reported value'
+            : `${change >= 0 ? '+' : ''}${change.toFixed(1)}% vs prior reported month`;
+        return <article key={key} className="panel sip-stat"><span>{label}</span><strong>{display(value, unit)}</strong><small>{note}</small></article>;
       })}
     </section>
 
