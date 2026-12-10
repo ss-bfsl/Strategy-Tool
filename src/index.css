@@ -498,6 +498,7 @@ button {
 .sip-data-section { margin: 24px 0; }
 .sip-data-section > .sip-section-head { margin-bottom: 10px; }
 .sip-section-head select { max-width: 240px; padding: 8px 10px; color: var(--text); border: 1px solid var(--steel-soft); border-radius: 4px; background: var(--panel); font: inherit; font-size: 11px; }
+.sip-table-tools { display: flex; align-items: center; justify-content: flex-end; gap: 9px; }
 .sip-data-panel { min-width: 0; overflow: hidden; }
 .sip-table-wrap { width: 100%; max-height: 520px; overflow: auto; }
 .sip-table { width: max-content; min-width: 100%; border-collapse: collapse; font-size: 10.5px; }
@@ -527,4 +528,5 @@ button {
   .sip-chart { height: 230px; }
   .sip-section-head { align-items: flex-start; }
   .sip-section-head select { max-width: 55%; }
+  .sip-table-tools { flex-wrap: wrap; justify-content: flex-end; }
 }
