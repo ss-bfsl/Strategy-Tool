@@ -102,7 +102,6 @@ export default function SipMfTracker() {
     <header className="page-head">
       <div><div className="eyebrow">MUTUAL FUND INDUSTRY · MONTHLY</div><h1 className="page-title">SIP and MF tracker</h1>
         <p className="page-sub">Monthly SIP activity, industry flows, assets under management and category-level fund flows.</p></div>
-      <a className="source-link" href={mfData.source} target="_blank" rel="noreferrer">Source: Vrid Mutual Fund Insights ↗</a>
     </header>
 
     <div className="sip-toolbar panel">
@@ -149,6 +148,6 @@ export default function SipMfTracker() {
     <section className="sip-data-section"><div className="sip-section-head"><div><div className="eyebrow">MONTHLY HISTORY · {activeFY}</div><h2>Industry, SIP and AUM data</h2></div><span>{fiscalRows.length} months shown</span></div>
       <div className="panel sip-data-panel"><DataTable rows={fiscalRows} fields={headlineFields} emptyText="No monthly data available for this fiscal year." /></div>
     </section>
-    <footer className="sip-footer">Source: <a href={mfData.source} target="_blank" rel="noreferrer">Vrid Mutual Fund Insights</a> · Updated automatically from its public AMFI data feeds during scheduled site deployments. Values are reproduced in the source feed’s units.</footer>
+    <footer className="sip-footer">Data refreshes automatically during scheduled site deployments. Values are shown in the published units.</footer>
   </div>;
 }

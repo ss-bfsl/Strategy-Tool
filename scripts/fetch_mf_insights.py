@@ -36,7 +36,6 @@ def main():
         name: validate(name, fetch_json(url))
         for name, url in FEEDS.items()
     }
-    data["source"] = "https://vrid.in/mutual_fund_insights"
     data["fetchedAt"] = datetime.now(timezone.utc).isoformat(timespec="seconds")
     OUTPUT.parent.mkdir(parents=True, exist_ok=True)
     fd, temporary = tempfile.mkstemp(dir=OUTPUT.parent, prefix="mf-insights-")
