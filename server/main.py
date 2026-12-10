@@ -296,7 +296,10 @@ def build_source_list(config):
             })
 
         context_keywords = company.get("news_context_keywords", [])
-        news_keywords = unique_keywords(company.get("news_keywords", []), global_keywords)
+        # Keep broker coverage tied to company-specific signals. Broad global
+        # terms such as "launches" and "announces" admit unrelated market
+        # commentary that only mentions a broker in passing.
+        news_keywords = unique_keywords(company.get("news_keywords", []))
         query_keywords = unique_keywords(context_keywords, search_keywords)
         query_terms = " OR ".join(f'"{keyword}"' for keyword in query_keywords)
         query = f'"{name}" ({query_terms})' if query_terms else f'"{name}"'

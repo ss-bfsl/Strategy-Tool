@@ -326,7 +326,7 @@
 #     company: "FYERS"
 #   - name: "Ashish Kehair"
 #     company: "Nuvama Wealth"
-recent_days: 3
+recent_days: 14
 
 excluded_keywords:
   # --- Brokerage & Analyst Calls ---
@@ -542,6 +542,12 @@ industry_topics:
       - ["fintech", "payments", "wealthtech", "investment platform", "digital investing"]
       - ["India", "Indian", "SEBI", "Razorpay", "Paytm", "PhonePe", "GIFT City"]
       - ["IPO", "listing", "regulation", "acquisition", "funding", "launch", "partnership", "approval"]
+  - name: "INDmoney mutual fund and AMFI updates"
+    category: "markets"
+    query: 'site:indmoney.com/blog/mutual-funds (AMFI OR SIP OR "fund flows" OR inflows)'
+    required_keyword_groups:
+      - ["AMFI"]
+      - ["November", "October", "monthly", "mutual fund", "SIP", "inflow", "flow", "data"]
 
 companies:
   - name: "Razorpay"

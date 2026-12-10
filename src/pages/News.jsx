@@ -112,7 +112,7 @@ export default function News() {
     <div className="content product-page news-page">
       <div className="page-head product-page-head">
         <div>
-          <div className="eyebrow">STRATEGY INTELLIGENCE · LAST 3 DAYS</div>
+          <div className="eyebrow">STRATEGY INTELLIGENCE · LAST 14 DAYS</div>
           <h1 className="page-title">Industry & competitor news</h1>
           <div className="page-sub">
             Broker moves, Indian market policy and adjacent fintech developments, grouped for a faster leadership scan.
@@ -126,7 +126,7 @@ export default function News() {
         <div className="news-status-copy"><div className="fetch-status">
           <Circle size={10} fill={STATUS_COLOR[status]} stroke="none" />
           {STATUS_LABEL[status]}
-        </div><span>Showing {visibleItems.length} of {unreadStories.length} unread · {allStories.length} distinct stories in the last 3 days</span></div>
+        </div><span>Showing {visibleItems.length} of {unreadStories.length} unread · {allStories.length} distinct stories in the last 14 days</span></div>
         <button className="btn news-reconnect" onClick={reconnect} disabled={status === 'unavailable'}>
           <RefreshCw size={13} />
           Reconnect
