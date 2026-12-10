@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import { LayoutDashboard, BarChart3, Users, Newspaper, PiggyBank, GitCompareArrows } from 'lucide-react';
+import { LayoutDashboard, BarChart3, Users, Newspaper, PiggyBank, GitCompareArrows, TrendingUp } from 'lucide-react';
 
 const LINKS = [
   { to: '/', label: 'Dashboard', icon: LayoutDashboard, end: true },
@@ -8,6 +8,7 @@ const LINKS = [
   { to: '/competition', label: 'Competition', icon: GitCompareArrows },
   { to: '/news', label: 'Competitor News', icon: Newspaper },
   { to: '/mutual-funds', label: 'MF & SIF Data', icon: PiggyBank },
+  { to: '/sip-mf-tracker', label: 'SIP and MF tracker', icon: TrendingUp },
 ];
 
 export default function Sidebar() {

@@ -471,3 +471,57 @@ button {
 
 @keyframes spin { to { transform: rotate(360deg); } }
 .spin { animation: spin 0.8s linear infinite; }
+
+.sip-mf-page { max-width: 1320px; }
+.sip-toolbar { display: flex; align-items: center; gap: 20px; padding: 13px 16px; margin: 0 0 14px; }
+.sip-toolbar > div:first-child { display: grid; gap: 3px; }
+.sip-toolbar > div:first-child strong { font: 600 15px var(--font-mono); color: var(--text); }
+.sip-toolbar small, .sip-source-note { color: var(--text-faint); font-size: 10px; }
+.sip-period-toggle { display: flex; margin-left: auto; padding: 3px; border: 1px solid var(--steel-soft); border-radius: 4px; background: var(--ink); }
+.sip-period-toggle button { padding: 7px 11px; color: var(--text-dim); border: 0; border-radius: 3px; background: transparent; font-size: 11px; }
+.sip-period-toggle button.active { color: var(--text); background: var(--panel-raised); box-shadow: inset 0 0 0 1px var(--steel); }
+.sip-card-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
+.sip-stat { min-width: 0; display: grid; gap: 7px; padding: 13px 14px; }
+.sip-stat span { color: var(--text-faint); font-size: 10px; }
+.sip-stat strong { overflow-wrap: anywhere; color: var(--text); font: 500 16px var(--font-mono); font-variant-numeric: tabular-nums; }
+.sip-stat small { color: var(--text-faint); font-size: 9px; }
+.sip-chart-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 24px; }
+.sip-chart-panel { min-width: 0; padding: 15px; }
+.sip-chart-wide { grid-column: 1 / -1; }
+.sip-section-head { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 10px; }
+.sip-section-head h2 { margin: 4px 0 0; font-size: 15px; font-weight: 600; }
+.sip-section-head > span { color: var(--text-faint); font-size: 10px; }
+.sip-chart { height: 255px; min-width: 0; }
+.sip-chart-short { height: 275px; }
+.sip-data-section { margin: 24px 0; }
+.sip-data-section > .sip-section-head { margin-bottom: 10px; }
+.sip-section-head select { max-width: 240px; padding: 8px 10px; color: var(--text); border: 1px solid var(--steel-soft); border-radius: 4px; background: var(--panel); font: inherit; font-size: 11px; }
+.sip-data-panel { min-width: 0; overflow: hidden; }
+.sip-table-wrap { width: 100%; max-height: 520px; overflow: auto; }
+.sip-table { width: max-content; min-width: 100%; border-collapse: collapse; font-size: 10.5px; }
+.sip-table th, .sip-table td { padding: 9px 11px; border-bottom: 1px solid var(--steel-soft); text-align: right; white-space: nowrap; }
+.sip-table thead th { position: sticky; top: 0; z-index: 2; color: #a0a9bc; background: #121927; font-size: 9px; font-weight: 600; }
+.sip-table thead th:first-child { left: 0; z-index: 3; text-align: left; }
+.sip-table tbody th { position: sticky; left: 0; z-index: 1; color: var(--text-dim); background: var(--panel); text-align: left; font-weight: 500; }
+.sip-table tbody td { color: var(--text); font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.sip-table tbody tr:hover td, .sip-table tbody tr:hover th { background: #1a2334; }
+.sip-table tbody tr:last-child th, .sip-table tbody tr:last-child td { border-bottom: 0; }
+.sip-negative { color: #e29b9b !important; }
+.sip-latest-strip { display: flex; gap: 8px 16px; align-items: center; flex-wrap: wrap; padding: 11px 13px; color: var(--text-dim); border-bottom: 1px solid var(--steel-soft); font-size: 10px; }
+.sip-latest-strip > span:first-child { color: var(--amber); font-weight: 600; }
+.sip-latest-strip b { margin-left: 4px; color: var(--text); font: 500 10px var(--font-mono); }
+.sip-footer { margin-top: 28px; color: var(--text-faint); font-size: 10px; }
+.sip-footer a { color: var(--text-dim); }
+@media (max-width: 900px) { .sip-card-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (max-width: 640px) {
+  .sip-toolbar { align-items: flex-start; flex-wrap: wrap; gap: 10px 14px; }
+  .sip-period-toggle { order: 2; width: 100%; margin: 0; }
+  .sip-period-toggle button { flex: 1; }
+  .sip-source-note { margin-left: auto; align-self: center; }
+  .sip-card-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .sip-chart-grid { grid-template-columns: minmax(0, 1fr); }
+  .sip-chart-wide { grid-column: auto; }
+  .sip-chart { height: 230px; }
+  .sip-section-head { align-items: flex-start; }
+  .sip-section-head select { max-width: 55%; }
+}

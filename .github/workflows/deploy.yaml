@@ -53,6 +53,9 @@ jobs:
       - name: Generate news data
         run: python scripts/generate_news.py
 
+      - name: Refresh SIP and MF tracker data
+        run: python scripts/fetch_mf_insights.py
+
       - name: Install dependencies
         run: npm ci
 
