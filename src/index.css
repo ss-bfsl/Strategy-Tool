@@ -490,8 +490,8 @@ button {
 .sip-stat-button { width: 100%; min-width: 0; color: inherit; text-align: left; font: inherit; cursor: pointer; transition: transform .16s ease, border-color .16s ease, box-shadow .16s ease; }
 .sip-stat-button:hover { transform: translateY(-2px); border-color: var(--amber-dim); box-shadow: 0 8px 20px #05070c30; }
 .sip-stat-button > i { justify-self: end; color: var(--amber); font-size: 9px; font-style: normal; opacity: .82; }
-.sip-detail-backdrop { position: fixed; inset: 0; z-index: 80; display: flex; align-items: center; justify-content: center; overflow: auto; padding: 20px; background: #04060ab8; }
-.sip-detail-modal { width: min(980px, 100%); max-height: calc(100vh - 40px); overflow: auto; padding: 22px; background: var(--panel-raised); box-shadow: 0 24px 80px #0008; }
+.sip-detail-backdrop { position: fixed; inset: 0; z-index: 80; background: #04060a55; }
+.sip-detail-modal { position: fixed; width: min(900px, calc(100vw - 28px)); max-height: min(78vh, 760px); overflow: auto; padding: 22px; background: var(--panel-raised); box-shadow: 0 24px 80px #0008; }
 .sip-detail-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding-bottom: 13px; border-bottom: 1px solid var(--steel-soft); }
 .sip-detail-head h2 { margin: 5px 0 3px; font-size: 19px; }
 .sip-detail-head p, .sip-detail-subhead p { margin: 0; color: var(--text-faint); font-size: 10px; }
@@ -555,8 +555,7 @@ button {
   .sip-chart-grid { grid-template-columns: minmax(0, 1fr); }
   .sip-chart-wide { grid-column: auto; }
   .sip-chart { height: 230px; }
-  .sip-detail-backdrop { align-items: flex-start; padding: 8px; }
-  .sip-detail-modal { max-height: calc(100vh - 16px); padding: 15px 12px; }
+  .sip-detail-modal { width: calc(100vw - 28px); max-height: 82vh; padding: 15px 12px; }
   .sip-detail-stats { gap: 6px; }
   .sip-detail-stats article { padding: 9px 7px; }
   .sip-detail-stats strong { font-size: 12px; }

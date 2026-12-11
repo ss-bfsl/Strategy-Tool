@@ -1,4 +1,4 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
 import { X } from 'lucide-react';
 import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 
@@ -33,7 +33,24 @@ function adjacentMonth(monthKey, offset) {
 
 export default function SipMetricDetail({ metric, onClose }) {
   const [range, setRange] = useState('12');
+  const [position, setPosition] = useState({ top: metric.anchor.bottom + 12, left: metric.anchor.left });
+  const modalRef = useRef(null);
   const { label, unit, history } = metric;
+
+  useLayoutEffect(() => {
+    const rect = modalRef.current?.getBoundingClientRect();
+    if (!rect) return;
+    const margin = 14;
+    const left = Math.max(margin, Math.min(metric.anchor.left, window.innerWidth - rect.width - margin));
+    const below = metric.anchor.bottom + 10;
+    const above = metric.anchor.top - rect.height - 10;
+    const top = below + rect.height <= window.innerHeight - margin
+      ? below
+      : above >= margin
+        ? above
+        : Math.max(margin, Math.min(metric.anchor.top, window.innerHeight - rect.height - margin));
+    setPosition({ top, left });
+  }, [metric.anchor]);
 
   useEffect(() => {
     const closeOnEscape = (event) => event.key === 'Escape' && onClose();
@@ -83,7 +100,7 @@ export default function SipMetricDetail({ metric, onClose }) {
       : 'Fiscal-year closing value · latest reported month';
 
   return <div className="sip-detail-backdrop" onMouseDown={(event) => event.target === event.currentTarget && onClose()}>
-    <section className="panel sip-detail-modal" role="dialog" aria-modal="true" aria-labelledby="sip-detail-title">
+    <section ref={modalRef} className="panel sip-detail-modal" style={{ top: position.top, left: position.left }} role="dialog" aria-modal="true" aria-labelledby="sip-detail-title">
       <header className="sip-detail-head"><div><div className="eyebrow">MONTHLY HISTORY &amp; ANALYTICS</div><h2 id="sip-detail-title">{label}</h2><p>Latest reported: {latest?.label ?? 'No reported data'} · {unit}</p></div>
         <button type="button" className="btn sip-detail-close" onClick={onClose} aria-label="Close metric details"><X size={16} /></button>
       </header>
