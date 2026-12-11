@@ -487,6 +487,35 @@ button {
 .sip-stat span { color: var(--text-faint); font-size: 10px; }
 .sip-stat strong { overflow-wrap: anywhere; color: var(--text); font: 500 16px var(--font-mono); font-variant-numeric: tabular-nums; }
 .sip-stat small { color: var(--text-faint); font-size: 9px; }
+.sip-stat-button { width: 100%; min-width: 0; color: inherit; text-align: left; font: inherit; cursor: pointer; transition: transform .16s ease, border-color .16s ease, box-shadow .16s ease; }
+.sip-stat-button:hover { transform: translateY(-2px); border-color: var(--amber-dim); box-shadow: 0 8px 20px #05070c30; }
+.sip-stat-button > i { justify-self: end; color: var(--amber); font-size: 9px; font-style: normal; opacity: .82; }
+.sip-detail-backdrop { position: fixed; inset: 0; z-index: 80; display: flex; align-items: center; justify-content: center; overflow: auto; padding: 20px; background: #04060ab8; }
+.sip-detail-modal { width: min(980px, 100%); max-height: calc(100vh - 40px); overflow: auto; padding: 22px; background: var(--panel-raised); box-shadow: 0 24px 80px #0008; }
+.sip-detail-head { display: flex; align-items: flex-start; justify-content: space-between; gap: 16px; padding-bottom: 13px; border-bottom: 1px solid var(--steel-soft); }
+.sip-detail-head h2 { margin: 5px 0 3px; font-size: 19px; }
+.sip-detail-head p, .sip-detail-subhead p { margin: 0; color: var(--text-faint); font-size: 10px; }
+.sip-detail-close { padding: 6px; }
+.sip-detail-stats { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 9px; margin: 14px 0 20px; }
+.sip-detail-stats article { display: grid; gap: 6px; padding: 12px; border: 1px solid var(--steel-soft); border-radius: 4px; background: var(--panel); }
+.sip-detail-stats span, .sip-detail-stats small { color: var(--text-faint); font-size: 9px; }
+.sip-detail-stats strong { color: var(--text); font: 500 15px var(--font-mono); }
+.sip-detail-section { margin: 19px 0 22px; }
+.sip-detail-subhead { display: flex; align-items: flex-end; justify-content: space-between; gap: 12px; margin-bottom: 9px; }
+.sip-detail-subhead h3 { margin: 0 0 3px; font-size: 13px; font-weight: 600; }
+.sip-detail-range { display: flex; gap: 4px; }
+.sip-detail-range button { padding: 6px 10px; color: var(--text-dim); border: 1px solid var(--steel-soft); border-radius: 3px; background: var(--panel); font-size: 10px; }
+.sip-detail-range button.active { color: #1a1305; border-color: var(--amber); background: var(--amber); }
+.sip-detail-chart { height: 245px; }
+.sip-detail-table-wrap { max-height: 280px; overflow: auto; border: 1px solid var(--steel-soft); border-radius: 3px; }
+.sip-monthly-detail-wrap { max-height: 340px; }
+.sip-detail-table { width: 100%; border-collapse: collapse; font-size: 10px; }
+.sip-detail-table th, .sip-detail-table td { padding: 8px 10px; border-bottom: 1px solid var(--steel-soft); text-align: right; white-space: nowrap; }
+.sip-detail-table thead th { position: sticky; top: 0; z-index: 2; color: var(--text-dim); background: #121927; font-size: 9px; }
+.sip-detail-table thead th:first-child, .sip-detail-table tbody th { text-align: left; }
+.sip-detail-table tbody th { color: var(--text-dim); font-weight: 500; }
+.sip-detail-table tbody td { font-family: var(--font-mono); font-variant-numeric: tabular-nums; }
+.sip-detail-table tbody tr:last-child th, .sip-detail-table tbody tr:last-child td { border-bottom: 0; }
 .sip-chart-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; margin-bottom: 24px; }
 .sip-chart-panel { min-width: 0; padding: 15px; }
 .sip-chart-wide { grid-column: 1 / -1; }
@@ -526,6 +555,12 @@ button {
   .sip-chart-grid { grid-template-columns: minmax(0, 1fr); }
   .sip-chart-wide { grid-column: auto; }
   .sip-chart { height: 230px; }
+  .sip-detail-backdrop { align-items: flex-start; padding: 8px; }
+  .sip-detail-modal { max-height: calc(100vh - 16px); padding: 15px 12px; }
+  .sip-detail-stats { gap: 6px; }
+  .sip-detail-stats article { padding: 9px 7px; }
+  .sip-detail-stats strong { font-size: 12px; }
+  .sip-detail-chart { height: 220px; }
   .sip-section-head { align-items: flex-start; }
   .sip-section-head select { max-width: 55%; }
   .sip-table-tools { flex-wrap: wrap; justify-content: flex-end; }

@@ -4,6 +4,7 @@ import {
   Tooltip, XAxis, YAxis,
 } from 'recharts';
 import mfData from '../data/mfInsightsData.json';
+import SipMetricDetail from '../components/SipMetricDetail';
 
 const GROUPS = [
   { key: 'categoryFlows', label: 'Equity fund category flows' },
@@ -76,6 +77,7 @@ function FiscalYearFilter({ value, fiscalYears, onChange, label }) {
 export default function SipMfTracker() {
   const [period, setPeriod] = useState('24');
   const [flowGroup, setFlowGroup] = useState('categoryFlows');
+  const [selectedMetric, setSelectedMetric] = useState(null);
   const [categoryFY, setCategoryFY] = useState(currentFiscalYear);
   const [industryFY, setIndustryFY] = useState(currentFiscalYear);
   const overall = useMemo(() => [...(mfData.overall?.monthly ?? [])].sort((a, b) => a.month.localeCompare(b.month)), []);
@@ -132,7 +134,8 @@ export default function SipMfTracker() {
           : change == null || !Number.isFinite(change)
             ? 'Latest reported value'
             : `${change >= 0 ? '+' : ''}${change.toFixed(1)}% vs prior reported month`;
-        return <article key={key} className="panel sip-stat"><span>{label}</span><strong>{display(value, unit)}</strong><small>{note}</small></article>;
+        const metricHistory = allRows.filter((row) => row[key] != null).map((row) => ({ month: row.month, label: row.label, value: Number(row[key]) }));
+        return <button type="button" key={key} className="panel sip-stat sip-stat-button" onClick={() => setSelectedMetric({ key, label, unit, history: metricHistory })} aria-label={`Open monthly and fiscal-year history for ${label}`}><span>{label}</span><strong>{display(value, unit)}</strong><small>{note}</small><i>View history ↗</i></button>;
       })}
     </section>
 
@@ -158,5 +161,6 @@ export default function SipMfTracker() {
       <div className="panel sip-data-panel"><DataTable rows={industryRows} fields={headlineFields} emptyText="No monthly data available for this fiscal year." /></div>
     </section>
     <footer className="sip-footer">Data refreshes automatically during scheduled site deployments. Values are shown in the published units.</footer>
+    {selectedMetric && <SipMetricDetail metric={selectedMetric} onClose={() => setSelectedMetric(null)} />}
   </div>;
 }
