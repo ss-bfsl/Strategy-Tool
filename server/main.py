@@ -6,7 +6,9 @@ import hashlib
 import html
 import re
 import urllib.parse
-from datetime import datetime, timezone
+import urllib.request
+from datetime import datetime, timedelta, timezone
+from html.parser import HTMLParser
 import yaml
 import feedparser
 from dotenv import load_dotenv
@@ -253,6 +255,88 @@ def google_news_url(query):
     return f"https://news.google.com/rss/search?q={q}&hl=en-IN&gl=IN&ceid=IN:en"
 
 
+class FyersWhatsNewParser(HTMLParser):
+    """Extract article cards rendered on FYERS' public What's New page."""
+
+    def __init__(self):
+        super().__init__()
+        self.articles = []
+        self.current = None
+        self.in_title = False
+        self.summary_depth = 0
+
+    def handle_starttag(self, tag, attrs):
+        attrs = dict(attrs)
+        if tag == "article" and attrs.get("id"):
+            self.current = {"id": attrs["id"], "title_parts": [], "summary_parts": [], "text_parts": []}
+            self.in_title = False
+            self.summary_depth = 0
+            return
+        if not self.current:
+            return
+        if tag == "h2":
+            self.in_title = True
+        elif tag == "div":
+            classes = attrs.get("class", "").split()
+            if "whats-new-richtext" in classes:
+                self.summary_depth = 1
+            elif self.summary_depth:
+                self.summary_depth += 1
+
+    def handle_endtag(self, tag):
+        if not self.current:
+            return
+        if tag == "h2":
+            self.in_title = False
+        elif tag == "div" and self.summary_depth:
+            self.summary_depth -= 1
+        elif tag == "article":
+            self.articles.append(self.current)
+            self.current = None
+            self.in_title = False
+            self.summary_depth = 0
+
+    def handle_data(self, data):
+        if not self.current:
+            return
+        self.current["text_parts"].append(data)
+        if self.in_title:
+            self.current["title_parts"].append(data)
+        if self.summary_depth:
+            self.current["summary_parts"].append(data)
+
+
+def fetch_fyers_whats_new(url):
+    request = urllib.request.Request(url, headers={"User-Agent": "Mozilla/5.0 Strategy-Tool-News/1.0"})
+    with urllib.request.urlopen(request, timeout=30) as response:
+        page = response.read().decode("utf-8", errors="replace")
+
+    parser = FyersWhatsNewParser()
+    parser.feed(page)
+    articles = []
+    for raw in parser.articles:
+        title = " ".join("".join(raw["title_parts"]).split())
+        body = " ".join("".join(raw["text_parts"]).split())
+        summary = " ".join("".join(raw["summary_parts"]).split())
+        match = re.search(r"\b(\d{1,2})(?:st|nd|rd|th)?\s+([A-Za-z]+),?\s+(\d{4})\b", body, re.I)
+        if not title or not match:
+            continue
+        try:
+            local_date = datetime.strptime(
+                f"{match.group(1)} {match.group(2)} {match.group(3)}", "%d %B %Y"
+            ).replace(tzinfo=timezone(timedelta(hours=5, minutes=30)))
+        except ValueError:
+            continue
+        articles.append({
+            "id": raw["id"],
+            "title": title,
+            "summary": summary,
+            "link": f"{url.rstrip('/')}#{raw['id']}",
+            "published_at": local_date.astimezone(timezone.utc).isoformat(),
+        })
+    return articles
+
+
 def unique_keywords(*groups):
     keywords = []
     seen = set()
@@ -385,6 +469,19 @@ def build_source_list(config):
             "company": None,
         })
 
+    for page_source in config.get("page_sources", []):
+        sources.append({
+            "name": page_source.get("name", "Product updates"),
+            "url": page_source["url"],
+            "parser": page_source.get("parser"),
+            "keywords": page_source.get("keywords", []),
+            "business_keywords": page_source.get("business_keywords", []),
+            "price_chatter_keywords": page_source.get("price_chatter_keywords", []),
+            "excluded_keywords": page_source.get("excluded_keywords", []),
+            "category": page_source.get("category", "competition"),
+            "company": page_source.get("company"),
+        })
+
     return sources
 
 
@@ -459,29 +556,37 @@ def fetch_new_items(seen_posts, sources, recent_days=1):
         price_chatter_keywords = source.get("price_chatter_keywords", [])
         business_keywords = source.get("business_keywords", [])
         try:
-            feed = feedparser.parse(url)
-            if feed.bozo and not feed.entries:
-                print(f"[WARN] Could not parse feed for '{name}': {feed.bozo_exception}")
-                continue
+            if source.get("parser") == "fyers_whats_new":
+                entries = fetch_fyers_whats_new(url)
+            else:
+                feed = feedparser.parse(url)
+                if feed.bozo and not feed.entries:
+                    print(f"[WARN] Could not parse feed for '{name}': {feed.bozo_exception}")
+                    continue
+                entries = feed.entries
         except Exception as e:
             print(f"[WARN] Failed to fetch '{name}': {e}")
             continue
 
-        for entry in feed.entries:
-            if not is_recent(entry, recent_days):
-                continue
-
+        for entry in entries:
             title = entry.get("title", "(no title)")
             link = entry.get("link", "")
+            if source.get("parser") == "fyers_whats_new":
+                published_at = entry.get("published_at")
+                if not is_recent_timestamp(published_at, recent_days):
+                    continue
+            else:
+                if not is_recent(entry, recent_days):
+                    continue
+                published = entry.get("published_parsed") or entry.get("updated_parsed")
+                published_at = datetime.fromtimestamp(
+                    calendar.timegm(published),
+                    tz=timezone.utc,
+                ).isoformat()
             if source.get("require_headline_match") and not headline_matches_terms(
                 title, source.get("headline_terms", [])
             ):
                 continue
-            published = entry.get("published_parsed") or entry.get("updated_parsed")
-            published_at = datetime.fromtimestamp(
-                calendar.timegm(published),
-                tz=timezone.utc,
-            ).isoformat()
             post_id = make_id(name, entry)
             if is_duplicate(seen_posts, post_id, title, link, published_at):
                 continue

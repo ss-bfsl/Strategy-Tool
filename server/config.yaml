@@ -555,6 +555,13 @@ industry_topics:
       - ["AMFI"]
       - ["November", "October", "monthly", "mutual fund", "SIP", "inflow", "flow", "data"]
 
+page_sources:
+  - name: "FYERS What's New"
+    parser: "fyers_whats_new"
+    url: "https://fyers.in/whats-new"
+    category: "competition"
+    company: "FYERS"
+
 companies:
   - name: "Razorpay"
     news_category: "fintech"
