@@ -197,18 +197,30 @@ def remove_inactive_sources(seen_posts, sources):
 
 
 def remove_invalid_seen_posts(seen_posts, sources):
-    required_by_source = {
-        source["name"]: source.get("required_keywords", [])
-        for source in sources
-    }
+    source_by_name = {source["name"]: source for source in sources}
+
+    def still_relevant(item):
+        source = source_by_name.get(item.get("source"))
+        if not source:
+            return False
+        if source.get("require_headline_match") and not headline_matches_terms(
+            item.get("title", ""), source.get("headline_terms", [])
+        ):
+            return False
+        return matches_keywords(
+            item,
+            source.get("keywords", []),
+            source.get("required_keywords", []),
+            source.get("excluded_keywords", []),
+            source.get("required_keyword_groups", []),
+            source.get("price_chatter_keywords", []),
+            source.get("business_keywords", []),
+        )
+
     return {
         post_id: item
         for post_id, item in seen_posts.items()
-        if not required_by_source.get(item.get("source"))
-        or any(
-            keyword.lower() in normalize_title(f"{item.get('title', '')} {item.get('summary', '')}")
-            for keyword in required_by_source[item["source"]]
-        )
+        if still_relevant(item)
     }
 
 
@@ -251,6 +263,27 @@ def unique_keywords(*groups):
                 keywords.append(keyword.strip())
                 seen.add(normalized)
     return keywords
+
+
+def company_title_terms(name, extra_terms=None):
+    """Build headline-only identity terms for broker competition stories."""
+    terms = list(extra_terms or [])
+    terms.extend(re.findall(r"\(([^)]+)\)", name))
+    base = re.sub(r"\s*\([^)]*\)", "", name).strip()
+    base = re.sub(r"\b(?:private limited|limited|ltd\.?|pvt\.?|llp)\s*$", "", base, flags=re.I).strip()
+    if base:
+        terms.append(base)
+        words = base.split()
+        if len(words) > 2:
+            terms.append(" ".join(words[:2]))
+    return unique_keywords(terms)
+
+
+def headline_matches_terms(title, terms):
+    return any(
+        re.search(rf"(?<![\w]){re.escape(term)}(?![\w])", title or "", re.I)
+        for term in terms or []
+    )
 
 
 def build_source_list(config):
@@ -310,6 +343,8 @@ def build_source_list(config):
             "business_keywords": unique_keywords(news_keywords, search_keywords),
             "price_chatter_keywords": price_chatter_keywords,
             "required_keywords": unique_keywords([name], context_keywords),
+            "headline_terms": company_title_terms(name, company.get("news_title_keywords", [])),
+            "require_headline_match": True,
             "excluded_keywords": excluded_keywords,
             "category": company.get("news_category", "competition"),
             "company": name,
@@ -328,6 +363,8 @@ def build_source_list(config):
             "keywords": keywords,  # backup local filter, in case Google's
                                            # own query matching is loose
             "business_keywords": keywords,
+            "headline_terms": company_title_terms(name, [company] if company else []),
+            "require_headline_match": True,
             "price_chatter_keywords": price_chatter_keywords,
             "excluded_keywords": excluded_keywords,
             "category": "competition",
@@ -436,6 +473,10 @@ def fetch_new_items(seen_posts, sources, recent_days=1):
 
             title = entry.get("title", "(no title)")
             link = entry.get("link", "")
+            if source.get("require_headline_match") and not headline_matches_terms(
+                title, source.get("headline_terms", [])
+            ):
+                continue
             published = entry.get("published_parsed") or entry.get("updated_parsed")
             published_at = datetime.fromtimestamp(
                 calendar.timegm(published),

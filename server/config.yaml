@@ -383,6 +383,12 @@ excluded_keywords:
   - "resistance level"
   - "support level"
   - "candlestick pattern"
+  - "tradingview"
+  - "chart image by"
+  - "chart idea"
+  - "nse:nifty"
+  - "municipal sena"
+  - "bmc workers union"
 
   # --- Routine Filing & Corporate Meeting Noise ---
   - "rights issue"
@@ -981,6 +987,9 @@ companies:
 
   - name: "Bajaj Financial Securities Ltd."
     news_category: "bfsl"
+    news_title_keywords:
+      - "Bajaj Broking"
+      - "BFSL"
     news_context_keywords:
       - "broker"
       - "broking"
