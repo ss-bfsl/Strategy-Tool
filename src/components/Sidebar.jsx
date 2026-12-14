@@ -1,5 +1,5 @@
 import { NavLink } from 'react-router-dom';
-import { LayoutDashboard, BarChart3, Users, Newspaper, PiggyBank, GitCompareArrows, TrendingUp } from 'lucide-react';
+import { LayoutDashboard, BarChart3, Users, Newspaper, GitCompareArrows, TrendingUp } from 'lucide-react';
 
 const LINKS = [
   { to: '/', label: 'Dashboard', icon: LayoutDashboard, end: true },
@@ -7,7 +7,6 @@ const LINKS = [
   { to: '/broking-industry', label: 'Broking Industry Data', icon: BarChart3 },
   { to: '/competition', label: 'Competition', icon: GitCompareArrows },
   { to: '/news', label: 'Competitor News', icon: Newspaper },
-  { to: '/mutual-funds', label: 'MF & SIF Data', icon: PiggyBank },
   { to: '/sip-mf-tracker', label: 'SIP and MF tracker', icon: TrendingUp },
 ];
 

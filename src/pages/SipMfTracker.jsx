@@ -5,6 +5,7 @@ import {
 } from 'recharts';
 import mfData from '../data/mfInsightsData.json';
 import SipMetricDetail from '../components/SipMetricDetail';
+import { useDataset } from '../lib/useDataset';
 
 const GROUPS = [
   { key: 'categoryFlows', label: 'Equity fund category flows' },
@@ -30,9 +31,25 @@ const CORE = [
   ['otherAUM', 'Other AUM', '₹ crore'],
   ['avgSipTicket', 'Average SIP ticket size', '₹'],
 ];
+const WORKBOOK_METRICS = {
+  'MF Schemes': { label: 'MF schemes', unit: 'schemes' },
+  'MF Folios': { label: 'MF folios', unit: 'Cr folios' },
+  'SIF AUM': { label: 'SIF AUM', unit: '₹ crore' },
+  'SIF Folios': { label: 'SIF folios', unit: 'folios' },
+  'SIF Schemes': { label: 'SIF schemes', unit: 'schemes' },
+  'B30 Contribution': { label: 'B30 contribution', unit: '₹ lakh crore' },
+  'T30 Contribution': { label: 'T30 contribution', unit: '₹ lakh crore' },
+};
 const COLORS = ['#e0a94e', '#4fb0a5', '#a999ff', '#8bd7b5', '#d47b8b', '#71a8db', '#e29555', '#c8a7e8', '#a9c77c', '#df8a62', '#83c4cf'];
 const chartStyle = { background: '#171f31', border: '1px solid #29334a', borderRadius: 6, color: '#e6e9f0' };
 const compact = new Intl.NumberFormat('en-IN', { maximumFractionDigits: 2 });
+const MONTH_NUMBER = { Jan: 1, Feb: 2, Mar: 3, Apr: 4, May: 5, Jun: 6, Jul: 7, Aug: 8, Sep: 9, Oct: 10, Nov: 11, Dec: 12 };
+
+function monthKeyFromLabel(label) {
+  const match = /^([A-Za-z]{3})\s+(\d{4})$/.exec(String(label ?? '').trim());
+  const month = match && MONTH_NUMBER[match[1]];
+  return match && month ? `${match[2]}-${String(month).padStart(2, '0')}` : null;
+}
 
 function fiscalYearFor(monthKey) {
   const [year, month] = monthKey.split('-').map(Number);
@@ -48,7 +65,10 @@ function display(value, unit) {
   if (value == null || !Number.isFinite(Number(value))) return '—';
   const amount = Number(value);
   if (unit === 'accounts') return compact.format(amount);
+  if (unit === 'schemes' || unit === 'folios') return compact.format(amount);
+  if (unit === 'Cr folios') return `${compact.format(amount)} Cr`;
   if (unit === '₹') return `₹ ${compact.format(amount)}`;
+  if (unit === '₹ lakh crore') return `₹ ${compact.format(amount)} Lakh Cr`;
   return `${amount < 0 ? '−' : ''}₹ ${compact.format(Math.abs(amount))}`;
 }
 
@@ -75,6 +95,7 @@ function FiscalYearFilter({ value, fiscalYears, onChange, label }) {
 }
 
 export default function SipMfTracker() {
+  const { data: workbookData } = useDataset('mfSif', 'monthly');
   const [period, setPeriod] = useState('24');
   const [flowGroup, setFlowGroup] = useState('categoryFlows');
   const [selectedMetric, setSelectedMetric] = useState(null);
@@ -106,6 +127,16 @@ export default function SipMfTracker() {
   const groupKeys = [...new Set(allRows.flatMap((row) => Object.keys(row[group.key] ?? {})))];
   const groupFields = groupKeys.map((key) => [key, key.replace(/([A-Z])/g, ' $1').replace(/^./, (letter) => letter.toUpperCase()), '₹ crore']);
   const headlineFields = CORE.filter(([key]) => allRows.some((row) => row[key] != null));
+  const workbookMetrics = useMemo(() => (workbookData?.headline ?? []).flatMap((item) => {
+    const descriptor = WORKBOOK_METRICS[item.label];
+    if (!descriptor) return [];
+    const history = (item.history ?? []).flatMap((point) => {
+      const month = monthKeyFromLabel(point.month);
+      if (!month || !Number.isFinite(Number(point.value))) return [];
+      return [{ month, label: point.month, value: Number(point.value) }];
+    });
+    return history.length ? [{ key: `workbook-${item.label}`, ...descriptor, history }] : [];
+  }), [workbookData]);
   const chartData = rows.map((row) => ({ month: row.label, sipInflows: row.sipInflows, equityNetFlows: row.equityNetFlows, debtNetFlows: row.debtNetFlows, totalAUM: row.totalAUM }));
   const latestFiscalRow = categoryRows.at(-1) ?? {};
   const latestFlow = latestFiscalRow[group.key] ?? {};
@@ -139,6 +170,19 @@ export default function SipMfTracker() {
           const rect = event.currentTarget.getBoundingClientRect();
           setSelectedMetric({ key, label, unit, history: metricHistory, anchor: { top: rect.top, left: rect.left, bottom: rect.bottom } });
         }} aria-label={`Open monthly and fiscal-year history for ${label}`}><span>{label}</span><strong>{display(value, unit)}</strong><small>{note}</small><i>View history ↗</i></button>;
+      })}
+      {workbookMetrics.length > 0 && <div className="sip-extra-metrics-heading"><span className="eyebrow">MF &amp; SIF DETAIL</span><span>Monthly workbook metrics</span></div>}
+      {workbookMetrics.map((metric) => {
+        const latest = metric.history.at(-1);
+        const previous = metric.history.at(-2);
+        const change = latest && previous && previous.value !== 0 ? ((latest.value - previous.value) / Math.abs(previous.value)) * 100 : null;
+        const note = latest?.month !== allRows.at(-1)?.month
+          ? `Latest reported · ${latest?.label ?? '—'}`
+          : change == null ? 'Latest reported value' : `${change >= 0 ? '+' : ''}${change.toFixed(1)}% vs prior month`;
+        return <button type="button" key={metric.key} className="panel sip-stat sip-stat-button" onClick={(event) => {
+          const rect = event.currentTarget.getBoundingClientRect();
+          setSelectedMetric({ ...metric, anchor: { top: rect.top, left: rect.left, bottom: rect.bottom } });
+        }} aria-label={`Open monthly and fiscal-year history for ${metric.label}`}><span>{metric.label}</span><strong>{display(latest?.value, metric.unit)}</strong><small>{note}</small><i>View history ↗</i></button>;
       })}
     </section>
 

@@ -11201,6 +11201,243 @@ export const MF_SIF_DATA = {
       ]
     },
     {
+      "label": "SIP Monthly Inflow",
+      "value": "₹32,162 Cr",
+      "change": -1.0,
+      "history": [
+        {
+          "month": "Mar 2024",
+          "value": 19271.0
+        },
+        {
+          "month": "Apr 2024",
+          "value": 20371.0
+        },
+        {
+          "month": "May 2024",
+          "value": 20904.0
+        },
+        {
+          "month": "Jun 2024",
+          "value": 21262.0
+        },
+        {
+          "month": "Jul 2024",
+          "value": 23332.0
+        },
+        {
+          "month": "Aug 2024",
+          "value": 23547.0
+        },
+        {
+          "month": "Sep 2024",
+          "value": 24509.0
+        },
+        {
+          "month": "Oct 2024",
+          "value": 25323.0
+        },
+        {
+          "month": "Nov 2024",
+          "value": 25320.0
+        },
+        {
+          "month": "Dec 2024",
+          "value": 26459.0
+        },
+        {
+          "month": "Jan 2025",
+          "value": 26400.0
+        },
+        {
+          "month": "Feb 2025",
+          "value": 25999.0
+        },
+        {
+          "month": "Mar 2025",
+          "value": 25926.0
+        },
+        {
+          "month": "Apr 2025",
+          "value": 26632.0
+        },
+        {
+          "month": "May 2025",
+          "value": 26688.0
+        },
+        {
+          "month": "Jun 2025",
+          "value": 27269.0
+        },
+        {
+          "month": "Jul 2025",
+          "value": 28464.0
+        },
+        {
+          "month": "Aug 2025",
+          "value": 28265.0
+        },
+        {
+          "month": "Sep 2025",
+          "value": 29361.0
+        },
+        {
+          "month": "Oct 2025",
+          "value": 29529.0
+        },
+        {
+          "month": "Nov 2025",
+          "value": 29445.0
+        },
+        {
+          "month": "Dec 2025",
+          "value": 31002.0
+        },
+        {
+          "month": "Jan 2026",
+          "value": 31002.0
+        },
+        {
+          "month": "Feb 2026",
+          "value": 29845.0
+        },
+        {
+          "month": "Mar 2026",
+          "value": 32087.0
+        },
+        {
+          "month": "Apr 2026",
+          "value": 31115.0
+        },
+        {
+          "month": "May 2026",
+          "value": 30954.0
+        },
+        {
+          "month": "Jun 2026",
+          "value": 31781.0
+        },
+        {
+          "month": "Jul 2026",
+          "value": 31961.0
+        },
+        {
+          "month": "Aug 2026",
+          "value": 32297.0
+        },
+        {
+          "month": "Sep 2026",
+          "value": 32490.0
+        },
+        {
+          "month": "Oct 2026",
+          "value": 32162.0
+        }
+      ]
+    },
+    {
+      "label": "SIP AUM",
+      "value": "₹17.86 Lakh Cr",
+      "change": 0.0,
+      "history": [
+        {
+          "month": "Apr 2024",
+          "value": 13.35188
+        },
+        {
+          "month": "Apr 2025",
+          "value": 15.10943
+        },
+        {
+          "month": "Apr 2026",
+          "value": 16.85
+        },
+        {
+          "month": "May 2026",
+          "value": 17.12
+        },
+        {
+          "month": "Jun 2026",
+          "value": 17.7
+        },
+        {
+          "month": "Jul 2026",
+          "value": 18.19
+        },
+        {
+          "month": "Aug 2026",
+          "value": 18.61
+        },
+        {
+          "month": "Sep 2026",
+          "value": 17.86
+        },
+        {
+          "month": "Oct 2026",
+          "value": 17.86
+        }
+      ]
+    },
+    {
+      "label": "SIF AUM",
+      "value": "₹42,669 Cr",
+      "change": 11.4,
+      "history": [
+        {
+          "month": "Oct 2025",
+          "value": 2010.4352133
+        },
+        {
+          "month": "Nov 2025",
+          "value": 2931.71
+        },
+        {
+          "month": "Dec 2025",
+          "value": 4892.32
+        },
+        {
+          "month": "Jan 2026",
+          "value": 6564.24
+        },
+        {
+          "month": "Feb 2026",
+          "value": 9710.87
+        },
+        {
+          "month": "Mar 2026",
+          "value": 10620.45
+        },
+        {
+          "month": "Apr 2026",
+          "value": 12329.05
+        },
+        {
+          "month": "May 2026",
+          "value": 13813.72
+        },
+        {
+          "month": "Jun 2026",
+          "value": 17857.77
+        },
+        {
+          "month": "Jul 2026",
+          "value": 23177.31
+        },
+        {
+          "month": "Aug 2026",
+          "value": 31175.43
+        },
+        {
+          "month": "Sep 2026",
+          "value": 38286.0
+        },
+        {
+          "month": "Oct 2026",
+          "value": 42669.0
+        }
+      ]
+    },
+    {
       "label": "SIF Folios",
       "value": "176,542",
       "change": 12.8,

@@ -17,6 +17,9 @@ function fiscalYear(monthKey) {
 function formatValue(value, unit) {
   if (!Number.isFinite(value)) return '—';
   if (unit === 'accounts') return FORMAT.format(value);
+  if (unit === 'schemes' || unit === 'folios') return FORMAT.format(value);
+  if (unit === 'Cr folios') return `${FORMAT.format(value)} Cr`;
+  if (unit === '₹ lakh crore') return `₹ ${FORMAT.format(value)} Lakh Cr`;
   return `₹ ${FORMAT.format(value)}`;
 }
 

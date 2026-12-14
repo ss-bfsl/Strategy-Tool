@@ -249,18 +249,18 @@ def build_industry_params(xl):
 # ────────────────────────── MF & SIF data ──────────────────────────
 
 MF_FIELDS = [
-    ("Total AUM", "Total AUM (Lk Cr)", lambda v: f"₹{v:,.2f} Lakh Cr"),
-    ("Equity AUM", "Equity AUM (Lk Cr)", lambda v: f"₹{v:,.2f} Lakh Cr"),
-    ("MF Schemes", "MF Schemes", lambda v: f"{int(v):,}"),
-    ("MF Folios", "MF Folios (Lk Cr)", lambda v: f"{v:,.2f} Cr"),
-    ("SIP Accounts", "SIP Accounts", lambda v: f"{v/100:,.2f} Cr"),
-    ("SIP Monthly Inflow", "SIP Flows", lambda v: f"₹{v:,.0f} Cr"),
-    ("SIP AUM", "SIP AUM", lambda v: f"₹{v/100000:,.2f} Lakh Cr"),
-    ("SIF AUM", "SIF AUM", lambda v: f"₹{v:,.0f} Cr"),
-    ("SIF Folios", "SIF Folios", lambda v: f"{int(v):,}"),
-    ("SIF Schemes", "SIF Schemes", lambda v: f"{int(v):,}"),
-    ("B30 Contribution", "B30 contribution (Lk Cr)", lambda v: f"₹{v:,.2f} Lakh Cr"),
-    ("T30 Contribution", "T30 contribution  (Lk Cr)", lambda v: f"₹{v:,.2f} Lakh Cr"),
+    ("Total AUM", ("Total AUM", "Total AUM (Lk Cr)"), lambda v: f"₹{v:,.2f} Lakh Cr"),
+    ("Equity AUM", ("Equity AUM", "Equity AUM (Lk Cr)"), lambda v: f"₹{v:,.2f} Lakh Cr"),
+    ("MF Schemes", ("MF Schemes",), lambda v: f"{int(v):,}"),
+    ("MF Folios", ("MF Folios", "MF Folios (Lk Cr)"), lambda v: f"{v:,.2f} Cr"),
+    ("SIP Accounts", ("SIP Accounts",), lambda v: f"{v/100:,.2f} Cr"),
+    ("SIP Monthly Inflow", ("SIP Flows", "SIP Contribution (In Cr)"), lambda v: f"₹{v:,.0f} Cr"),
+    ("SIP AUM", ("SIP AUM", "SIP AUM (Lk Cr)"), lambda v: f"₹{v:,.2f} Lakh Cr"),
+    ("SIF AUM", ("SIF AUM", "SIF AUM (In Cr)"), lambda v: f"₹{v:,.0f} Cr"),
+    ("SIF Folios", ("SIF Folios",), lambda v: f"{int(v):,}"),
+    ("SIF Schemes", ("SIF Schemes",), lambda v: f"{int(v):,}"),
+    ("B30 Contribution", ("B30 Contribution", "B30 contribution (Lk Cr)"), lambda v: f"₹{v:,.2f} Lakh Cr"),
+    ("T30 Contribution", ("T30 Contribution", "T30 contribution (Lk Cr)"), lambda v: f"₹{v:,.2f} Lakh Cr"),
 ]
 
 
@@ -269,8 +269,9 @@ def build_mf_sif(xl):
     dates = df.iloc[0, 2:].tolist()
     month_labels = [d.strftime("%b %Y") if hasattr(d, "strftime") else str(d) for d in dates]
 
-    def get_series(param):
-        row = df[df[0] == param]
+    def get_series(params):
+        aliases = {" ".join(str(param).strip().casefold().split()) for param in params}
+        row = df[df[0].apply(lambda value: " ".join(str(value).strip().casefold().split()) in aliases)]
         if row.empty:
             return []
         vals = row.iloc[0, 2:].tolist()
@@ -282,10 +283,14 @@ def build_mf_sif(xl):
         return round((last - prev) / abs(prev) * 100, 1)
 
     headline = []
-    for label, param, fmt in MF_FIELDS:
-        series = get_series(param)
+    for label, params, fmt in MF_FIELDS:
+        series = get_series(params)
         if not series:
             continue
+        if label == "SIP AUM":
+            # Historical columns were captured in ₹ crore, while the latest
+            # workbook columns are already expressed in ₹ lakh crore.
+            series = [(index, value / 100000 if value >= 100000 else value) for index, value in series]
         last_idx, last_val = series[-1]
         prev_val = series[-2][1] if len(series) >= 2 else None
         history = [{"month": month_labels[j], "value": v} for j, v in series]

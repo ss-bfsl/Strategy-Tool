@@ -483,6 +483,7 @@ button {
 .sip-fy-filter { display: flex; align-items: center; gap: 8px; color: var(--text-faint); font-size: 10px; white-space: nowrap; }
 .sip-fy-filter select { padding: 7px 9px; color: var(--text); border: 1px solid var(--steel-soft); border-radius: 4px; background: var(--panel); font: inherit; font-size: 11px; }
 .sip-card-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 10px; margin-bottom: 14px; }
+.sip-extra-metrics-heading { grid-column: 1 / -1; display: flex; align-items: center; justify-content: space-between; padding: 6px 3px 0; color: var(--text-faint); font-size: 9px; }
 .sip-stat { min-width: 0; display: grid; gap: 7px; padding: 13px 14px; }
 .sip-stat span { color: var(--text-faint); font-size: 10px; }
 .sip-stat strong { overflow-wrap: anywhere; color: var(--text); font: 500 16px var(--font-mono); font-variant-numeric: tabular-nums; }

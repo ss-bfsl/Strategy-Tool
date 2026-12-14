@@ -162,7 +162,7 @@ export default function Dashboard() {
         <SectionPreviewCard title="Competitor news" to="/news" footnote="Latest relevant coverage">
           {news.loading ? <div className="skeleton-lines" /> : <div className="preview-news">{news.data?.slice(0, 3).map((n) => <div key={n.id}><span className="tag">{n.tag}</span>{n.title}</div>)}</div>}
         </SectionPreviewCard>
-        <SectionPreviewCard title="MF & SIF data" to="/mutual-funds" footnote="Industry AUM & category flows">
+        <SectionPreviewCard title="SIP and MF tracker" to="/sip-mf-tracker" footnote="Industry AUM, SIP & SIF metrics">
           {mf.loading ? <div className="skeleton-lines" /> : <div className="preview-list">{(Array.isArray(mf.data?.headline) ? mf.data.headline : []).slice(0, 4).map((h) => <div key={h.label}><span>{h.label}</span><b className="mono">{h.value}</b></div>)}</div>}
         </SectionPreviewCard>
       </div>
