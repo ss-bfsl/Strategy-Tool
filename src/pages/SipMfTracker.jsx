@@ -166,8 +166,9 @@ export default function SipMfTracker() {
             ? 'Latest reported value'
             : `${change >= 0 ? '+' : ''}${change.toFixed(1)}% vs prior reported month`;
         const metricHistory = allRows.filter((row) => row[key] != null).map((row) => ({ month: row.month, label: row.label, value: Number(row[key]) }));
-        return <button type="button" key={key} className="panel sip-stat sip-stat-button" onClick={() => {
-          setSelectedMetric({ key, label, unit, history: metricHistory });
+        return <button type="button" key={key} className="panel sip-stat sip-stat-button" onClick={(event) => {
+          const rect = event.currentTarget.getBoundingClientRect();
+          setSelectedMetric({ key, label, unit, history: metricHistory, anchorTop: rect.top });
         }} aria-label={`Open monthly and fiscal-year history for ${label}`}><span>{label}</span><strong>{display(value, unit)}</strong><small>{note}</small><i>View history ↗</i></button>;
       })}
       {workbookMetrics.length > 0 && <div className="sip-extra-metrics-heading"><span className="eyebrow">MF &amp; SIF DETAIL</span><span>Monthly workbook metrics</span></div>}
@@ -178,8 +179,9 @@ export default function SipMfTracker() {
         const note = latest?.month !== allRows.at(-1)?.month
           ? `Latest reported · ${latest?.label ?? '—'}`
           : change == null ? 'Latest reported value' : `${change >= 0 ? '+' : ''}${change.toFixed(1)}% vs prior month`;
-        return <button type="button" key={metric.key} className="panel sip-stat sip-stat-button" onClick={() => {
-          setSelectedMetric(metric);
+        return <button type="button" key={metric.key} className="panel sip-stat sip-stat-button" onClick={(event) => {
+          const rect = event.currentTarget.getBoundingClientRect();
+          setSelectedMetric({ ...metric, anchorTop: rect.top });
         }} aria-label={`Open monthly and fiscal-year history for ${metric.label}`}><span>{metric.label}</span><strong>{display(latest?.value, metric.unit)}</strong><small>{note}</small><i>View history ↗</i></button>;
       })}
     </section>

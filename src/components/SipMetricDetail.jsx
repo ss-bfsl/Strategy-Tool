@@ -1,4 +1,5 @@
-import { useEffect, useMemo, useState } from 'react';
+import { useEffect, useLayoutEffect, useMemo, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { X } from 'lucide-react';
 import { CartesianGrid, Line, LineChart, ResponsiveContainer, Tooltip, XAxis, YAxis } from 'recharts';
 
@@ -36,7 +37,17 @@ function adjacentMonth(monthKey, offset) {
 
 export default function SipMetricDetail({ metric, onClose }) {
   const [range, setRange] = useState('12');
+  const [top, setTop] = useState(metric.anchorTop);
+  const modalRef = useRef(null);
   const { label, unit, history } = metric;
+
+  useLayoutEffect(() => {
+    const rect = modalRef.current?.getBoundingClientRect();
+    if (!rect) return;
+    const margin = 20;
+    const maxTop = Math.max(margin, window.innerHeight - rect.height - margin);
+    setTop(Math.min(Math.max(metric.anchorTop, margin), maxTop));
+  }, [metric]);
 
   useEffect(() => {
     const closeOnEscape = (event) => event.key === 'Escape' && onClose();
@@ -85,8 +96,8 @@ export default function SipMetricDetail({ metric, onClose }) {
       ? 'Fiscal-year average · average of reported months'
       : 'Fiscal-year closing value · latest reported month';
 
-  return <div className="sip-detail-backdrop" onMouseDown={(event) => event.target === event.currentTarget && onClose()}>
-    <section className="panel sip-detail-modal" role="dialog" aria-modal="true" aria-labelledby="sip-detail-title">
+  return createPortal(<div className="sip-detail-backdrop" onMouseDown={(event) => event.target === event.currentTarget && onClose()}>
+    <section ref={modalRef} className="panel sip-detail-modal" style={{ top }} role="dialog" aria-modal="true" aria-labelledby="sip-detail-title">
       <header className="sip-detail-head"><div><div className="eyebrow">MONTHLY HISTORY &amp; ANALYTICS</div><h2 id="sip-detail-title">{label}</h2><p>Latest reported: {latest?.label ?? 'No reported data'} · {unit}</p></div>
         <button type="button" className="btn sip-detail-close" onClick={onClose} aria-label="Close metric details"><X size={16} /></button>
       </header>
@@ -109,5 +120,5 @@ export default function SipMetricDetail({ metric, onClose }) {
         <div className="sip-detail-table-wrap sip-monthly-detail-wrap"><table className="sip-detail-table"><thead><tr><th>Month</th><th>Value</th><th>MoM</th><th>YoY</th></tr></thead><tbody>{[...historyWithChanges].reverse().map((row) => <tr key={row.month}><th>{row.label}</th><td>{formatValue(row.value, unit)}</td><td className={row.mom != null && row.mom < 0 ? 'sip-negative' : ''}>{row.mom == null ? '—' : `${row.mom >= 0 ? '+' : ''}${row.mom.toFixed(1)}%`}</td><td className={row.yoy != null && row.yoy < 0 ? 'sip-negative' : ''}>{row.yoy == null ? '—' : `${row.yoy >= 0 ? '+' : ''}${row.yoy.toFixed(1)}%`}</td></tr>)}</tbody></table></div>
       </section>
     </section>
-  </div>;
+  </div>, document.body);
 }
