@@ -534,6 +534,45 @@ news_search_keywords:
   - "financial results"
   - "SEBI"
 
+monthly_update_competitors:
+  - "Zerodha"
+  - "Groww"
+  - "Angel One"
+  - "Dhan"
+  - "Sahi"
+  - "FYERS"
+  - "Nu Investors Technologies Private Limited (lemonn)"
+  - "Icici Securities Limited"
+  - "Hdfc Securities Ltd."
+  - "Motilal Oswal Financial Services Limited"
+  - "Kotak Securities Ltd."
+
+monthly_update_keywords:
+  - "business update"
+  - "monthly business update"
+  - "biz update"
+  - "monthly biz update"
+  - "monthly update"
+  - "investor update"
+  - "operational update"
+  - "monthly operational update"
+  - "operating performance"
+  - "operating metrics"
+  - "operational metrics"
+  - "business metrics"
+  - "key business parameters"
+  - "business parameters"
+  - "monthly orders"
+  - "daily orders"
+  - "average daily orders"
+  - "client additions"
+  - "active clients"
+  - "client base"
+  - "client growth"
+  - "average daily turnover"
+  - "ADTO"
+  - "turnover"
+
 industry_topics:
   - name: "Markets & regulation"
     category: "markets"
@@ -614,6 +653,11 @@ companies:
 
   - name: "Groww"
     # blog_rss: "https://groww.in/blog/feed"
+    news_search_aliases:
+      - "Billionbrains Garage Ventures"
+    news_title_keywords:
+      - "Billionbrains"
+      - "Billionbrains Garage Ventures"
     blog_keywords:
       - "Groww"
       - "Lalit Keshre"
@@ -674,6 +718,10 @@ companies:
       - "client growth"
 
   - name: "Dhan"
+    news_search_aliases:
+      - "Raise Financial Services"
+    news_title_keywords:
+      - "Raise Financial"
     news_context_keywords:
       - "broker"
       - "broking"
@@ -693,6 +741,10 @@ companies:
       - "user growth"
 
   - name: "Sahi"
+    news_search_aliases:
+      - "Aaritya Technologies"
+    news_title_keywords:
+      - "Aaritya Technologies"
     news_context_keywords:
       - "broker"
       - "broking"
@@ -784,6 +836,9 @@ companies:
       - "SEBI"
 
   - name: "Nu Investors Technologies Private Limited (lemonn)"
+    news_display_name: "Lemonn"
+    news_title_keywords:
+      - "Lemonn"
     news_context_keywords:
       - "broker"
       - "broking"
@@ -822,6 +877,12 @@ companies:
       - "SEBI"
 
   - name: "Icici Securities Limited"
+    news_display_name: "ICICI Securities"
+    news_search_aliases:
+      - "ICICI Direct"
+    news_title_keywords:
+      - "ICICI Securities"
+      - "ICICI Direct"
     news_context_keywords:
       - "broker"
       - "broking"
@@ -936,6 +997,9 @@ companies:
       - "SEBI"
 
   - name: "Kotak Securities Ltd."
+    news_display_name: "Kotak Securities"
+    news_title_keywords:
+      - "Kotak Securities"
     news_context_keywords:
       - "broker"
       - "broking"
@@ -3486,6 +3550,9 @@ companies:
       - "SEBI"
 
   - name: "Motilal Oswal Financial Services Limited"
+    news_display_name: "Motilal Oswal"
+    news_title_keywords:
+      - "Motilal Oswal"
     news_context_keywords:
       - "broker"
       - "broking"
@@ -3600,6 +3667,9 @@ companies:
       - "SEBI"
 
   - name: "Hdfc Securities Ltd."
+    news_display_name: "HDFC Securities"
+    news_title_keywords:
+      - "HDFC Securities"
     news_context_keywords:
       - "broker"
       - "broking"

@@ -379,6 +379,10 @@ def build_source_list(config):
     sources = []
     global_keywords = config.get("global_keywords", [])
     search_keywords = config.get("news_search_keywords", [])
+    monthly_update_competitors = {
+        name.casefold() for name in config.get("monthly_update_competitors", [])
+    }
+    monthly_update_keywords = config.get("monthly_update_keywords", [])
     price_chatter_keywords = config.get("price_chatter_keywords", [])
     excluded_keywords = config.get("excluded_keywords", [])
 
@@ -416,22 +420,25 @@ def build_source_list(config):
         # Keep broker coverage tied to company-specific signals. Broad global
         # terms such as "launches" and "announces" admit unrelated market
         # commentary that only mentions a broker in passing.
-        news_keywords = unique_keywords(company.get("news_keywords", []))
+        update_keywords = monthly_update_keywords if name.casefold() in monthly_update_competitors else []
+        news_keywords = unique_keywords(company.get("news_keywords", []), update_keywords)
+        company_query_terms = unique_keywords([name], company.get("news_search_aliases", []))
         query_keywords = unique_keywords(context_keywords, search_keywords)
         query_terms = " OR ".join(f'"{keyword}"' for keyword in query_keywords)
-        query = f'"{name}" ({query_terms})' if query_terms else f'"{name}"'
+        company_terms = " OR ".join(f'"{keyword}"' for keyword in company_query_terms)
+        query = f'({company_terms}) ({query_terms})' if query_terms else f'({company_terms})'
         sources.append({
             "name": f"News: {name}",
             "url": google_news_url(query),
             "keywords": news_keywords,
             "business_keywords": unique_keywords(news_keywords, search_keywords),
             "price_chatter_keywords": price_chatter_keywords,
-            "required_keywords": unique_keywords([name], context_keywords),
+            "required_keywords": unique_keywords(company_query_terms, context_keywords),
             "headline_terms": company_title_terms(name, company.get("news_title_keywords", [])),
             "require_headline_match": True,
             "excluded_keywords": excluded_keywords,
             "category": company.get("news_category", "competition"),
-            "company": name,
+            "company": company.get("news_display_name", name),
         })
 
     for person in config.get("people", []):
